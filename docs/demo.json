@@ -1,0 +1,6968 @@
+{
+ "best_run": "v32l2_s0",
+ "group": "v32l2",
+ "vocab": 32,
+ "length": 2,
+ "items": [
+  {
+   "img": "000000130566.jpg",
+   "msg": [
+    4,
+    4
+   ],
+   "tops": [
+    [
+     {
+      "concept": "a train",
+      "effect": 2.28
+     },
+     {
+      "concept": "an airplane",
+      "effect": 1.67
+     }
+    ],
+    [
+     {
+      "concept": "a train",
+      "effect": 2.28
+     },
+     {
+      "concept": "an airplane",
+      "effect": 1.67
+     }
+    ]
+   ]
+  },
+  {
+   "img": "000000309484.jpg",
+   "msg": [
+    17,
+    17
+   ],
+   "tops": [
+    [
+     {
+      "concept": "a cat",
+      "effect": 2.29
+     },
+     {
+      "concept": "a kitten",
+      "effect": 2.06
+     }
+    ],
+    [
+     {
+      "concept": "a cat",
+      "effect": 2.29
+     },
+     {
+      "concept": "a kitten",
+      "effect": 2.06
+     }
+    ]
+   ]
+  },
+  {
+   "img": "000000404839.jpg",
+   "msg": [
+    25,
+    25
+   ],
+   "tops": [
+    [
+     {
+      "concept": "a child",
+      "effect": 1.41
+     },
+     {
+      "concept": "a baby",
+      "effect": 1.16
+     }
+    ],
+    [
+     {
+      "concept": "a child",
+      "effect": 1.41
+     },
+     {
+      "concept": "a baby",
+      "effect": 1.16
+     }
+    ]
+   ]
+  },
+  {
+   "img": "000000450488.jpg",
+   "msg": [
+    21,
+    21
+   ],
+   "tops": [
+    [
+     {
+      "concept": "a bedroom",
+      "effect": 2.13
+     },
+     {
+      "concept": "a kitchen",
+      "effect": 2.06
+     }
+    ],
+    [
+     {
+      "concept": "a bedroom",
+      "effect": 2.13
+     },
+     {
+      "concept": "a kitchen",
+      "effect": 2.06
+     }
+    ]
+   ]
+  },
+  {
+   "img": "000000151629.jpg",
+   "msg": [
+    2,
+    2
+   ],
+   "tops": [
+    [
+     {
+      "concept": "people playing sports",
+      "effect": 2.01
+     },
+     {
+      "concept": "an athlete",
+      "effect": 1.7
+     }
+    ],
+    [
+     {
+      "concept": "people playing sports",
+      "effect": 2.01
+     },
+     {
+      "concept": "an athlete",
+      "effect": 1.7
+     }
+    ]
+   ]
+  },
+  {
+   "img": "000000504635.jpg",
+   "msg": [
+    13,
+    13
+   ],
+   "tops": [
+    [
+     {
+      "concept": "a giraffe",
+      "effect": 2.61
+     },
+     {
+      "concept": "a zebra",
+      "effect": 2.49
+     }
+    ],
+    [
+     {
+      "concept": "a giraffe",
+      "effect": 2.61
+     },
+     {
+      "concept": "a zebra",
+      "effect": 2.49
+     }
+    ]
+   ]
+  },
+  {
+   "img": "000000278973.jpg",
+   "msg": [
+    15,
+    15
+   ],
+   "tops": [
+    [
+     {
+      "concept": "a handbag",
+      "effect": -1.13
+     },
+     {
+      "concept": "a bride and groom",
+      "effect": -1.02
+     }
+    ],
+    [
+     {
+      "concept": "a handbag",
+      "effect": -1.13
+     },
+     {
+      "concept": "a bride and groom",
+      "effect": -1.02
+     }
+    ]
+   ]
+  },
+  {
+   "img": "000000210299.jpg",
+   "msg": [
+    19,
+    19
+   ],
+   "tops": [
+    [
+     {
+      "concept": "a motorcycle",
+      "effect": 2.3
+     },
+     {
+      "concept": "a bicycle",
+      "effect": 1.44
+     }
+    ],
+    [
+     {
+      "concept": "a motorcycle",
+      "effect": 2.3
+     },
+     {
+      "concept": "a bicycle",
+      "effect": 1.44
+     }
+    ]
+   ]
+  },
+  {
+   "img": "000000333956.jpg",
+   "msg": [
+    8,
+    1
+   ],
+   "tops": [
+    [
+     {
+      "concept": "a fire hydrant",
+      "effect": 2.29
+     },
+     {
+      "concept": "a parking meter",
+      "effect": 2.06
+     }
+    ],
+    [
+     {
+      "concept": "a beach",
+      "effect": 2.48
+     },
+     {
+      "concept": "a boat",
+      "effect": 1.84
+     }
+    ]
+   ]
+  },
+  {
+   "img": "000000299609.jpg",
+   "msg": [
+    24,
+    24
+   ],
+   "tops": [
+    [
+     {
+      "concept": "a horse",
+      "effect": 2.07
+     },
+     {
+      "concept": "a farm",
+      "effect": 2.04
+     }
+    ],
+    [
+     {
+      "concept": "a horse",
+      "effect": 2.07
+     },
+     {
+      "concept": "a farm",
+      "effect": 2.04
+     }
+    ]
+   ]
+  },
+  {
+   "img": "000000296634.jpg",
+   "msg": [
+    7,
+    7
+   ],
+   "tops": [
+    [
+     {
+      "concept": "a bowl of food",
+      "effect": 2.23
+     },
+     {
+      "concept": "a wide shot",
+      "effect": -1.48
+     }
+    ],
+    [
+     {
+      "concept": "a bowl of food",
+      "effect": 2.23
+     },
+     {
+      "concept": "a wide shot",
+      "effect": -1.48
+     }
+    ]
+   ]
+  },
+  {
+   "img": "000000527616.jpg",
+   "msg": [
+    0,
+    0
+   ],
+   "tops": [
+    [
+     {
+      "concept": "a living room",
+      "effect": 2.74
+     },
+     {
+      "concept": "a bedroom",
+      "effect": 2.35
+     }
+    ],
+    [
+     {
+      "concept": "a living room",
+      "effect": 2.74
+     },
+     {
+      "concept": "a bedroom",
+      "effect": 2.35
+     }
+    ]
+   ]
+  },
+  {
+   "img": "000000031093.jpg",
+   "msg": [
+    15,
+    15
+   ],
+   "tops": [
+    [
+     {
+      "concept": "a handbag",
+      "effect": -1.13
+     },
+     {
+      "concept": "a bride and groom",
+      "effect": -1.02
+     }
+    ],
+    [
+     {
+      "concept": "a handbag",
+      "effect": -1.13
+     },
+     {
+      "concept": "a bride and groom",
+      "effect": -1.02
+     }
+    ]
+   ]
+  },
+  {
+   "img": "000000474786.jpg",
+   "msg": [
+    30,
+    30
+   ],
+   "tops": [
+    [
+     {
+      "concept": "a bathroom",
+      "effect": 3.46
+     },
+     {
+      "concept": "a toilet",
+      "effect": 3.41
+     }
+    ],
+    [
+     {
+      "concept": "a bathroom",
+      "effect": 3.46
+     },
+     {
+      "concept": "a toilet",
+      "effect": 3.41
+     }
+    ]
+   ]
+  },
+  {
+   "img": "000000505789.jpg",
+   "msg": [
+    3,
+    3
+   ],
+   "tops": [
+    [
+     {
+      "concept": "a clock",
+      "effect": 2.08
+     },
+     {
+      "concept": "a church",
+      "effect": 2.05
+     }
+    ],
+    [
+     {
+      "concept": "a clock",
+      "effect": 2.08
+     },
+     {
+      "concept": "a church",
+      "effect": 2.05
+     }
+    ]
+   ]
+  },
+  {
+   "img": "000000568213.jpg",
+   "msg": [
+    2,
+    2
+   ],
+   "tops": [
+    [
+     {
+      "concept": "people playing sports",
+      "effect": 2.01
+     },
+     {
+      "concept": "an athlete",
+      "effect": 1.7
+     }
+    ],
+    [
+     {
+      "concept": "people playing sports",
+      "effect": 2.01
+     },
+     {
+      "concept": "an athlete",
+      "effect": 1.7
+     }
+    ]
+   ]
+  },
+  {
+   "img": "000000051598.jpg",
+   "msg": [
+    30,
+    30
+   ],
+   "tops": [
+    [
+     {
+      "concept": "a bathroom",
+      "effect": 3.46
+     },
+     {
+      "concept": "a toilet",
+      "effect": 3.41
+     }
+    ],
+    [
+     {
+      "concept": "a bathroom",
+      "effect": 3.46
+     },
+     {
+      "concept": "a toilet",
+      "effect": 3.41
+     }
+    ]
+   ]
+  },
+  {
+   "img": "000000562197.jpg",
+   "msg": [
+    7,
+    7
+   ],
+   "tops": [
+    [
+     {
+      "concept": "a bowl of food",
+      "effect": 2.23
+     },
+     {
+      "concept": "a wide shot",
+      "effect": -1.48
+     }
+    ],
+    [
+     {
+      "concept": "a bowl of food",
+      "effect": 2.23
+     },
+     {
+      "concept": "a wide shot",
+      "effect": -1.48
+     }
+    ]
+   ]
+  },
+  {
+   "img": "000000468505.jpg",
+   "msg": [
+    5,
+    5
+   ],
+   "tops": [
+    [
+     {
+      "concept": "a cake",
+      "effect": 1.62
+     },
+     {
+      "concept": "a chef",
+      "effect": 1.36
+     }
+    ],
+    [
+     {
+      "concept": "a cake",
+      "effect": 1.62
+     },
+     {
+      "concept": "a chef",
+      "effect": 1.36
+     }
+    ]
+   ]
+  },
+  {
+   "img": "000000107554.jpg",
+   "msg": [
+    8,
+    8
+   ],
+   "tops": [
+    [
+     {
+      "concept": "a fire hydrant",
+      "effect": 2.29
+     },
+     {
+      "concept": "a parking meter",
+      "effect": 2.06
+     }
+    ],
+    [
+     {
+      "concept": "a fire hydrant",
+      "effect": 2.29
+     },
+     {
+      "concept": "a parking meter",
+      "effect": 2.06
+     }
+    ]
+   ]
+  },
+  {
+   "img": "000000356968.jpg",
+   "msg": [
+    24,
+    24
+   ],
+   "tops": [
+    [
+     {
+      "concept": "a horse",
+      "effect": 2.07
+     },
+     {
+      "concept": "a farm",
+      "effect": 2.04
+     }
+    ],
+    [
+     {
+      "concept": "a horse",
+      "effect": 2.07
+     },
+     {
+      "concept": "a farm",
+      "effect": 2.04
+     }
+    ]
+   ]
+  },
+  {
+   "img": "000000565563.jpg",
+   "msg": [
+    8,
+    28
+   ],
+   "tops": [
+    [
+     {
+      "concept": "a fire hydrant",
+      "effect": 2.29
+     },
+     {
+      "concept": "a parking meter",
+      "effect": 2.06
+     }
+    ],
+    [
+     {
+      "concept": "a sign",
+      "effect": 2.74
+     },
+     {
+      "concept": "a stop sign",
+      "effect": 2.6
+     }
+    ]
+   ]
+  },
+  {
+   "img": "000000239537.jpg",
+   "msg": [
+    14,
+    14
+   ],
+   "tops": [
+    [
+     {
+      "concept": "an athlete",
+      "effect": 1.81
+     },
+     {
+      "concept": "a shop",
+      "effect": -1.5
+     }
+    ],
+    [
+     {
+      "concept": "an athlete",
+      "effect": 1.81
+     },
+     {
+      "concept": "a shop",
+      "effect": -1.5
+     }
+    ]
+   ]
+  },
+  {
+   "img": "000000223090.jpg",
+   "msg": [
+    16,
+    16
+   ],
+   "tops": [
+    [
+     {
+      "concept": "a bowl of food",
+      "effect": 1.72
+     },
+     {
+      "concept": "a banana",
+      "effect": 1.64
+     }
+    ],
+    [
+     {
+      "concept": "a bowl of food",
+      "effect": 1.72
+     },
+     {
+      "concept": "a banana",
+      "effect": 1.64
+     }
+    ]
+   ]
+  },
+  {
+   "img": "000000538364.jpg",
+   "msg": [
+    19,
+    19
+   ],
+   "tops": [
+    [
+     {
+      "concept": "a motorcycle",
+      "effect": 2.3
+     },
+     {
+      "concept": "a bicycle",
+      "effect": 1.44
+     }
+    ],
+    [
+     {
+      "concept": "a motorcycle",
+      "effect": 2.3
+     },
+     {
+      "concept": "a bicycle",
+      "effect": 1.44
+     }
+    ]
+   ]
+  },
+  {
+   "img": "000000498857.jpg",
+   "msg": [
+    13,
+    13
+   ],
+   "tops": [
+    [
+     {
+      "concept": "a giraffe",
+      "effect": 2.61
+     },
+     {
+      "concept": "a zebra",
+      "effect": 2.49
+     }
+    ],
+    [
+     {
+      "concept": "a giraffe",
+      "effect": 2.61
+     },
+     {
+      "concept": "a zebra",
+      "effect": 2.49
+     }
+    ]
+   ]
+  },
+  {
+   "img": "000000086582.jpg",
+   "msg": [
+    29,
+    29
+   ],
+   "tops": [
+    [
+     {
+      "concept": "a laptop",
+      "effect": 2.55
+     },
+     {
+      "concept": "an office",
+      "effect": 1.77
+     }
+    ],
+    [
+     {
+      "concept": "a laptop",
+      "effect": 2.55
+     },
+     {
+      "concept": "an office",
+      "effect": 1.77
+     }
+    ]
+   ]
+  },
+  {
+   "img": "000000355169.jpg",
+   "msg": [
+    6,
+    4
+   ],
+   "tops": [
+    [
+     {
+      "concept": "a suitcase",
+      "effect": 1.83
+     },
+     {
+      "concept": "an airplane",
+      "effect": 1.37
+     }
+    ],
+    [
+     {
+      "concept": "a train",
+      "effect": 2.28
+     },
+     {
+      "concept": "an airplane",
+      "effect": 1.67
+     }
+    ]
+   ]
+  },
+  {
+   "img": "000000087244.jpg",
+   "msg": [
+    8,
+    8
+   ],
+   "tops": [
+    [
+     {
+      "concept": "a fire hydrant",
+      "effect": 2.29
+     },
+     {
+      "concept": "a parking meter",
+      "effect": 2.06
+     }
+    ],
+    [
+     {
+      "concept": "a fire hydrant",
+      "effect": 2.29
+     },
+     {
+      "concept": "a parking meter",
+      "effect": 2.06
+     }
+    ]
+   ]
+  },
+  {
+   "img": "000000236730.jpg",
+   "msg": [
+    13,
+    13
+   ],
+   "tops": [
+    [
+     {
+      "concept": "a giraffe",
+      "effect": 2.61
+     },
+     {
+      "concept": "a zebra",
+      "effect": 2.49
+     }
+    ],
+    [
+     {
+      "concept": "a giraffe",
+      "effect": 2.61
+     },
+     {
+      "concept": "a zebra",
+      "effect": 2.49
+     }
+    ]
+   ]
+  },
+  {
+   "img": "000000361147.jpg",
+   "msg": [
+    14,
+    14
+   ],
+   "tops": [
+    [
+     {
+      "concept": "an athlete",
+      "effect": 1.81
+     },
+     {
+      "concept": "a shop",
+      "effect": -1.5
+     }
+    ],
+    [
+     {
+      "concept": "an athlete",
+      "effect": 1.81
+     },
+     {
+      "concept": "a shop",
+      "effect": -1.5
+     }
+    ]
+   ]
+  },
+  {
+   "img": "000000284623.jpg",
+   "msg": [
+    17,
+    17
+   ],
+   "tops": [
+    [
+     {
+      "concept": "a cat",
+      "effect": 2.29
+     },
+     {
+      "concept": "a kitten",
+      "effect": 2.06
+     }
+    ],
+    [
+     {
+      "concept": "a cat",
+      "effect": 2.29
+     },
+     {
+      "concept": "a kitten",
+      "effect": 2.06
+     }
+    ]
+   ]
+  },
+  {
+   "img": "000000383384.jpg",
+   "msg": [
+    2,
+    2
+   ],
+   "tops": [
+    [
+     {
+      "concept": "people playing sports",
+      "effect": 2.01
+     },
+     {
+      "concept": "an athlete",
+      "effect": 1.7
+     }
+    ],
+    [
+     {
+      "concept": "people playing sports",
+      "effect": 2.01
+     },
+     {
+      "concept": "an athlete",
+      "effect": 1.7
+     }
+    ]
+   ]
+  },
+  {
+   "img": "000000042889.jpg",
+   "msg": [
+    29,
+    12
+   ],
+   "tops": [
+    [
+     {
+      "concept": "a laptop",
+      "effect": 2.55
+     },
+     {
+      "concept": "an office",
+      "effect": 1.77
+     }
+    ],
+    [
+     {
+      "concept": "a bear",
+      "effect": 2.74
+     },
+     {
+      "concept": "a puppy",
+      "effect": 1.38
+     }
+    ]
+   ]
+  },
+  {
+   "img": "000000283037.jpg",
+   "msg": [
+    28,
+    28
+   ],
+   "tops": [
+    [
+     {
+      "concept": "a sign",
+      "effect": 2.74
+     },
+     {
+      "concept": "a stop sign",
+      "effect": 2.6
+     }
+    ],
+    [
+     {
+      "concept": "a sign",
+      "effect": 2.74
+     },
+     {
+      "concept": "a stop sign",
+      "effect": 2.6
+     }
+    ]
+   ]
+  },
+  {
+   "img": "000000003661.jpg",
+   "msg": [
+    16,
+    16
+   ],
+   "tops": [
+    [
+     {
+      "concept": "a bowl of food",
+      "effect": 1.72
+     },
+     {
+      "concept": "a banana",
+      "effect": 1.64
+     }
+    ],
+    [
+     {
+      "concept": "a bowl of food",
+      "effect": 1.72
+     },
+     {
+      "concept": "a banana",
+      "effect": 1.64
+     }
+    ]
+   ]
+  },
+  {
+   "img": "000000467315.jpg",
+   "msg": [
+    11,
+    11
+   ],
+   "tops": [
+    [
+     {
+      "concept": "a handbag",
+      "effect": 1.16
+     },
+     {
+      "concept": "a table",
+      "effect": 1.1
+     }
+    ],
+    [
+     {
+      "concept": "a handbag",
+      "effect": 1.16
+     },
+     {
+      "concept": "a table",
+      "effect": 1.1
+     }
+    ]
+   ]
+  },
+  {
+   "img": "000000531495.jpg",
+   "msg": [
+    1,
+    1
+   ],
+   "tops": [
+    [
+     {
+      "concept": "a beach",
+      "effect": 2.48
+     },
+     {
+      "concept": "a boat",
+      "effect": 1.84
+     }
+    ],
+    [
+     {
+      "concept": "a beach",
+      "effect": 2.48
+     },
+     {
+      "concept": "a boat",
+      "effect": 1.84
+     }
+    ]
+   ]
+  },
+  {
+   "img": "000000328238.jpg",
+   "msg": [
+    2,
+    2
+   ],
+   "tops": [
+    [
+     {
+      "concept": "people playing sports",
+      "effect": 2.01
+     },
+     {
+      "concept": "an athlete",
+      "effect": 1.7
+     }
+    ],
+    [
+     {
+      "concept": "people playing sports",
+      "effect": 2.01
+     },
+     {
+      "concept": "an athlete",
+      "effect": 1.7
+     }
+    ]
+   ]
+  },
+  {
+   "img": "000000166918.jpg",
+   "msg": [
+    27,
+    27
+   ],
+   "tops": [
+    [
+     {
+      "concept": "a stadium",
+      "effect": -1.06
+     },
+     {
+      "concept": "a bride and groom",
+      "effect": 0.94
+     }
+    ],
+    [
+     {
+      "concept": "a stadium",
+      "effect": -1.06
+     },
+     {
+      "concept": "a bride and groom",
+      "effect": 0.94
+     }
+    ]
+   ]
+  },
+  {
+   "img": "000000007281.jpg",
+   "msg": [
+    1,
+    18
+   ],
+   "tops": [
+    [
+     {
+      "concept": "a beach",
+      "effect": 2.48
+     },
+     {
+      "concept": "a boat",
+      "effect": 1.84
+     }
+    ],
+    [
+     {
+      "concept": "a boat",
+      "effect": 0.9
+     },
+     {
+      "concept": "a street",
+      "effect": 0.83
+     }
+    ]
+   ]
+  },
+  {
+   "img": "000000434548.jpg",
+   "msg": [
+    14,
+    14
+   ],
+   "tops": [
+    [
+     {
+      "concept": "an athlete",
+      "effect": 1.81
+     },
+     {
+      "concept": "a shop",
+      "effect": -1.5
+     }
+    ],
+    [
+     {
+      "concept": "an athlete",
+      "effect": 1.81
+     },
+     {
+      "concept": "a shop",
+      "effect": -1.5
+     }
+    ]
+   ]
+  },
+  {
+   "img": "000000042628.jpg",
+   "msg": [
+    8,
+    8
+   ],
+   "tops": [
+    [
+     {
+      "concept": "a fire hydrant",
+      "effect": 2.29
+     },
+     {
+      "concept": "a parking meter",
+      "effect": 2.06
+     }
+    ],
+    [
+     {
+      "concept": "a fire hydrant",
+      "effect": 2.29
+     },
+     {
+      "concept": "a parking meter",
+      "effect": 2.06
+     }
+    ]
+   ]
+  },
+  {
+   "img": "000000306733.jpg",
+   "msg": [
+    30,
+    21
+   ],
+   "tops": [
+    [
+     {
+      "concept": "a bathroom",
+      "effect": 3.46
+     },
+     {
+      "concept": "a toilet",
+      "effect": 3.41
+     }
+    ],
+    [
+     {
+      "concept": "a bedroom",
+      "effect": 2.13
+     },
+     {
+      "concept": "a kitchen",
+      "effect": 2.06
+     }
+    ]
+   ]
+  },
+  {
+   "img": "000000453166.jpg",
+   "msg": [
+    27,
+    27
+   ],
+   "tops": [
+    [
+     {
+      "concept": "a stadium",
+      "effect": -1.06
+     },
+     {
+      "concept": "a bride and groom",
+      "effect": 0.94
+     }
+    ],
+    [
+     {
+      "concept": "a stadium",
+      "effect": -1.06
+     },
+     {
+      "concept": "a bride and groom",
+      "effect": 0.94
+     }
+    ]
+   ]
+  },
+  {
+   "img": "000000534827.jpg",
+   "msg": [
+    19,
+    19
+   ],
+   "tops": [
+    [
+     {
+      "concept": "a motorcycle",
+      "effect": 2.3
+     },
+     {
+      "concept": "a bicycle",
+      "effect": 1.44
+     }
+    ],
+    [
+     {
+      "concept": "a motorcycle",
+      "effect": 2.3
+     },
+     {
+      "concept": "a bicycle",
+      "effect": 1.44
+     }
+    ]
+   ]
+  },
+  {
+   "img": "000000133567.jpg",
+   "msg": [
+    4,
+    4
+   ],
+   "tops": [
+    [
+     {
+      "concept": "a train",
+      "effect": 2.28
+     },
+     {
+      "concept": "an airplane",
+      "effect": 1.67
+     }
+    ],
+    [
+     {
+      "concept": "a train",
+      "effect": 2.28
+     },
+     {
+      "concept": "an airplane",
+      "effect": 1.67
+     }
+    ]
+   ]
+  },
+  {
+   "img": "000000173057.jpg",
+   "msg": [
+    3,
+    3
+   ],
+   "tops": [
+    [
+     {
+      "concept": "a clock",
+      "effect": 2.08
+     },
+     {
+      "concept": "a church",
+      "effect": 2.05
+     }
+    ],
+    [
+     {
+      "concept": "a clock",
+      "effect": 2.08
+     },
+     {
+      "concept": "a church",
+      "effect": 2.05
+     }
+    ]
+   ]
+  },
+  {
+   "img": "000000210520.jpg",
+   "msg": [
+    7,
+    7
+   ],
+   "tops": [
+    [
+     {
+      "concept": "a bowl of food",
+      "effect": 2.23
+     },
+     {
+      "concept": "a wide shot",
+      "effect": -1.48
+     }
+    ],
+    [
+     {
+      "concept": "a bowl of food",
+      "effect": 2.23
+     },
+     {
+      "concept": "a wide shot",
+      "effect": -1.48
+     }
+    ]
+   ]
+  },
+  {
+   "img": "000000403817.jpg",
+   "msg": [
+    17,
+    17
+   ],
+   "tops": [
+    [
+     {
+      "concept": "a cat",
+      "effect": 2.29
+     },
+     {
+      "concept": "a kitten",
+      "effect": 2.06
+     }
+    ],
+    [
+     {
+      "concept": "a cat",
+      "effect": 2.29
+     },
+     {
+      "concept": "a kitten",
+      "effect": 2.06
+     }
+    ]
+   ]
+  },
+  {
+   "img": "000000135673.jpg",
+   "msg": [
+    4,
+    4
+   ],
+   "tops": [
+    [
+     {
+      "concept": "a train",
+      "effect": 2.28
+     },
+     {
+      "concept": "an airplane",
+      "effect": 1.67
+     }
+    ],
+    [
+     {
+      "concept": "a train",
+      "effect": 2.28
+     },
+     {
+      "concept": "an airplane",
+      "effect": 1.67
+     }
+    ]
+   ]
+  },
+  {
+   "img": "000000179112.jpg",
+   "msg": [
+    25,
+    25
+   ],
+   "tops": [
+    [
+     {
+      "concept": "a child",
+      "effect": 1.41
+     },
+     {
+      "concept": "a baby",
+      "effect": 1.16
+     }
+    ],
+    [
+     {
+      "concept": "a child",
+      "effect": 1.41
+     },
+     {
+      "concept": "a baby",
+      "effect": 1.16
+     }
+    ]
+   ]
+  },
+  {
+   "img": "000000485424.jpg",
+   "msg": [
+    21,
+    0
+   ],
+   "tops": [
+    [
+     {
+      "concept": "a bedroom",
+      "effect": 2.13
+     },
+     {
+      "concept": "a kitchen",
+      "effect": 2.06
+     }
+    ],
+    [
+     {
+      "concept": "a living room",
+      "effect": 2.74
+     },
+     {
+      "concept": "a bedroom",
+      "effect": 2.35
+     }
+    ]
+   ]
+  },
+  {
+   "img": "000000267351.jpg",
+   "msg": [
+    3,
+    3
+   ],
+   "tops": [
+    [
+     {
+      "concept": "a clock",
+      "effect": 2.08
+     },
+     {
+      "concept": "a church",
+      "effect": 2.05
+     }
+    ],
+    [
+     {
+      "concept": "a clock",
+      "effect": 2.08
+     },
+     {
+      "concept": "a church",
+      "effect": 2.05
+     }
+    ]
+   ]
+  },
+  {
+   "img": "000000219271.jpg",
+   "msg": [
+    19,
+    18
+   ],
+   "tops": [
+    [
+     {
+      "concept": "a motorcycle",
+      "effect": 2.3
+     },
+     {
+      "concept": "a bicycle",
+      "effect": 1.44
+     }
+    ],
+    [
+     {
+      "concept": "a boat",
+      "effect": 0.9
+     },
+     {
+      "concept": "a street",
+      "effect": 0.83
+     }
+    ]
+   ]
+  },
+  {
+   "img": "000000256192.jpg",
+   "msg": [
+    19,
+    19
+   ],
+   "tops": [
+    [
+     {
+      "concept": "a motorcycle",
+      "effect": 2.3
+     },
+     {
+      "concept": "a bicycle",
+      "effect": 1.44
+     }
+    ],
+    [
+     {
+      "concept": "a motorcycle",
+      "effect": 2.3
+     },
+     {
+      "concept": "a bicycle",
+      "effect": 1.44
+     }
+    ]
+   ]
+  },
+  {
+   "img": "000000370375.jpg",
+   "msg": [
+    2,
+    10
+   ],
+   "tops": [
+    [
+     {
+      "concept": "people playing sports",
+      "effect": 2.01
+     },
+     {
+      "concept": "an athlete",
+      "effect": 1.7
+     }
+    ],
+    [
+     {
+      "concept": "people playing sports",
+      "effect": 1.57
+     },
+     {
+      "concept": "a park",
+      "effect": 1.12
+     }
+    ]
+   ]
+  },
+  {
+   "img": "000000187249.jpg",
+   "msg": [
+    29,
+    29
+   ],
+   "tops": [
+    [
+     {
+      "concept": "a laptop",
+      "effect": 2.55
+     },
+     {
+      "concept": "an office",
+      "effect": 1.77
+     }
+    ],
+    [
+     {
+      "concept": "a laptop",
+      "effect": 2.55
+     },
+     {
+      "concept": "an office",
+      "effect": 1.77
+     }
+    ]
+   ]
+  },
+  {
+   "img": "000000357978.jpg",
+   "msg": [
+    6,
+    6
+   ],
+   "tops": [
+    [
+     {
+      "concept": "a suitcase",
+      "effect": 1.83
+     },
+     {
+      "concept": "an airplane",
+      "effect": 1.37
+     }
+    ],
+    [
+     {
+      "concept": "a suitcase",
+      "effect": 1.83
+     },
+     {
+      "concept": "an airplane",
+      "effect": 1.37
+     }
+    ]
+   ]
+  },
+  {
+   "img": "000000377239.jpg",
+   "msg": [
+    22,
+    22
+   ],
+   "tops": [
+    [
+     {
+      "concept": "an umbrella",
+      "effect": 1.65
+     },
+     {
+      "concept": "a bench",
+      "effect": 1.21
+     }
+    ],
+    [
+     {
+      "concept": "an umbrella",
+      "effect": 1.65
+     },
+     {
+      "concept": "a bench",
+      "effect": 1.21
+     }
+    ]
+   ]
+  },
+  {
+   "img": "000000406417.jpg",
+   "msg": [
+    25,
+    20
+   ],
+   "tops": [
+    [
+     {
+      "concept": "a child",
+      "effect": 1.41
+     },
+     {
+      "concept": "a baby",
+      "effect": 1.16
+     }
+    ],
+    [
+     {
+      "concept": "a musician",
+      "effect": 1.24
+     },
+     {
+      "concept": "a person",
+      "effect": 1.18
+     }
+    ]
+   ]
+  },
+  {
+   "img": "000000010764.jpg",
+   "msg": [
+    14,
+    14
+   ],
+   "tops": [
+    [
+     {
+      "concept": "an athlete",
+      "effect": 1.81
+     },
+     {
+      "concept": "a shop",
+      "effect": -1.5
+     }
+    ],
+    [
+     {
+      "concept": "an athlete",
+      "effect": 1.81
+     },
+     {
+      "concept": "a shop",
+      "effect": -1.5
+     }
+    ]
+   ]
+  },
+  {
+   "img": "000000098716.jpg",
+   "msg": [
+    22,
+    22
+   ],
+   "tops": [
+    [
+     {
+      "concept": "an umbrella",
+      "effect": 1.65
+     },
+     {
+      "concept": "a bench",
+      "effect": 1.21
+     }
+    ],
+    [
+     {
+      "concept": "an umbrella",
+      "effect": 1.65
+     },
+     {
+      "concept": "a bench",
+      "effect": 1.21
+     }
+    ]
+   ]
+  },
+  {
+   "img": "000000048555.jpg",
+   "msg": [
+    1,
+    24
+   ],
+   "tops": [
+    [
+     {
+      "concept": "a beach",
+      "effect": 2.48
+     },
+     {
+      "concept": "a boat",
+      "effect": 1.84
+     }
+    ],
+    [
+     {
+      "concept": "a horse",
+      "effect": 2.07
+     },
+     {
+      "concept": "a farm",
+      "effect": 2.04
+     }
+    ]
+   ]
+  },
+  {
+   "img": "000000170545.jpg",
+   "msg": [
+    8,
+    28
+   ],
+   "tops": [
+    [
+     {
+      "concept": "a fire hydrant",
+      "effect": 2.29
+     },
+     {
+      "concept": "a parking meter",
+      "effect": 2.06
+     }
+    ],
+    [
+     {
+      "concept": "a sign",
+      "effect": 2.74
+     },
+     {
+      "concept": "a stop sign",
+      "effect": 2.6
+     }
+    ]
+   ]
+  },
+  {
+   "img": "000000085576.jpg",
+   "msg": [
+    30,
+    30
+   ],
+   "tops": [
+    [
+     {
+      "concept": "a bathroom",
+      "effect": 3.46
+     },
+     {
+      "concept": "a toilet",
+      "effect": 3.41
+     }
+    ],
+    [
+     {
+      "concept": "a bathroom",
+      "effect": 3.46
+     },
+     {
+      "concept": "a toilet",
+      "effect": 3.41
+     }
+    ]
+   ]
+  },
+  {
+   "img": "000000292908.jpg",
+   "msg": [
+    1,
+    15
+   ],
+   "tops": [
+    [
+     {
+      "concept": "a beach",
+      "effect": 2.48
+     },
+     {
+      "concept": "a boat",
+      "effect": 1.84
+     }
+    ],
+    [
+     {
+      "concept": "a handbag",
+      "effect": -1.13
+     },
+     {
+      "concept": "a bride and groom",
+      "effect": -1.02
+     }
+    ]
+   ]
+  },
+  {
+   "img": "000000136772.jpg",
+   "msg": [
+    16,
+    7
+   ],
+   "tops": [
+    [
+     {
+      "concept": "a bowl of food",
+      "effect": 1.72
+     },
+     {
+      "concept": "a banana",
+      "effect": 1.64
+     }
+    ],
+    [
+     {
+      "concept": "a bowl of food",
+      "effect": 2.23
+     },
+     {
+      "concept": "a wide shot",
+      "effect": -1.48
+     }
+    ]
+   ]
+  },
+  {
+   "img": "000000115870.jpg",
+   "msg": [
+    25,
+    25
+   ],
+   "tops": [
+    [
+     {
+      "concept": "a child",
+      "effect": 1.41
+     },
+     {
+      "concept": "a baby",
+      "effect": 1.16
+     }
+    ],
+    [
+     {
+      "concept": "a child",
+      "effect": 1.41
+     },
+     {
+      "concept": "a baby",
+      "effect": 1.16
+     }
+    ]
+   ]
+  },
+  {
+   "img": "000000020553.jpg",
+   "msg": [
+    18,
+    18
+   ],
+   "tops": [
+    [
+     {
+      "concept": "a boat",
+      "effect": 0.9
+     },
+     {
+      "concept": "a street",
+      "effect": 0.83
+     }
+    ],
+    [
+     {
+      "concept": "a boat",
+      "effect": 0.9
+     },
+     {
+      "concept": "a street",
+      "effect": 0.83
+     }
+    ]
+   ]
+  },
+  {
+   "img": "000000013923.jpg",
+   "msg": [
+    21,
+    0
+   ],
+   "tops": [
+    [
+     {
+      "concept": "a bedroom",
+      "effect": 2.13
+     },
+     {
+      "concept": "a kitchen",
+      "effect": 2.06
+     }
+    ],
+    [
+     {
+      "concept": "a living room",
+      "effect": 2.74
+     },
+     {
+      "concept": "a bedroom",
+      "effect": 2.35
+     }
+    ]
+   ]
+  },
+  {
+   "img": "000000376284.jpg",
+   "msg": [
+    8,
+    8
+   ],
+   "tops": [
+    [
+     {
+      "concept": "a fire hydrant",
+      "effect": 2.29
+     },
+     {
+      "concept": "a parking meter",
+      "effect": 2.06
+     }
+    ],
+    [
+     {
+      "concept": "a fire hydrant",
+      "effect": 2.29
+     },
+     {
+      "concept": "a parking meter",
+      "effect": 2.06
+     }
+    ]
+   ]
+  },
+  {
+   "img": "000000046252.jpg",
+   "msg": [
+    14,
+    2
+   ],
+   "tops": [
+    [
+     {
+      "concept": "an athlete",
+      "effect": 1.81
+     },
+     {
+      "concept": "a shop",
+      "effect": -1.5
+     }
+    ],
+    [
+     {
+      "concept": "people playing sports",
+      "effect": 2.01
+     },
+     {
+      "concept": "an athlete",
+      "effect": 1.7
+     }
+    ]
+   ]
+  },
+  {
+   "img": "000000450202.jpg",
+   "msg": [
+    9,
+    7
+   ],
+   "tops": [
+    [
+     {
+      "concept": "a pizza",
+      "effect": 2.34
+     },
+     {
+      "concept": "a bowl of food",
+      "effect": 2.02
+     }
+    ],
+    [
+     {
+      "concept": "a bowl of food",
+      "effect": 2.23
+     },
+     {
+      "concept": "a wide shot",
+      "effect": -1.48
+     }
+    ]
+   ]
+  },
+  {
+   "img": "000000058636.jpg",
+   "msg": [
+    28,
+    28
+   ],
+   "tops": [
+    [
+     {
+      "concept": "a sign",
+      "effect": 2.74
+     },
+     {
+      "concept": "a stop sign",
+      "effect": 2.6
+     }
+    ],
+    [
+     {
+      "concept": "a sign",
+      "effect": 2.74
+     },
+     {
+      "concept": "a stop sign",
+      "effect": 2.6
+     }
+    ]
+   ]
+  },
+  {
+   "img": "000000579818.jpg",
+   "msg": [
+    4,
+    4
+   ],
+   "tops": [
+    [
+     {
+      "concept": "a train",
+      "effect": 2.28
+     },
+     {
+      "concept": "an airplane",
+      "effect": 1.67
+     }
+    ],
+    [
+     {
+      "concept": "a train",
+      "effect": 2.28
+     },
+     {
+      "concept": "an airplane",
+      "effect": 1.67
+     }
+    ]
+   ]
+  },
+  {
+   "img": "000000537964.jpg",
+   "msg": [
+    8,
+    8
+   ],
+   "tops": [
+    [
+     {
+      "concept": "a fire hydrant",
+      "effect": 2.29
+     },
+     {
+      "concept": "a parking meter",
+      "effect": 2.06
+     }
+    ],
+    [
+     {
+      "concept": "a fire hydrant",
+      "effect": 2.29
+     },
+     {
+      "concept": "a parking meter",
+      "effect": 2.06
+     }
+    ]
+   ]
+  },
+  {
+   "img": "000000180011.jpg",
+   "msg": [
+    13,
+    13
+   ],
+   "tops": [
+    [
+     {
+      "concept": "a giraffe",
+      "effect": 2.61
+     },
+     {
+      "concept": "a zebra",
+      "effect": 2.49
+     }
+    ],
+    [
+     {
+      "concept": "a giraffe",
+      "effect": 2.61
+     },
+     {
+      "concept": "a zebra",
+      "effect": 2.49
+     }
+    ]
+   ]
+  },
+  {
+   "img": "000000474167.jpg",
+   "msg": [
+    9,
+    9
+   ],
+   "tops": [
+    [
+     {
+      "concept": "a pizza",
+      "effect": 2.34
+     },
+     {
+      "concept": "a bowl of food",
+      "effect": 2.02
+     }
+    ],
+    [
+     {
+      "concept": "a pizza",
+      "effect": 2.34
+     },
+     {
+      "concept": "a bowl of food",
+      "effect": 2.02
+     }
+    ]
+   ]
+  },
+  {
+   "img": "000000473974.jpg",
+   "msg": [
+    13,
+    13
+   ],
+   "tops": [
+    [
+     {
+      "concept": "a giraffe",
+      "effect": 2.61
+     },
+     {
+      "concept": "a zebra",
+      "effect": 2.49
+     }
+    ],
+    [
+     {
+      "concept": "a giraffe",
+      "effect": 2.61
+     },
+     {
+      "concept": "a zebra",
+      "effect": 2.49
+     }
+    ]
+   ]
+  },
+  {
+   "img": "000000360951.jpg",
+   "msg": [
+    29,
+    29
+   ],
+   "tops": [
+    [
+     {
+      "concept": "a laptop",
+      "effect": 2.55
+     },
+     {
+      "concept": "an office",
+      "effect": 1.77
+     }
+    ],
+    [
+     {
+      "concept": "a laptop",
+      "effect": 2.55
+     },
+     {
+      "concept": "an office",
+      "effect": 1.77
+     }
+    ]
+   ]
+  },
+  {
+   "img": "000000068078.jpg",
+   "msg": [
+    30,
+    30
+   ],
+   "tops": [
+    [
+     {
+      "concept": "a bathroom",
+      "effect": 3.46
+     },
+     {
+      "concept": "a toilet",
+      "effect": 3.41
+     }
+    ],
+    [
+     {
+      "concept": "a bathroom",
+      "effect": 3.46
+     },
+     {
+      "concept": "a toilet",
+      "effect": 3.41
+     }
+    ]
+   ]
+  },
+  {
+   "img": "000000320664.jpg",
+   "msg": [
+    9,
+    9
+   ],
+   "tops": [
+    [
+     {
+      "concept": "a pizza",
+      "effect": 2.34
+     },
+     {
+      "concept": "a bowl of food",
+      "effect": 2.02
+     }
+    ],
+    [
+     {
+      "concept": "a pizza",
+      "effect": 2.34
+     },
+     {
+      "concept": "a bowl of food",
+      "effect": 2.02
+     }
+    ]
+   ]
+  },
+  {
+   "img": "000000439623.jpg",
+   "msg": [
+    8,
+    8
+   ],
+   "tops": [
+    [
+     {
+      "concept": "a fire hydrant",
+      "effect": 2.29
+     },
+     {
+      "concept": "a parking meter",
+      "effect": 2.06
+     }
+    ],
+    [
+     {
+      "concept": "a fire hydrant",
+      "effect": 2.29
+     },
+     {
+      "concept": "a parking meter",
+      "effect": 2.06
+     }
+    ]
+   ]
+  },
+  {
+   "img": "000000186282.jpg",
+   "msg": [
+    0,
+    29
+   ],
+   "tops": [
+    [
+     {
+      "concept": "a living room",
+      "effect": 2.74
+     },
+     {
+      "concept": "a bedroom",
+      "effect": 2.35
+     }
+    ],
+    [
+     {
+      "concept": "a laptop",
+      "effect": 2.55
+     },
+     {
+      "concept": "an office",
+      "effect": 1.77
+     }
+    ]
+   ]
+  },
+  {
+   "img": "000000113720.jpg",
+   "msg": [
+    5,
+    5
+   ],
+   "tops": [
+    [
+     {
+      "concept": "a cake",
+      "effect": 1.62
+     },
+     {
+      "concept": "a chef",
+      "effect": 1.36
+     }
+    ],
+    [
+     {
+      "concept": "a cake",
+      "effect": 1.62
+     },
+     {
+      "concept": "a chef",
+      "effect": 1.36
+     }
+    ]
+   ]
+  },
+  {
+   "img": "000000467848.jpg",
+   "msg": [
+    6,
+    6
+   ],
+   "tops": [
+    [
+     {
+      "concept": "a suitcase",
+      "effect": 1.83
+     },
+     {
+      "concept": "an airplane",
+      "effect": 1.37
+     }
+    ],
+    [
+     {
+      "concept": "a suitcase",
+      "effect": 1.83
+     },
+     {
+      "concept": "an airplane",
+      "effect": 1.37
+     }
+    ]
+   ]
+  },
+  {
+   "img": "000000269316.jpg",
+   "msg": [
+    2,
+    2
+   ],
+   "tops": [
+    [
+     {
+      "concept": "people playing sports",
+      "effect": 2.01
+     },
+     {
+      "concept": "an athlete",
+      "effect": 1.7
+     }
+    ],
+    [
+     {
+      "concept": "people playing sports",
+      "effect": 2.01
+     },
+     {
+      "concept": "an athlete",
+      "effect": 1.7
+     }
+    ]
+   ]
+  },
+  {
+   "img": "000000579900.jpg",
+   "msg": [
+    9,
+    9
+   ],
+   "tops": [
+    [
+     {
+      "concept": "a pizza",
+      "effect": 2.34
+     },
+     {
+      "concept": "a bowl of food",
+      "effect": 2.02
+     }
+    ],
+    [
+     {
+      "concept": "a pizza",
+      "effect": 2.34
+     },
+     {
+      "concept": "a bowl of food",
+      "effect": 2.02
+     }
+    ]
+   ]
+  },
+  {
+   "img": "000000151938.jpg",
+   "msg": [
+    22,
+    22
+   ],
+   "tops": [
+    [
+     {
+      "concept": "an umbrella",
+      "effect": 1.65
+     },
+     {
+      "concept": "a bench",
+      "effect": 1.21
+     }
+    ],
+    [
+     {
+      "concept": "an umbrella",
+      "effect": 1.65
+     },
+     {
+      "concept": "a bench",
+      "effect": 1.21
+     }
+    ]
+   ]
+  },
+  {
+   "img": "000000218362.jpg",
+   "msg": [
+    11,
+    8
+   ],
+   "tops": [
+    [
+     {
+      "concept": "a handbag",
+      "effect": 1.16
+     },
+     {
+      "concept": "a table",
+      "effect": 1.1
+     }
+    ],
+    [
+     {
+      "concept": "a fire hydrant",
+      "effect": 2.29
+     },
+     {
+      "concept": "a parking meter",
+      "effect": 2.06
+     }
+    ]
+   ]
+  },
+  {
+   "img": "000000146457.jpg",
+   "msg": [
+    5,
+    5
+   ],
+   "tops": [
+    [
+     {
+      "concept": "a cake",
+      "effect": 1.62
+     },
+     {
+      "concept": "a chef",
+      "effect": 1.36
+     }
+    ],
+    [
+     {
+      "concept": "a cake",
+      "effect": 1.62
+     },
+     {
+      "concept": "a chef",
+      "effect": 1.36
+     }
+    ]
+   ]
+  },
+  {
+   "img": "000000116362.jpg",
+   "msg": [
+    16,
+    7
+   ],
+   "tops": [
+    [
+     {
+      "concept": "a bowl of food",
+      "effect": 1.72
+     },
+     {
+      "concept": "a banana",
+      "effect": 1.64
+     }
+    ],
+    [
+     {
+      "concept": "a bowl of food",
+      "effect": 2.23
+     },
+     {
+      "concept": "a wide shot",
+      "effect": -1.48
+     }
+    ]
+   ]
+  },
+  {
+   "img": "000000398237.jpg",
+   "msg": [
+    10,
+    10
+   ],
+   "tops": [
+    [
+     {
+      "concept": "people playing sports",
+      "effect": 1.57
+     },
+     {
+      "concept": "a park",
+      "effect": 1.12
+     }
+    ],
+    [
+     {
+      "concept": "people playing sports",
+      "effect": 1.57
+     },
+     {
+      "concept": "a park",
+      "effect": 1.12
+     }
+    ]
+   ]
+  },
+  {
+   "img": "000000569059.jpg",
+   "msg": [
+    0,
+    29
+   ],
+   "tops": [
+    [
+     {
+      "concept": "a living room",
+      "effect": 2.74
+     },
+     {
+      "concept": "a bedroom",
+      "effect": 2.35
+     }
+    ],
+    [
+     {
+      "concept": "a laptop",
+      "effect": 2.55
+     },
+     {
+      "concept": "an office",
+      "effect": 1.77
+     }
+    ]
+   ]
+  },
+  {
+   "img": "000000286994.jpg",
+   "msg": [
+    13,
+    13
+   ],
+   "tops": [
+    [
+     {
+      "concept": "a giraffe",
+      "effect": 2.61
+     },
+     {
+      "concept": "a zebra",
+      "effect": 2.49
+     }
+    ],
+    [
+     {
+      "concept": "a giraffe",
+      "effect": 2.61
+     },
+     {
+      "concept": "a zebra",
+      "effect": 2.49
+     }
+    ]
+   ]
+  },
+  {
+   "img": "000000212559.jpg",
+   "msg": [
+    24,
+    24
+   ],
+   "tops": [
+    [
+     {
+      "concept": "a horse",
+      "effect": 2.07
+     },
+     {
+      "concept": "a farm",
+      "effect": 2.04
+     }
+    ],
+    [
+     {
+      "concept": "a horse",
+      "effect": 2.07
+     },
+     {
+      "concept": "a farm",
+      "effect": 2.04
+     }
+    ]
+   ]
+  },
+  {
+   "img": "000000261712.jpg",
+   "msg": [
+    13,
+    13
+   ],
+   "tops": [
+    [
+     {
+      "concept": "a giraffe",
+      "effect": 2.61
+     },
+     {
+      "concept": "a zebra",
+      "effect": 2.49
+     }
+    ],
+    [
+     {
+      "concept": "a giraffe",
+      "effect": 2.61
+     },
+     {
+      "concept": "a zebra",
+      "effect": 2.49
+     }
+    ]
+   ]
+  },
+  {
+   "img": "000000533536.jpg",
+   "msg": [
+    17,
+    17
+   ],
+   "tops": [
+    [
+     {
+      "concept": "a cat",
+      "effect": 2.29
+     },
+     {
+      "concept": "a kitten",
+      "effect": 2.06
+     }
+    ],
+    [
+     {
+      "concept": "a cat",
+      "effect": 2.29
+     },
+     {
+      "concept": "a kitten",
+      "effect": 2.06
+     }
+    ]
+   ]
+  },
+  {
+   "img": "000000545826.jpg",
+   "msg": [
+    17,
+    17
+   ],
+   "tops": [
+    [
+     {
+      "concept": "a cat",
+      "effect": 2.29
+     },
+     {
+      "concept": "a kitten",
+      "effect": 2.06
+     }
+    ],
+    [
+     {
+      "concept": "a cat",
+      "effect": 2.29
+     },
+     {
+      "concept": "a kitten",
+      "effect": 2.06
+     }
+    ]
+   ]
+  },
+  {
+   "img": "000000530854.jpg",
+   "msg": [
+    22,
+    22
+   ],
+   "tops": [
+    [
+     {
+      "concept": "an umbrella",
+      "effect": 1.65
+     },
+     {
+      "concept": "a bench",
+      "effect": 1.21
+     }
+    ],
+    [
+     {
+      "concept": "an umbrella",
+      "effect": 1.65
+     },
+     {
+      "concept": "a bench",
+      "effect": 1.21
+     }
+    ]
+   ]
+  },
+  {
+   "img": "000000230166.jpg",
+   "msg": [
+    24,
+    24
+   ],
+   "tops": [
+    [
+     {
+      "concept": "a horse",
+      "effect": 2.07
+     },
+     {
+      "concept": "a farm",
+      "effect": 2.04
+     }
+    ],
+    [
+     {
+      "concept": "a horse",
+      "effect": 2.07
+     },
+     {
+      "concept": "a farm",
+      "effect": 2.04
+     }
+    ]
+   ]
+  },
+  {
+   "img": "000000380913.jpg",
+   "msg": [
+    29,
+    22
+   ],
+   "tops": [
+    [
+     {
+      "concept": "a laptop",
+      "effect": 2.55
+     },
+     {
+      "concept": "an office",
+      "effect": 1.77
+     }
+    ],
+    [
+     {
+      "concept": "an umbrella",
+      "effect": 1.65
+     },
+     {
+      "concept": "a bench",
+      "effect": 1.21
+     }
+    ]
+   ]
+  },
+  {
+   "img": "000000007888.jpg",
+   "msg": [
+    8,
+    8
+   ],
+   "tops": [
+    [
+     {
+      "concept": "a fire hydrant",
+      "effect": 2.29
+     },
+     {
+      "concept": "a parking meter",
+      "effect": 2.06
+     }
+    ],
+    [
+     {
+      "concept": "a fire hydrant",
+      "effect": 2.29
+     },
+     {
+      "concept": "a parking meter",
+      "effect": 2.06
+     }
+    ]
+   ]
+  },
+  {
+   "img": "000000155179.jpg",
+   "msg": [
+    7,
+    7
+   ],
+   "tops": [
+    [
+     {
+      "concept": "a bowl of food",
+      "effect": 2.23
+     },
+     {
+      "concept": "a wide shot",
+      "effect": -1.48
+     }
+    ],
+    [
+     {
+      "concept": "a bowl of food",
+      "effect": 2.23
+     },
+     {
+      "concept": "a wide shot",
+      "effect": -1.48
+     }
+    ]
+   ]
+  },
+  {
+   "img": "000000402118.jpg",
+   "msg": [
+    15,
+    31
+   ],
+   "tops": [
+    [
+     {
+      "concept": "a handbag",
+      "effect": -1.13
+     },
+     {
+      "concept": "a bride and groom",
+      "effect": -1.02
+     }
+    ],
+    [
+     {
+      "concept": "a snowy field",
+      "effect": 2.23
+     },
+     {
+      "concept": "a mountain",
+      "effect": 1.68
+     }
+    ]
+   ]
+  },
+  {
+   "img": "000000430286.jpg",
+   "msg": [
+    11,
+    11
+   ],
+   "tops": [
+    [
+     {
+      "concept": "a handbag",
+      "effect": 1.16
+     },
+     {
+      "concept": "a table",
+      "effect": 1.1
+     }
+    ],
+    [
+     {
+      "concept": "a handbag",
+      "effect": 1.16
+     },
+     {
+      "concept": "a table",
+      "effect": 1.1
+     }
+    ]
+   ]
+  },
+  {
+   "img": "000000271997.jpg",
+   "msg": [
+    27,
+    27
+   ],
+   "tops": [
+    [
+     {
+      "concept": "a stadium",
+      "effect": -1.06
+     },
+     {
+      "concept": "a bride and groom",
+      "effect": 0.94
+     }
+    ],
+    [
+     {
+      "concept": "a stadium",
+      "effect": -1.06
+     },
+     {
+      "concept": "a bride and groom",
+      "effect": 0.94
+     }
+    ]
+   ]
+  },
+  {
+   "img": "000000064718.jpg",
+   "msg": [
+    14,
+    14
+   ],
+   "tops": [
+    [
+     {
+      "concept": "an athlete",
+      "effect": 1.81
+     },
+     {
+      "concept": "a shop",
+      "effect": -1.5
+     }
+    ],
+    [
+     {
+      "concept": "an athlete",
+      "effect": 1.81
+     },
+     {
+      "concept": "a shop",
+      "effect": -1.5
+     }
+    ]
+   ]
+  },
+  {
+   "img": "000000398810.jpg",
+   "msg": [
+    17,
+    17
+   ],
+   "tops": [
+    [
+     {
+      "concept": "a cat",
+      "effect": 2.29
+     },
+     {
+      "concept": "a kitten",
+      "effect": 2.06
+     }
+    ],
+    [
+     {
+      "concept": "a cat",
+      "effect": 2.29
+     },
+     {
+      "concept": "a kitten",
+      "effect": 2.06
+     }
+    ]
+   ]
+  },
+  {
+   "img": "000000205401.jpg",
+   "msg": [
+    1,
+    1
+   ],
+   "tops": [
+    [
+     {
+      "concept": "a beach",
+      "effect": 2.48
+     },
+     {
+      "concept": "a boat",
+      "effect": 1.84
+     }
+    ],
+    [
+     {
+      "concept": "a beach",
+      "effect": 2.48
+     },
+     {
+      "concept": "a boat",
+      "effect": 1.84
+     }
+    ]
+   ]
+  },
+  {
+   "img": "000000561889.jpg",
+   "msg": [
+    7,
+    7
+   ],
+   "tops": [
+    [
+     {
+      "concept": "a bowl of food",
+      "effect": 2.23
+     },
+     {
+      "concept": "a wide shot",
+      "effect": -1.48
+     }
+    ],
+    [
+     {
+      "concept": "a bowl of food",
+      "effect": 2.23
+     },
+     {
+      "concept": "a wide shot",
+      "effect": -1.48
+     }
+    ]
+   ]
+  },
+  {
+   "img": "000000536343.jpg",
+   "msg": [
+    21,
+    21
+   ],
+   "tops": [
+    [
+     {
+      "concept": "a bedroom",
+      "effect": 2.13
+     },
+     {
+      "concept": "a kitchen",
+      "effect": 2.06
+     }
+    ],
+    [
+     {
+      "concept": "a bedroom",
+      "effect": 2.13
+     },
+     {
+      "concept": "a kitchen",
+      "effect": 2.06
+     }
+    ]
+   ]
+  },
+  {
+   "img": "000000504589.jpg",
+   "msg": [
+    10,
+    10
+   ],
+   "tops": [
+    [
+     {
+      "concept": "people playing sports",
+      "effect": 1.57
+     },
+     {
+      "concept": "a park",
+      "effect": 1.12
+     }
+    ],
+    [
+     {
+      "concept": "people playing sports",
+      "effect": 1.57
+     },
+     {
+      "concept": "a park",
+      "effect": 1.12
+     }
+    ]
+   ]
+  },
+  {
+   "img": "000000471789.jpg",
+   "msg": [
+    10,
+    10
+   ],
+   "tops": [
+    [
+     {
+      "concept": "people playing sports",
+      "effect": 1.57
+     },
+     {
+      "concept": "a park",
+      "effect": 1.12
+     }
+    ],
+    [
+     {
+      "concept": "people playing sports",
+      "effect": 1.57
+     },
+     {
+      "concept": "a park",
+      "effect": 1.12
+     }
+    ]
+   ]
+  },
+  {
+   "img": "000000076547.jpg",
+   "msg": [
+    6,
+    6
+   ],
+   "tops": [
+    [
+     {
+      "concept": "a suitcase",
+      "effect": 1.83
+     },
+     {
+      "concept": "an airplane",
+      "effect": 1.37
+     }
+    ],
+    [
+     {
+      "concept": "a suitcase",
+      "effect": 1.83
+     },
+     {
+      "concept": "an airplane",
+      "effect": 1.37
+     }
+    ]
+   ]
+  },
+  {
+   "img": "000000205282.jpg",
+   "msg": [
+    13,
+    13
+   ],
+   "tops": [
+    [
+     {
+      "concept": "a giraffe",
+      "effect": 2.61
+     },
+     {
+      "concept": "a zebra",
+      "effect": 2.49
+     }
+    ],
+    [
+     {
+      "concept": "a giraffe",
+      "effect": 2.61
+     },
+     {
+      "concept": "a zebra",
+      "effect": 2.49
+     }
+    ]
+   ]
+  },
+  {
+   "img": "000000227187.jpg",
+   "msg": [
+    26,
+    26
+   ],
+   "tops": [
+    [
+     {
+      "concept": "a bird",
+      "effect": 2.52
+     },
+     {
+      "concept": "a forest",
+      "effect": 1.12
+     }
+    ],
+    [
+     {
+      "concept": "a bird",
+      "effect": 2.52
+     },
+     {
+      "concept": "a forest",
+      "effect": 1.12
+     }
+    ]
+   ]
+  },
+  {
+   "img": "000000532129.jpg",
+   "msg": [
+    9,
+    9
+   ],
+   "tops": [
+    [
+     {
+      "concept": "a pizza",
+      "effect": 2.34
+     },
+     {
+      "concept": "a bowl of food",
+      "effect": 2.02
+     }
+    ],
+    [
+     {
+      "concept": "a pizza",
+      "effect": 2.34
+     },
+     {
+      "concept": "a bowl of food",
+      "effect": 2.02
+     }
+    ]
+   ]
+  },
+  {
+   "img": "000000352760.jpg",
+   "msg": [
+    15,
+    31
+   ],
+   "tops": [
+    [
+     {
+      "concept": "a handbag",
+      "effect": -1.13
+     },
+     {
+      "concept": "a bride and groom",
+      "effect": -1.02
+     }
+    ],
+    [
+     {
+      "concept": "a snowy field",
+      "effect": 2.23
+     },
+     {
+      "concept": "a mountain",
+      "effect": 1.68
+     }
+    ]
+   ]
+  },
+  {
+   "img": "000000046048.jpg",
+   "msg": [
+    21,
+    0
+   ],
+   "tops": [
+    [
+     {
+      "concept": "a bedroom",
+      "effect": 2.13
+     },
+     {
+      "concept": "a kitchen",
+      "effect": 2.06
+     }
+    ],
+    [
+     {
+      "concept": "a living room",
+      "effect": 2.74
+     },
+     {
+      "concept": "a bedroom",
+      "effect": 2.35
+     }
+    ]
+   ]
+  },
+  {
+   "img": "000000559099.jpg",
+   "msg": [
+    24,
+    24
+   ],
+   "tops": [
+    [
+     {
+      "concept": "a horse",
+      "effect": 2.07
+     },
+     {
+      "concept": "a farm",
+      "effect": 2.04
+     }
+    ],
+    [
+     {
+      "concept": "a horse",
+      "effect": 2.07
+     },
+     {
+      "concept": "a farm",
+      "effect": 2.04
+     }
+    ]
+   ]
+  },
+  {
+   "img": "000000253002.jpg",
+   "msg": [
+    23,
+    23
+   ],
+   "tops": [
+    [
+     {
+      "concept": "a bus",
+      "effect": 3.13
+     },
+     {
+      "concept": "a truck",
+      "effect": 1.5
+     }
+    ],
+    [
+     {
+      "concept": "a bus",
+      "effect": 3.13
+     },
+     {
+      "concept": "a truck",
+      "effect": 1.5
+     }
+    ]
+   ]
+  },
+  {
+   "img": "000000208901.jpg",
+   "msg": [
+    4,
+    4
+   ],
+   "tops": [
+    [
+     {
+      "concept": "a train",
+      "effect": 2.28
+     },
+     {
+      "concept": "an airplane",
+      "effect": 1.67
+     }
+    ],
+    [
+     {
+      "concept": "a train",
+      "effect": 2.28
+     },
+     {
+      "concept": "an airplane",
+      "effect": 1.67
+     }
+    ]
+   ]
+  },
+  {
+   "img": "000000377113.jpg",
+   "msg": [
+    15,
+    15
+   ],
+   "tops": [
+    [
+     {
+      "concept": "a handbag",
+      "effect": -1.13
+     },
+     {
+      "concept": "a bride and groom",
+      "effect": -1.02
+     }
+    ],
+    [
+     {
+      "concept": "a handbag",
+      "effect": -1.13
+     },
+     {
+      "concept": "a bride and groom",
+      "effect": -1.02
+     }
+    ]
+   ]
+  },
+  {
+   "img": "000000035326.jpg",
+   "msg": [
+    21,
+    21
+   ],
+   "tops": [
+    [
+     {
+      "concept": "a bedroom",
+      "effect": 2.13
+     },
+     {
+      "concept": "a kitchen",
+      "effect": 2.06
+     }
+    ],
+    [
+     {
+      "concept": "a bedroom",
+      "effect": 2.13
+     },
+     {
+      "concept": "a kitchen",
+      "effect": 2.06
+     }
+    ]
+   ]
+  },
+  {
+   "img": "000000404191.jpg",
+   "msg": [
+    0,
+    0
+   ],
+   "tops": [
+    [
+     {
+      "concept": "a living room",
+      "effect": 2.74
+     },
+     {
+      "concept": "a bedroom",
+      "effect": 2.35
+     }
+    ],
+    [
+     {
+      "concept": "a living room",
+      "effect": 2.74
+     },
+     {
+      "concept": "a bedroom",
+      "effect": 2.35
+     }
+    ]
+   ]
+  },
+  {
+   "img": "000000169996.jpg",
+   "msg": [
+    28,
+    3
+   ],
+   "tops": [
+    [
+     {
+      "concept": "a sign",
+      "effect": 2.74
+     },
+     {
+      "concept": "a stop sign",
+      "effect": 2.6
+     }
+    ],
+    [
+     {
+      "concept": "a clock",
+      "effect": 2.08
+     },
+     {
+      "concept": "a church",
+      "effect": 2.05
+     }
+    ]
+   ]
+  },
+  {
+   "img": "000000447789.jpg",
+   "msg": [
+    28,
+    28
+   ],
+   "tops": [
+    [
+     {
+      "concept": "a sign",
+      "effect": 2.74
+     },
+     {
+      "concept": "a stop sign",
+      "effect": 2.6
+     }
+    ],
+    [
+     {
+      "concept": "a sign",
+      "effect": 2.74
+     },
+     {
+      "concept": "a stop sign",
+      "effect": 2.6
+     }
+    ]
+   ]
+  },
+  {
+   "img": "000000520659.jpg",
+   "msg": [
+    18,
+    18
+   ],
+   "tops": [
+    [
+     {
+      "concept": "a boat",
+      "effect": 0.9
+     },
+     {
+      "concept": "a street",
+      "effect": 0.83
+     }
+    ],
+    [
+     {
+      "concept": "a boat",
+      "effect": 0.9
+     },
+     {
+      "concept": "a street",
+      "effect": 0.83
+     }
+    ]
+   ]
+  },
+  {
+   "img": "000000451090.jpg",
+   "msg": [
+    1,
+    1
+   ],
+   "tops": [
+    [
+     {
+      "concept": "a beach",
+      "effect": 2.48
+     },
+     {
+      "concept": "a boat",
+      "effect": 1.84
+     }
+    ],
+    [
+     {
+      "concept": "a beach",
+      "effect": 2.48
+     },
+     {
+      "concept": "a boat",
+      "effect": 1.84
+     }
+    ]
+   ]
+  },
+  {
+   "img": "000000299553.jpg",
+   "msg": [
+    10,
+    18
+   ],
+   "tops": [
+    [
+     {
+      "concept": "people playing sports",
+      "effect": 1.57
+     },
+     {
+      "concept": "a park",
+      "effect": 1.12
+     }
+    ],
+    [
+     {
+      "concept": "a boat",
+      "effect": 0.9
+     },
+     {
+      "concept": "a street",
+      "effect": 0.83
+     }
+    ]
+   ]
+  },
+  {
+   "img": "000000216739.jpg",
+   "msg": [
+    13,
+    13
+   ],
+   "tops": [
+    [
+     {
+      "concept": "a giraffe",
+      "effect": 2.61
+     },
+     {
+      "concept": "a zebra",
+      "effect": 2.49
+     }
+    ],
+    [
+     {
+      "concept": "a giraffe",
+      "effect": 2.61
+     },
+     {
+      "concept": "a zebra",
+      "effect": 2.49
+     }
+    ]
+   ]
+  },
+  {
+   "img": "000000067180.jpg",
+   "msg": [
+    22,
+    22
+   ],
+   "tops": [
+    [
+     {
+      "concept": "an umbrella",
+      "effect": 1.65
+     },
+     {
+      "concept": "a bench",
+      "effect": 1.21
+     }
+    ],
+    [
+     {
+      "concept": "an umbrella",
+      "effect": 1.65
+     },
+     {
+      "concept": "a bench",
+      "effect": 1.21
+     }
+    ]
+   ]
+  },
+  {
+   "img": "000000002157.jpg",
+   "msg": [
+    5,
+    5
+   ],
+   "tops": [
+    [
+     {
+      "concept": "a cake",
+      "effect": 1.62
+     },
+     {
+      "concept": "a chef",
+      "effect": 1.36
+     }
+    ],
+    [
+     {
+      "concept": "a cake",
+      "effect": 1.62
+     },
+     {
+      "concept": "a chef",
+      "effect": 1.36
+     }
+    ]
+   ]
+  },
+  {
+   "img": "000000224222.jpg",
+   "msg": [
+    1,
+    15
+   ],
+   "tops": [
+    [
+     {
+      "concept": "a beach",
+      "effect": 2.48
+     },
+     {
+      "concept": "a boat",
+      "effect": 1.84
+     }
+    ],
+    [
+     {
+      "concept": "a handbag",
+      "effect": -1.13
+     },
+     {
+      "concept": "a bride and groom",
+      "effect": -1.02
+     }
+    ]
+   ]
+  },
+  {
+   "img": "000000024567.jpg",
+   "msg": [
+    5,
+    5
+   ],
+   "tops": [
+    [
+     {
+      "concept": "a cake",
+      "effect": 1.62
+     },
+     {
+      "concept": "a chef",
+      "effect": 1.36
+     }
+    ],
+    [
+     {
+      "concept": "a cake",
+      "effect": 1.62
+     },
+     {
+      "concept": "a chef",
+      "effect": 1.36
+     }
+    ]
+   ]
+  },
+  {
+   "img": "000000197796.jpg",
+   "msg": [
+    30,
+    30
+   ],
+   "tops": [
+    [
+     {
+      "concept": "a bathroom",
+      "effect": 3.46
+     },
+     {
+      "concept": "a toilet",
+      "effect": 3.41
+     }
+    ],
+    [
+     {
+      "concept": "a bathroom",
+      "effect": 3.46
+     },
+     {
+      "concept": "a toilet",
+      "effect": 3.41
+     }
+    ]
+   ]
+  },
+  {
+   "img": "000000157138.jpg",
+   "msg": [
+    7,
+    7
+   ],
+   "tops": [
+    [
+     {
+      "concept": "a bowl of food",
+      "effect": 2.23
+     },
+     {
+      "concept": "a wide shot",
+      "effect": -1.48
+     }
+    ],
+    [
+     {
+      "concept": "a bowl of food",
+      "effect": 2.23
+     },
+     {
+      "concept": "a wide shot",
+      "effect": -1.48
+     }
+    ]
+   ]
+  },
+  {
+   "img": "000000427338.jpg",
+   "msg": [
+    18,
+    8
+   ],
+   "tops": [
+    [
+     {
+      "concept": "a boat",
+      "effect": 0.9
+     },
+     {
+      "concept": "a street",
+      "effect": 0.83
+     }
+    ],
+    [
+     {
+      "concept": "a fire hydrant",
+      "effect": 2.29
+     },
+     {
+      "concept": "a parking meter",
+      "effect": 2.06
+     }
+    ]
+   ]
+  },
+  {
+   "img": "000000234366.jpg",
+   "msg": [
+    3,
+    3
+   ],
+   "tops": [
+    [
+     {
+      "concept": "a clock",
+      "effect": 2.08
+     },
+     {
+      "concept": "a church",
+      "effect": 2.05
+     }
+    ],
+    [
+     {
+      "concept": "a clock",
+      "effect": 2.08
+     },
+     {
+      "concept": "a church",
+      "effect": 2.05
+     }
+    ]
+   ]
+  },
+  {
+   "img": "000000001425.jpg",
+   "msg": [
+    9,
+    9
+   ],
+   "tops": [
+    [
+     {
+      "concept": "a pizza",
+      "effect": 2.34
+     },
+     {
+      "concept": "a bowl of food",
+      "effect": 2.02
+     }
+    ],
+    [
+     {
+      "concept": "a pizza",
+      "effect": 2.34
+     },
+     {
+      "concept": "a bowl of food",
+      "effect": 2.02
+     }
+    ]
+   ]
+  },
+  {
+   "img": "000000352618.jpg",
+   "msg": [
+    16,
+    16
+   ],
+   "tops": [
+    [
+     {
+      "concept": "a bowl of food",
+      "effect": 1.72
+     },
+     {
+      "concept": "a banana",
+      "effect": 1.64
+     }
+    ],
+    [
+     {
+      "concept": "a bowl of food",
+      "effect": 1.72
+     },
+     {
+      "concept": "a banana",
+      "effect": 1.64
+     }
+    ]
+   ]
+  },
+  {
+   "img": "000000500211.jpg",
+   "msg": [
+    22,
+    22
+   ],
+   "tops": [
+    [
+     {
+      "concept": "an umbrella",
+      "effect": 1.65
+     },
+     {
+      "concept": "a bench",
+      "effect": 1.21
+     }
+    ],
+    [
+     {
+      "concept": "an umbrella",
+      "effect": 1.65
+     },
+     {
+      "concept": "a bench",
+      "effect": 1.21
+     }
+    ]
+   ]
+  },
+  {
+   "img": "000000050380.jpg",
+   "msg": [
+    24,
+    24
+   ],
+   "tops": [
+    [
+     {
+      "concept": "a horse",
+      "effect": 2.07
+     },
+     {
+      "concept": "a farm",
+      "effect": 2.04
+     }
+    ],
+    [
+     {
+      "concept": "a horse",
+      "effect": 2.07
+     },
+     {
+      "concept": "a farm",
+      "effect": 2.04
+     }
+    ]
+   ]
+  },
+  {
+   "img": "000000133819.jpg",
+   "msg": [
+    23,
+    23
+   ],
+   "tops": [
+    [
+     {
+      "concept": "a bus",
+      "effect": 3.13
+     },
+     {
+      "concept": "a truck",
+      "effect": 1.5
+     }
+    ],
+    [
+     {
+      "concept": "a bus",
+      "effect": 3.13
+     },
+     {
+      "concept": "a truck",
+      "effect": 1.5
+     }
+    ]
+   ]
+  },
+  {
+   "img": "000000232348.jpg",
+   "msg": [
+    11,
+    11
+   ],
+   "tops": [
+    [
+     {
+      "concept": "a handbag",
+      "effect": 1.16
+     },
+     {
+      "concept": "a table",
+      "effect": 1.1
+     }
+    ],
+    [
+     {
+      "concept": "a handbag",
+      "effect": 1.16
+     },
+     {
+      "concept": "a table",
+      "effect": 1.1
+     }
+    ]
+   ]
+  },
+  {
+   "img": "000000085823.jpg",
+   "msg": [
+    13,
+    13
+   ],
+   "tops": [
+    [
+     {
+      "concept": "a giraffe",
+      "effect": 2.61
+     },
+     {
+      "concept": "a zebra",
+      "effect": 2.49
+     }
+    ],
+    [
+     {
+      "concept": "a giraffe",
+      "effect": 2.61
+     },
+     {
+      "concept": "a zebra",
+      "effect": 2.49
+     }
+    ]
+   ]
+  },
+  {
+   "img": "000000460929.jpg",
+   "msg": [
+    9,
+    9
+   ],
+   "tops": [
+    [
+     {
+      "concept": "a pizza",
+      "effect": 2.34
+     },
+     {
+      "concept": "a bowl of food",
+      "effect": 2.02
+     }
+    ],
+    [
+     {
+      "concept": "a pizza",
+      "effect": 2.34
+     },
+     {
+      "concept": "a bowl of food",
+      "effect": 2.02
+     }
+    ]
+   ]
+  },
+  {
+   "img": "000000076731.jpg",
+   "msg": [
+    29,
+    29
+   ],
+   "tops": [
+    [
+     {
+      "concept": "a laptop",
+      "effect": 2.55
+     },
+     {
+      "concept": "an office",
+      "effect": 1.77
+     }
+    ],
+    [
+     {
+      "concept": "a laptop",
+      "effect": 2.55
+     },
+     {
+      "concept": "an office",
+      "effect": 1.77
+     }
+    ]
+   ]
+  },
+  {
+   "img": "000000209757.jpg",
+   "msg": [
+    15,
+    15
+   ],
+   "tops": [
+    [
+     {
+      "concept": "a handbag",
+      "effect": -1.13
+     },
+     {
+      "concept": "a bride and groom",
+      "effect": -1.02
+     }
+    ],
+    [
+     {
+      "concept": "a handbag",
+      "effect": -1.13
+     },
+     {
+      "concept": "a bride and groom",
+      "effect": -1.02
+     }
+    ]
+   ]
+  },
+  {
+   "img": "000000492878.jpg",
+   "msg": [
+    30,
+    30
+   ],
+   "tops": [
+    [
+     {
+      "concept": "a bathroom",
+      "effect": 3.46
+     },
+     {
+      "concept": "a toilet",
+      "effect": 3.41
+     }
+    ],
+    [
+     {
+      "concept": "a bathroom",
+      "effect": 3.46
+     },
+     {
+      "concept": "a toilet",
+      "effect": 3.41
+     }
+    ]
+   ]
+  },
+  {
+   "img": "000000284764.jpg",
+   "msg": [
+    5,
+    5
+   ],
+   "tops": [
+    [
+     {
+      "concept": "a cake",
+      "effect": 1.62
+     },
+     {
+      "concept": "a chef",
+      "effect": 1.36
+     }
+    ],
+    [
+     {
+      "concept": "a cake",
+      "effect": 1.62
+     },
+     {
+      "concept": "a chef",
+      "effect": 1.36
+     }
+    ]
+   ]
+  },
+  {
+   "img": "000000195918.jpg",
+   "msg": [
+    29,
+    29
+   ],
+   "tops": [
+    [
+     {
+      "concept": "a laptop",
+      "effect": 2.55
+     },
+     {
+      "concept": "an office",
+      "effect": 1.77
+     }
+    ],
+    [
+     {
+      "concept": "a laptop",
+      "effect": 2.55
+     },
+     {
+      "concept": "an office",
+      "effect": 1.77
+     }
+    ]
+   ]
+  },
+  {
+   "img": "000000497867.jpg",
+   "msg": [
+    23,
+    23
+   ],
+   "tops": [
+    [
+     {
+      "concept": "a bus",
+      "effect": 3.13
+     },
+     {
+      "concept": "a truck",
+      "effect": 1.5
+     }
+    ],
+    [
+     {
+      "concept": "a bus",
+      "effect": 3.13
+     },
+     {
+      "concept": "a truck",
+      "effect": 1.5
+     }
+    ]
+   ]
+  },
+  {
+   "img": "000000415727.jpg",
+   "msg": [
+    2,
+    2
+   ],
+   "tops": [
+    [
+     {
+      "concept": "people playing sports",
+      "effect": 2.01
+     },
+     {
+      "concept": "an athlete",
+      "effect": 1.7
+     }
+    ],
+    [
+     {
+      "concept": "people playing sports",
+      "effect": 2.01
+     },
+     {
+      "concept": "an athlete",
+      "effect": 1.7
+     }
+    ]
+   ]
+  },
+  {
+   "img": "000000403584.jpg",
+   "msg": [
+    1,
+    1
+   ],
+   "tops": [
+    [
+     {
+      "concept": "a beach",
+      "effect": 2.48
+     },
+     {
+      "concept": "a boat",
+      "effect": 1.84
+     }
+    ],
+    [
+     {
+      "concept": "a beach",
+      "effect": 2.48
+     },
+     {
+      "concept": "a boat",
+      "effect": 1.84
+     }
+    ]
+   ]
+  },
+  {
+   "img": "000000472030.jpg",
+   "msg": [
+    11,
+    11
+   ],
+   "tops": [
+    [
+     {
+      "concept": "a handbag",
+      "effect": 1.16
+     },
+     {
+      "concept": "a table",
+      "effect": 1.1
+     }
+    ],
+    [
+     {
+      "concept": "a handbag",
+      "effect": 1.16
+     },
+     {
+      "concept": "a table",
+      "effect": 1.1
+     }
+    ]
+   ]
+  },
+  {
+   "img": "000000243495.jpg",
+   "msg": [
+    30,
+    30
+   ],
+   "tops": [
+    [
+     {
+      "concept": "a bathroom",
+      "effect": 3.46
+     },
+     {
+      "concept": "a toilet",
+      "effect": 3.41
+     }
+    ],
+    [
+     {
+      "concept": "a bathroom",
+      "effect": 3.46
+     },
+     {
+      "concept": "a toilet",
+      "effect": 3.41
+     }
+    ]
+   ]
+  },
+  {
+   "img": "000000381360.jpg",
+   "msg": [
+    1,
+    15
+   ],
+   "tops": [
+    [
+     {
+      "concept": "a beach",
+      "effect": 2.48
+     },
+     {
+      "concept": "a boat",
+      "effect": 1.84
+     }
+    ],
+    [
+     {
+      "concept": "a handbag",
+      "effect": -1.13
+     },
+     {
+      "concept": "a bride and groom",
+      "effect": -1.02
+     }
+    ]
+   ]
+  },
+  {
+   "img": "000000450758.jpg",
+   "msg": [
+    13,
+    13
+   ],
+   "tops": [
+    [
+     {
+      "concept": "a giraffe",
+      "effect": 2.61
+     },
+     {
+      "concept": "a zebra",
+      "effect": 2.49
+     }
+    ],
+    [
+     {
+      "concept": "a giraffe",
+      "effect": 2.61
+     },
+     {
+      "concept": "a zebra",
+      "effect": 2.49
+     }
+    ]
+   ]
+  },
+  {
+   "img": "000000323355.jpg",
+   "msg": [
+    5,
+    5
+   ],
+   "tops": [
+    [
+     {
+      "concept": "a cake",
+      "effect": 1.62
+     },
+     {
+      "concept": "a chef",
+      "effect": 1.36
+     }
+    ],
+    [
+     {
+      "concept": "a cake",
+      "effect": 1.62
+     },
+     {
+      "concept": "a chef",
+      "effect": 1.36
+     }
+    ]
+   ]
+  },
+  {
+   "img": "000000289586.jpg",
+   "msg": [
+    13,
+    13
+   ],
+   "tops": [
+    [
+     {
+      "concept": "a giraffe",
+      "effect": 2.61
+     },
+     {
+      "concept": "a zebra",
+      "effect": 2.49
+     }
+    ],
+    [
+     {
+      "concept": "a giraffe",
+      "effect": 2.61
+     },
+     {
+      "concept": "a zebra",
+      "effect": 2.49
+     }
+    ]
+   ]
+  },
+  {
+   "img": "000000039484.jpg",
+   "msg": [
+    28,
+    3
+   ],
+   "tops": [
+    [
+     {
+      "concept": "a sign",
+      "effect": 2.74
+     },
+     {
+      "concept": "a stop sign",
+      "effect": 2.6
+     }
+    ],
+    [
+     {
+      "concept": "a clock",
+      "effect": 2.08
+     },
+     {
+      "concept": "a church",
+      "effect": 2.05
+     }
+    ]
+   ]
+  },
+  {
+   "img": "000000416837.jpg",
+   "msg": [
+    24,
+    24
+   ],
+   "tops": [
+    [
+     {
+      "concept": "a horse",
+      "effect": 2.07
+     },
+     {
+      "concept": "a farm",
+      "effect": 2.04
+     }
+    ],
+    [
+     {
+      "concept": "a horse",
+      "effect": 2.07
+     },
+     {
+      "concept": "a farm",
+      "effect": 2.04
+     }
+    ]
+   ]
+  },
+  {
+   "img": "000000511453.jpg",
+   "msg": [
+    9,
+    9
+   ],
+   "tops": [
+    [
+     {
+      "concept": "a pizza",
+      "effect": 2.34
+     },
+     {
+      "concept": "a bowl of food",
+      "effect": 2.02
+     }
+    ],
+    [
+     {
+      "concept": "a pizza",
+      "effect": 2.34
+     },
+     {
+      "concept": "a bowl of food",
+      "effect": 2.02
+     }
+    ]
+   ]
+  },
+  {
+   "img": "000000551815.jpg",
+   "msg": [
+    17,
+    17
+   ],
+   "tops": [
+    [
+     {
+      "concept": "a cat",
+      "effect": 2.29
+     },
+     {
+      "concept": "a kitten",
+      "effect": 2.06
+     }
+    ],
+    [
+     {
+      "concept": "a cat",
+      "effect": 2.29
+     },
+     {
+      "concept": "a kitten",
+      "effect": 2.06
+     }
+    ]
+   ]
+  },
+  {
+   "img": "000000566042.jpg",
+   "msg": [
+    13,
+    13
+   ],
+   "tops": [
+    [
+     {
+      "concept": "a giraffe",
+      "effect": 2.61
+     },
+     {
+      "concept": "a zebra",
+      "effect": 2.49
+     }
+    ],
+    [
+     {
+      "concept": "a giraffe",
+      "effect": 2.61
+     },
+     {
+      "concept": "a zebra",
+      "effect": 2.49
+     }
+    ]
+   ]
+  },
+  {
+   "img": "000000434297.jpg",
+   "msg": [
+    7,
+    7
+   ],
+   "tops": [
+    [
+     {
+      "concept": "a bowl of food",
+      "effect": 2.23
+     },
+     {
+      "concept": "a wide shot",
+      "effect": -1.48
+     }
+    ],
+    [
+     {
+      "concept": "a bowl of food",
+      "effect": 2.23
+     },
+     {
+      "concept": "a wide shot",
+      "effect": -1.48
+     }
+    ]
+   ]
+  },
+  {
+   "img": "000000433103.jpg",
+   "msg": [
+    20,
+    20
+   ],
+   "tops": [
+    [
+     {
+      "concept": "a musician",
+      "effect": 1.24
+     },
+     {
+      "concept": "a person",
+      "effect": 1.18
+     }
+    ],
+    [
+     {
+      "concept": "a musician",
+      "effect": 1.24
+     },
+     {
+      "concept": "a person",
+      "effect": 1.18
+     }
+    ]
+   ]
+  },
+  {
+   "img": "000000292024.jpg",
+   "msg": [
+    9,
+    9
+   ],
+   "tops": [
+    [
+     {
+      "concept": "a pizza",
+      "effect": 2.34
+     },
+     {
+      "concept": "a bowl of food",
+      "effect": 2.02
+     }
+    ],
+    [
+     {
+      "concept": "a pizza",
+      "effect": 2.34
+     },
+     {
+      "concept": "a bowl of food",
+      "effect": 2.02
+     }
+    ]
+   ]
+  },
+  {
+   "img": "000000183104.jpg",
+   "msg": [
+    13,
+    26
+   ],
+   "tops": [
+    [
+     {
+      "concept": "a giraffe",
+      "effect": 2.61
+     },
+     {
+      "concept": "a zebra",
+      "effect": 2.49
+     }
+    ],
+    [
+     {
+      "concept": "a bird",
+      "effect": 2.52
+     },
+     {
+      "concept": "a forest",
+      "effect": 1.12
+     }
+    ]
+   ]
+  },
+  {
+   "img": "000000483667.jpg",
+   "msg": [
+    20,
+    20
+   ],
+   "tops": [
+    [
+     {
+      "concept": "a musician",
+      "effect": 1.24
+     },
+     {
+      "concept": "a person",
+      "effect": 1.18
+     }
+    ],
+    [
+     {
+      "concept": "a musician",
+      "effect": 1.24
+     },
+     {
+      "concept": "a person",
+      "effect": 1.18
+     }
+    ]
+   ]
+  },
+  {
+   "img": "000000577182.jpg",
+   "msg": [
+    8,
+    26
+   ],
+   "tops": [
+    [
+     {
+      "concept": "a fire hydrant",
+      "effect": 2.29
+     },
+     {
+      "concept": "a parking meter",
+      "effect": 2.06
+     }
+    ],
+    [
+     {
+      "concept": "a bird",
+      "effect": 2.52
+     },
+     {
+      "concept": "a forest",
+      "effect": 1.12
+     }
+    ]
+   ]
+  },
+  {
+   "img": "000000254016.jpg",
+   "msg": [
+    7,
+    5
+   ],
+   "tops": [
+    [
+     {
+      "concept": "a bowl of food",
+      "effect": 2.23
+     },
+     {
+      "concept": "a wide shot",
+      "effect": -1.48
+     }
+    ],
+    [
+     {
+      "concept": "a cake",
+      "effect": 1.62
+     },
+     {
+      "concept": "a chef",
+      "effect": 1.36
+     }
+    ]
+   ]
+  },
+  {
+   "img": "000000518213.jpg",
+   "msg": [
+    24,
+    24
+   ],
+   "tops": [
+    [
+     {
+      "concept": "a horse",
+      "effect": 2.07
+     },
+     {
+      "concept": "a farm",
+      "effect": 2.04
+     }
+    ],
+    [
+     {
+      "concept": "a horse",
+      "effect": 2.07
+     },
+     {
+      "concept": "a farm",
+      "effect": 2.04
+     }
+    ]
+   ]
+  },
+  {
+   "img": "000000488385.jpg",
+   "msg": [
+    19,
+    19
+   ],
+   "tops": [
+    [
+     {
+      "concept": "a motorcycle",
+      "effect": 2.3
+     },
+     {
+      "concept": "a bicycle",
+      "effect": 1.44
+     }
+    ],
+    [
+     {
+      "concept": "a motorcycle",
+      "effect": 2.3
+     },
+     {
+      "concept": "a bicycle",
+      "effect": 1.44
+     }
+    ]
+   ]
+  },
+  {
+   "img": "000000309173.jpg",
+   "msg": [
+    28,
+    28
+   ],
+   "tops": [
+    [
+     {
+      "concept": "a sign",
+      "effect": 2.74
+     },
+     {
+      "concept": "a stop sign",
+      "effect": 2.6
+     }
+    ],
+    [
+     {
+      "concept": "a sign",
+      "effect": 2.74
+     },
+     {
+      "concept": "a stop sign",
+      "effect": 2.6
+     }
+    ]
+   ]
+  },
+  {
+   "img": "000000351096.jpg",
+   "msg": [
+    11,
+    11
+   ],
+   "tops": [
+    [
+     {
+      "concept": "a handbag",
+      "effect": 1.16
+     },
+     {
+      "concept": "a table",
+      "effect": 1.1
+     }
+    ],
+    [
+     {
+      "concept": "a handbag",
+      "effect": 1.16
+     },
+     {
+      "concept": "a table",
+      "effect": 1.1
+     }
+    ]
+   ]
+  },
+  {
+   "img": "000000155443.jpg",
+   "msg": [
+    4,
+    4
+   ],
+   "tops": [
+    [
+     {
+      "concept": "a train",
+      "effect": 2.28
+     },
+     {
+      "concept": "an airplane",
+      "effect": 1.67
+     }
+    ],
+    [
+     {
+      "concept": "a train",
+      "effect": 2.28
+     },
+     {
+      "concept": "an airplane",
+      "effect": 1.67
+     }
+    ]
+   ]
+  },
+  {
+   "img": "000000025228.jpg",
+   "msg": [
+    1,
+    1
+   ],
+   "tops": [
+    [
+     {
+      "concept": "a beach",
+      "effect": 2.48
+     },
+     {
+      "concept": "a boat",
+      "effect": 1.84
+     }
+    ],
+    [
+     {
+      "concept": "a beach",
+      "effect": 2.48
+     },
+     {
+      "concept": "a boat",
+      "effect": 1.84
+     }
+    ]
+   ]
+  },
+  {
+   "img": "000000035963.jpg",
+   "msg": [
+    12,
+    12
+   ],
+   "tops": [
+    [
+     {
+      "concept": "a bear",
+      "effect": 2.74
+     },
+     {
+      "concept": "a puppy",
+      "effect": 1.38
+     }
+    ],
+    [
+     {
+      "concept": "a bear",
+      "effect": 2.74
+     },
+     {
+      "concept": "a puppy",
+      "effect": 1.38
+     }
+    ]
+   ]
+  },
+  {
+   "img": "000000038678.jpg",
+   "msg": [
+    5,
+    5
+   ],
+   "tops": [
+    [
+     {
+      "concept": "a cake",
+      "effect": 1.62
+     },
+     {
+      "concept": "a chef",
+      "effect": 1.36
+     }
+    ],
+    [
+     {
+      "concept": "a cake",
+      "effect": 1.62
+     },
+     {
+      "concept": "a chef",
+      "effect": 1.36
+     }
+    ]
+   ]
+  },
+  {
+   "img": "000000248631.jpg",
+   "msg": [
+    29,
+    29
+   ],
+   "tops": [
+    [
+     {
+      "concept": "a laptop",
+      "effect": 2.55
+     },
+     {
+      "concept": "an office",
+      "effect": 1.77
+     }
+    ],
+    [
+     {
+      "concept": "a laptop",
+      "effect": 2.55
+     },
+     {
+      "concept": "an office",
+      "effect": 1.77
+     }
+    ]
+   ]
+  },
+  {
+   "img": "000000539962.jpg",
+   "msg": [
+    1,
+    1
+   ],
+   "tops": [
+    [
+     {
+      "concept": "a beach",
+      "effect": 2.48
+     },
+     {
+      "concept": "a boat",
+      "effect": 1.84
+     }
+    ],
+    [
+     {
+      "concept": "a beach",
+      "effect": 2.48
+     },
+     {
+      "concept": "a boat",
+      "effect": 1.84
+     }
+    ]
+   ]
+  },
+  {
+   "img": "000000566758.jpg",
+   "msg": [
+    23,
+    23
+   ],
+   "tops": [
+    [
+     {
+      "concept": "a bus",
+      "effect": 3.13
+     },
+     {
+      "concept": "a truck",
+      "effect": 1.5
+     }
+    ],
+    [
+     {
+      "concept": "a bus",
+      "effect": 3.13
+     },
+     {
+      "concept": "a truck",
+      "effect": 1.5
+     }
+    ]
+   ]
+  },
+  {
+   "img": "000000098261.jpg",
+   "msg": [
+    26,
+    26
+   ],
+   "tops": [
+    [
+     {
+      "concept": "a bird",
+      "effect": 2.52
+     },
+     {
+      "concept": "a forest",
+      "effect": 1.12
+     }
+    ],
+    [
+     {
+      "concept": "a bird",
+      "effect": 2.52
+     },
+     {
+      "concept": "a forest",
+      "effect": 1.12
+     }
+    ]
+   ]
+  },
+  {
+   "img": "000000423104.jpg",
+   "msg": [
+    2,
+    2
+   ],
+   "tops": [
+    [
+     {
+      "concept": "people playing sports",
+      "effect": 2.01
+     },
+     {
+      "concept": "an athlete",
+      "effect": 1.7
+     }
+    ],
+    [
+     {
+      "concept": "people playing sports",
+      "effect": 2.01
+     },
+     {
+      "concept": "an athlete",
+      "effect": 1.7
+     }
+    ]
+   ]
+  },
+  {
+   "img": "000000419312.jpg",
+   "msg": [
+    7,
+    9
+   ],
+   "tops": [
+    [
+     {
+      "concept": "a bowl of food",
+      "effect": 2.23
+     },
+     {
+      "concept": "a wide shot",
+      "effect": -1.48
+     }
+    ],
+    [
+     {
+      "concept": "a pizza",
+      "effect": 2.34
+     },
+     {
+      "concept": "a bowl of food",
+      "effect": 2.02
+     }
+    ]
+   ]
+  },
+  {
+   "img": "000000007816.jpg",
+   "msg": [
+    19,
+    19
+   ],
+   "tops": [
+    [
+     {
+      "concept": "a motorcycle",
+      "effect": 2.3
+     },
+     {
+      "concept": "a bicycle",
+      "effect": 1.44
+     }
+    ],
+    [
+     {
+      "concept": "a motorcycle",
+      "effect": 2.3
+     },
+     {
+      "concept": "a bicycle",
+      "effect": 1.44
+     }
+    ]
+   ]
+  },
+  {
+   "img": "000000523241.jpg",
+   "msg": [
+    28,
+    28
+   ],
+   "tops": [
+    [
+     {
+      "concept": "a sign",
+      "effect": 2.74
+     },
+     {
+      "concept": "a stop sign",
+      "effect": 2.6
+     }
+    ],
+    [
+     {
+      "concept": "a sign",
+      "effect": 2.74
+     },
+     {
+      "concept": "a stop sign",
+      "effect": 2.6
+     }
+    ]
+   ]
+  },
+  {
+   "img": "000000543043.jpg",
+   "msg": [
+    23,
+    23
+   ],
+   "tops": [
+    [
+     {
+      "concept": "a bus",
+      "effect": 3.13
+     },
+     {
+      "concept": "a truck",
+      "effect": 1.5
+     }
+    ],
+    [
+     {
+      "concept": "a bus",
+      "effect": 3.13
+     },
+     {
+      "concept": "a truck",
+      "effect": 1.5
+     }
+    ]
+   ]
+  },
+  {
+   "img": "000000014473.jpg",
+   "msg": [
+    4,
+    4
+   ],
+   "tops": [
+    [
+     {
+      "concept": "a train",
+      "effect": 2.28
+     },
+     {
+      "concept": "an airplane",
+      "effect": 1.67
+     }
+    ],
+    [
+     {
+      "concept": "a train",
+      "effect": 2.28
+     },
+     {
+      "concept": "an airplane",
+      "effect": 1.67
+     }
+    ]
+   ]
+  },
+  {
+   "img": "000000557672.jpg",
+   "msg": [
+    22,
+    22
+   ],
+   "tops": [
+    [
+     {
+      "concept": "an umbrella",
+      "effect": 1.65
+     },
+     {
+      "concept": "a bench",
+      "effect": 1.21
+     }
+    ],
+    [
+     {
+      "concept": "an umbrella",
+      "effect": 1.65
+     },
+     {
+      "concept": "a bench",
+      "effect": 1.21
+     }
+    ]
+   ]
+  },
+  {
+   "img": "000000537802.jpg",
+   "msg": [
+    12,
+    12
+   ],
+   "tops": [
+    [
+     {
+      "concept": "a bear",
+      "effect": 2.74
+     },
+     {
+      "concept": "a puppy",
+      "effect": 1.38
+     }
+    ],
+    [
+     {
+      "concept": "a bear",
+      "effect": 2.74
+     },
+     {
+      "concept": "a puppy",
+      "effect": 1.38
+     }
+    ]
+   ]
+  },
+  {
+   "img": "000000019786.jpg",
+   "msg": [
+    25,
+    25
+   ],
+   "tops": [
+    [
+     {
+      "concept": "a child",
+      "effect": 1.41
+     },
+     {
+      "concept": "a baby",
+      "effect": 1.16
+     }
+    ],
+    [
+     {
+      "concept": "a child",
+      "effect": 1.41
+     },
+     {
+      "concept": "a baby",
+      "effect": 1.16
+     }
+    ]
+   ]
+  },
+  {
+   "img": "000000132703.jpg",
+   "msg": [
+    15,
+    15
+   ],
+   "tops": [
+    [
+     {
+      "concept": "a handbag",
+      "effect": -1.13
+     },
+     {
+      "concept": "a bride and groom",
+      "effect": -1.02
+     }
+    ],
+    [
+     {
+      "concept": "a handbag",
+      "effect": -1.13
+     },
+     {
+      "concept": "a bride and groom",
+      "effect": -1.02
+     }
+    ]
+   ]
+  },
+  {
+   "img": "000000371749.jpg",
+   "msg": [
+    25,
+    25
+   ],
+   "tops": [
+    [
+     {
+      "concept": "a child",
+      "effect": 1.41
+     },
+     {
+      "concept": "a baby",
+      "effect": 1.16
+     }
+    ],
+    [
+     {
+      "concept": "a child",
+      "effect": 1.41
+     },
+     {
+      "concept": "a baby",
+      "effect": 1.16
+     }
+    ]
+   ]
+  },
+  {
+   "img": "000000187236.jpg",
+   "msg": [
+    17,
+    17
+   ],
+   "tops": [
+    [
+     {
+      "concept": "a cat",
+      "effect": 2.29
+     },
+     {
+      "concept": "a kitten",
+      "effect": 2.06
+     }
+    ],
+    [
+     {
+      "concept": "a cat",
+      "effect": 2.29
+     },
+     {
+      "concept": "a kitten",
+      "effect": 2.06
+     }
+    ]
+   ]
+  },
+  {
+   "img": "000000350002.jpg",
+   "msg": [
+    20,
+    20
+   ],
+   "tops": [
+    [
+     {
+      "concept": "a musician",
+      "effect": 1.24
+     },
+     {
+      "concept": "a person",
+      "effect": 1.18
+     }
+    ],
+    [
+     {
+      "concept": "a musician",
+      "effect": 1.24
+     },
+     {
+      "concept": "a person",
+      "effect": 1.18
+     }
+    ]
+   ]
+  },
+  {
+   "img": "000000402765.jpg",
+   "msg": [
+    29,
+    29
+   ],
+   "tops": [
+    [
+     {
+      "concept": "a laptop",
+      "effect": 2.55
+     },
+     {
+      "concept": "an office",
+      "effect": 1.77
+     }
+    ],
+    [
+     {
+      "concept": "a laptop",
+      "effect": 2.55
+     },
+     {
+      "concept": "an office",
+      "effect": 1.77
+     }
+    ]
+   ]
+  },
+  {
+   "img": "000000513484.jpg",
+   "msg": [
+    12,
+    12
+   ],
+   "tops": [
+    [
+     {
+      "concept": "a bear",
+      "effect": 2.74
+     },
+     {
+      "concept": "a puppy",
+      "effect": 1.38
+     }
+    ],
+    [
+     {
+      "concept": "a bear",
+      "effect": 2.74
+     },
+     {
+      "concept": "a puppy",
+      "effect": 1.38
+     }
+    ]
+   ]
+  },
+  {
+   "img": "000000295420.jpg",
+   "msg": [
+    23,
+    23
+   ],
+   "tops": [
+    [
+     {
+      "concept": "a bus",
+      "effect": 3.13
+     },
+     {
+      "concept": "a truck",
+      "effect": 1.5
+     }
+    ],
+    [
+     {
+      "concept": "a bus",
+      "effect": 3.13
+     },
+     {
+      "concept": "a truck",
+      "effect": 1.5
+     }
+    ]
+   ]
+  },
+  {
+   "img": "000000230983.jpg",
+   "msg": [
+    15,
+    15
+   ],
+   "tops": [
+    [
+     {
+      "concept": "a handbag",
+      "effect": -1.13
+     },
+     {
+      "concept": "a bride and groom",
+      "effect": -1.02
+     }
+    ],
+    [
+     {
+      "concept": "a handbag",
+      "effect": -1.13
+     },
+     {
+      "concept": "a bride and groom",
+      "effect": -1.02
+     }
+    ]
+   ]
+  },
+  {
+   "img": "000000468501.jpg",
+   "msg": [
+    25,
+    25
+   ],
+   "tops": [
+    [
+     {
+      "concept": "a child",
+      "effect": 1.41
+     },
+     {
+      "concept": "a baby",
+      "effect": 1.16
+     }
+    ],
+    [
+     {
+      "concept": "a child",
+      "effect": 1.41
+     },
+     {
+      "concept": "a baby",
+      "effect": 1.16
+     }
+    ]
+   ]
+  },
+  {
+   "img": "000000162543.jpg",
+   "msg": [
+    13,
+    13
+   ],
+   "tops": [
+    [
+     {
+      "concept": "a giraffe",
+      "effect": 2.61
+     },
+     {
+      "concept": "a zebra",
+      "effect": 2.49
+     }
+    ],
+    [
+     {
+      "concept": "a giraffe",
+      "effect": 2.61
+     },
+     {
+      "concept": "a zebra",
+      "effect": 2.49
+     }
+    ]
+   ]
+  },
+  {
+   "img": "000000573008.jpg",
+   "msg": [
+    1,
+    3
+   ],
+   "tops": [
+    [
+     {
+      "concept": "a beach",
+      "effect": 2.48
+     },
+     {
+      "concept": "a boat",
+      "effect": 1.84
+     }
+    ],
+    [
+     {
+      "concept": "a clock",
+      "effect": 2.08
+     },
+     {
+      "concept": "a church",
+      "effect": 2.05
+     }
+    ]
+   ]
+  },
+  {
+   "img": "000000177861.jpg",
+   "msg": [
+    18,
+    18
+   ],
+   "tops": [
+    [
+     {
+      "concept": "a boat",
+      "effect": 0.9
+     },
+     {
+      "concept": "a street",
+      "effect": 0.83
+     }
+    ],
+    [
+     {
+      "concept": "a boat",
+      "effect": 0.9
+     },
+     {
+      "concept": "a street",
+      "effect": 0.83
+     }
+    ]
+   ]
+  },
+  {
+   "img": "000000284106.jpg",
+   "msg": [
+    7,
+    9
+   ],
+   "tops": [
+    [
+     {
+      "concept": "a bowl of food",
+      "effect": 2.23
+     },
+     {
+      "concept": "a wide shot",
+      "effect": -1.48
+     }
+    ],
+    [
+     {
+      "concept": "a pizza",
+      "effect": 2.34
+     },
+     {
+      "concept": "a bowl of food",
+      "effect": 2.02
+     }
+    ]
+   ]
+  },
+  {
+   "img": "000000350148.jpg",
+   "msg": [
+    5,
+    5
+   ],
+   "tops": [
+    [
+     {
+      "concept": "a cake",
+      "effect": 1.62
+     },
+     {
+      "concept": "a chef",
+      "effect": 1.36
+     }
+    ],
+    [
+     {
+      "concept": "a cake",
+      "effect": 1.62
+     },
+     {
+      "concept": "a chef",
+      "effect": 1.36
+     }
+    ]
+   ]
+  },
+  {
+   "img": "000000468233.jpg",
+   "msg": [
+    29,
+    29
+   ],
+   "tops": [
+    [
+     {
+      "concept": "a laptop",
+      "effect": 2.55
+     },
+     {
+      "concept": "an office",
+      "effect": 1.77
+     }
+    ],
+    [
+     {
+      "concept": "a laptop",
+      "effect": 2.55
+     },
+     {
+      "concept": "an office",
+      "effect": 1.77
+     }
+    ]
+   ]
+  },
+  {
+   "img": "000000024144.jpg",
+   "msg": [
+    9,
+    9
+   ],
+   "tops": [
+    [
+     {
+      "concept": "a pizza",
+      "effect": 2.34
+     },
+     {
+      "concept": "a bowl of food",
+      "effect": 2.02
+     }
+    ],
+    [
+     {
+      "concept": "a pizza",
+      "effect": 2.34
+     },
+     {
+      "concept": "a bowl of food",
+      "effect": 2.02
+     }
+    ]
+   ]
+  },
+  {
+   "img": "000000026204.jpg",
+   "msg": [
+    23,
+    23
+   ],
+   "tops": [
+    [
+     {
+      "concept": "a bus",
+      "effect": 3.13
+     },
+     {
+      "concept": "a truck",
+      "effect": 1.5
+     }
+    ],
+    [
+     {
+      "concept": "a bus",
+      "effect": 3.13
+     },
+     {
+      "concept": "a truck",
+      "effect": 1.5
+     }
+    ]
+   ]
+  },
+  {
+   "img": "000000335450.jpg",
+   "msg": [
+    24,
+    24
+   ],
+   "tops": [
+    [
+     {
+      "concept": "a horse",
+      "effect": 2.07
+     },
+     {
+      "concept": "a farm",
+      "effect": 2.04
+     }
+    ],
+    [
+     {
+      "concept": "a horse",
+      "effect": 2.07
+     },
+     {
+      "concept": "a farm",
+      "effect": 2.04
+     }
+    ]
+   ]
+  },
+  {
+   "img": "000000529528.jpg",
+   "msg": [
+    16,
+    7
+   ],
+   "tops": [
+    [
+     {
+      "concept": "a bowl of food",
+      "effect": 1.72
+     },
+     {
+      "concept": "a banana",
+      "effect": 1.64
+     }
+    ],
+    [
+     {
+      "concept": "a bowl of food",
+      "effect": 2.23
+     },
+     {
+      "concept": "a wide shot",
+      "effect": -1.48
+     }
+    ]
+   ]
+  },
+  {
+   "img": "000000300913.jpg",
+   "msg": [
+    17,
+    17
+   ],
+   "tops": [
+    [
+     {
+      "concept": "a cat",
+      "effect": 2.29
+     },
+     {
+      "concept": "a kitten",
+      "effect": 2.06
+     }
+    ],
+    [
+     {
+      "concept": "a cat",
+      "effect": 2.29
+     },
+     {
+      "concept": "a kitten",
+      "effect": 2.06
+     }
+    ]
+   ]
+  },
+  {
+   "img": "000000322610.jpg",
+   "msg": [
+    22,
+    22
+   ],
+   "tops": [
+    [
+     {
+      "concept": "an umbrella",
+      "effect": 1.65
+     },
+     {
+      "concept": "a bench",
+      "effect": 1.21
+     }
+    ],
+    [
+     {
+      "concept": "an umbrella",
+      "effect": 1.65
+     },
+     {
+      "concept": "a bench",
+      "effect": 1.21
+     }
+    ]
+   ]
+  },
+  {
+   "img": "000000493442.jpg",
+   "msg": [
+    31,
+    31
+   ],
+   "tops": [
+    [
+     {
+      "concept": "a snowy field",
+      "effect": 2.23
+     },
+     {
+      "concept": "a mountain",
+      "effect": 1.68
+     }
+    ],
+    [
+     {
+      "concept": "a snowy field",
+      "effect": 2.23
+     },
+     {
+      "concept": "a mountain",
+      "effect": 1.68
+     }
+    ]
+   ]
+  },
+  {
+   "img": "000000509008.jpg",
+   "msg": [
+    23,
+    23
+   ],
+   "tops": [
+    [
+     {
+      "concept": "a bus",
+      "effect": 3.13
+     },
+     {
+      "concept": "a truck",
+      "effect": 1.5
+     }
+    ],
+    [
+     {
+      "concept": "a bus",
+      "effect": 3.13
+     },
+     {
+      "concept": "a truck",
+      "effect": 1.5
+     }
+    ]
+   ]
+  },
+  {
+   "img": "000000295231.jpg",
+   "msg": [
+    24,
+    24
+   ],
+   "tops": [
+    [
+     {
+      "concept": "a horse",
+      "effect": 2.07
+     },
+     {
+      "concept": "a farm",
+      "effect": 2.04
+     }
+    ],
+    [
+     {
+      "concept": "a horse",
+      "effect": 2.07
+     },
+     {
+      "concept": "a farm",
+      "effect": 2.04
+     }
+    ]
+   ]
+  },
+  {
+   "img": "000000215259.jpg",
+   "msg": [
+    25,
+    25
+   ],
+   "tops": [
+    [
+     {
+      "concept": "a child",
+      "effect": 1.41
+     },
+     {
+      "concept": "a baby",
+      "effect": 1.16
+     }
+    ],
+    [
+     {
+      "concept": "a child",
+      "effect": 1.41
+     },
+     {
+      "concept": "a baby",
+      "effect": 1.16
+     }
+    ]
+   ]
+  },
+  {
+   "img": "000000428454.jpg",
+   "msg": [
+    10,
+    31
+   ],
+   "tops": [
+    [
+     {
+      "concept": "people playing sports",
+      "effect": 1.57
+     },
+     {
+      "concept": "a park",
+      "effect": 1.12
+     }
+    ],
+    [
+     {
+      "concept": "a snowy field",
+      "effect": 2.23
+     },
+     {
+      "concept": "a mountain",
+      "effect": 1.68
+     }
+    ]
+   ]
+  },
+  {
+   "img": "000000016249.jpg",
+   "msg": [
+    22,
+    22
+   ],
+   "tops": [
+    [
+     {
+      "concept": "an umbrella",
+      "effect": 1.65
+     },
+     {
+      "concept": "a bench",
+      "effect": 1.21
+     }
+    ],
+    [
+     {
+      "concept": "an umbrella",
+      "effect": 1.65
+     },
+     {
+      "concept": "a bench",
+      "effect": 1.21
+     }
+    ]
+   ]
+  },
+  {
+   "img": "000000424975.jpg",
+   "msg": [
+    8,
+    8
+   ],
+   "tops": [
+    [
+     {
+      "concept": "a fire hydrant",
+      "effect": 2.29
+     },
+     {
+      "concept": "a parking meter",
+      "effect": 2.06
+     }
+    ],
+    [
+     {
+      "concept": "a fire hydrant",
+      "effect": 2.29
+     },
+     {
+      "concept": "a parking meter",
+      "effect": 2.06
+     }
+    ]
+   ]
+  },
+  {
+   "img": "000000426253.jpg",
+   "msg": [
+    7,
+    7
+   ],
+   "tops": [
+    [
+     {
+      "concept": "a bowl of food",
+      "effect": 2.23
+     },
+     {
+      "concept": "a wide shot",
+      "effect": -1.48
+     }
+    ],
+    [
+     {
+      "concept": "a bowl of food",
+      "effect": 2.23
+     },
+     {
+      "concept": "a wide shot",
+      "effect": -1.48
+     }
+    ]
+   ]
+  },
+  {
+   "img": "000000343561.jpg",
+   "msg": [
+    19,
+    19
+   ],
+   "tops": [
+    [
+     {
+      "concept": "a motorcycle",
+      "effect": 2.3
+     },
+     {
+      "concept": "a bicycle",
+      "effect": 1.44
+     }
+    ],
+    [
+     {
+      "concept": "a motorcycle",
+      "effect": 2.3
+     },
+     {
+      "concept": "a bicycle",
+      "effect": 1.44
+     }
+    ]
+   ]
+  },
+  {
+   "img": "000000276018.jpg",
+   "msg": [
+    10,
+    10
+   ],
+   "tops": [
+    [
+     {
+      "concept": "people playing sports",
+      "effect": 1.57
+     },
+     {
+      "concept": "a park",
+      "effect": 1.12
+     }
+    ],
+    [
+     {
+      "concept": "people playing sports",
+      "effect": 1.57
+     },
+     {
+      "concept": "a park",
+      "effect": 1.12
+     }
+    ]
+   ]
+  },
+  {
+   "img": "000000360097.jpg",
+   "msg": [
+    18,
+    18
+   ],
+   "tops": [
+    [
+     {
+      "concept": "a boat",
+      "effect": 0.9
+     },
+     {
+      "concept": "a street",
+      "effect": 0.83
+     }
+    ],
+    [
+     {
+      "concept": "a boat",
+      "effect": 0.9
+     },
+     {
+      "concept": "a street",
+      "effect": 0.83
+     }
+    ]
+   ]
+  },
+  {
+   "img": "000000550084.jpg",
+   "msg": [
+    28,
+    28
+   ],
+   "tops": [
+    [
+     {
+      "concept": "a sign",
+      "effect": 2.74
+     },
+     {
+      "concept": "a stop sign",
+      "effect": 2.6
+     }
+    ],
+    [
+     {
+      "concept": "a sign",
+      "effect": 2.74
+     },
+     {
+      "concept": "a stop sign",
+      "effect": 2.6
+     }
+    ]
+   ]
+  },
+  {
+   "img": "000000393115.jpg",
+   "msg": [
+    15,
+    15
+   ],
+   "tops": [
+    [
+     {
+      "concept": "a handbag",
+      "effect": -1.13
+     },
+     {
+      "concept": "a bride and groom",
+      "effect": -1.02
+     }
+    ],
+    [
+     {
+      "concept": "a handbag",
+      "effect": -1.13
+     },
+     {
+      "concept": "a bride and groom",
+      "effect": -1.02
+     }
+    ]
+   ]
+  },
+  {
+   "img": "000000362682.jpg",
+   "msg": [
+    23,
+    23
+   ],
+   "tops": [
+    [
+     {
+      "concept": "a bus",
+      "effect": 3.13
+     },
+     {
+      "concept": "a truck",
+      "effect": 1.5
+     }
+    ],
+    [
+     {
+      "concept": "a bus",
+      "effect": 3.13
+     },
+     {
+      "concept": "a truck",
+      "effect": 1.5
+     }
+    ]
+   ]
+  },
+  {
+   "img": "000000107339.jpg",
+   "msg": [
+    0,
+    25
+   ],
+   "tops": [
+    [
+     {
+      "concept": "a living room",
+      "effect": 2.74
+     },
+     {
+      "concept": "a bedroom",
+      "effect": 2.35
+     }
+    ],
+    [
+     {
+      "concept": "a child",
+      "effect": 1.41
+     },
+     {
+      "concept": "a baby",
+      "effect": 1.16
+     }
+    ]
+   ]
+  },
+  {
+   "img": "000000378454.jpg",
+   "msg": [
+    10,
+    1
+   ],
+   "tops": [
+    [
+     {
+      "concept": "people playing sports",
+      "effect": 1.57
+     },
+     {
+      "concept": "a park",
+      "effect": 1.12
+     }
+    ],
+    [
+     {
+      "concept": "a beach",
+      "effect": 2.48
+     },
+     {
+      "concept": "a boat",
+      "effect": 1.84
+     }
+    ]
+   ]
+  },
+  {
+   "img": "000000477689.jpg",
+   "msg": [
+    20,
+    20
+   ],
+   "tops": [
+    [
+     {
+      "concept": "a musician",
+      "effect": 1.24
+     },
+     {
+      "concept": "a person",
+      "effect": 1.18
+     }
+    ],
+    [
+     {
+      "concept": "a musician",
+      "effect": 1.24
+     },
+     {
+      "concept": "a person",
+      "effect": 1.18
+     }
+    ]
+   ]
+  },
+  {
+   "img": "000000007818.jpg",
+   "msg": [
+    11,
+    11
+   ],
+   "tops": [
+    [
+     {
+      "concept": "a handbag",
+      "effect": 1.16
+     },
+     {
+      "concept": "a table",
+      "effect": 1.1
+     }
+    ],
+    [
+     {
+      "concept": "a handbag",
+      "effect": 1.16
+     },
+     {
+      "concept": "a table",
+      "effect": 1.1
+     }
+    ]
+   ]
+  },
+  {
+   "img": "000000081061.jpg",
+   "msg": [
+    11,
+    11
+   ],
+   "tops": [
+    [
+     {
+      "concept": "a handbag",
+      "effect": 1.16
+     },
+     {
+      "concept": "a table",
+      "effect": 1.1
+     }
+    ],
+    [
+     {
+      "concept": "a handbag",
+      "effect": 1.16
+     },
+     {
+      "concept": "a table",
+      "effect": 1.1
+     }
+    ]
+   ]
+  },
+  {
+   "img": "000000445658.jpg",
+   "msg": [
+    21,
+    21
+   ],
+   "tops": [
+    [
+     {
+      "concept": "a bedroom",
+      "effect": 2.13
+     },
+     {
+      "concept": "a kitchen",
+      "effect": 2.06
+     }
+    ],
+    [
+     {
+      "concept": "a bedroom",
+      "effect": 2.13
+     },
+     {
+      "concept": "a kitchen",
+      "effect": 2.06
+     }
+    ]
+   ]
+  },
+  {
+   "img": "000000559707.jpg",
+   "msg": [
+    7,
+    7
+   ],
+   "tops": [
+    [
+     {
+      "concept": "a bowl of food",
+      "effect": 2.23
+     },
+     {
+      "concept": "a wide shot",
+      "effect": -1.48
+     }
+    ],
+    [
+     {
+      "concept": "a bowl of food",
+      "effect": 2.23
+     },
+     {
+      "concept": "a wide shot",
+      "effect": -1.48
+     }
+    ]
+   ]
+  },
+  {
+   "img": "000000145781.jpg",
+   "msg": [
+    17,
+    17
+   ],
+   "tops": [
+    [
+     {
+      "concept": "a cat",
+      "effect": 2.29
+     },
+     {
+      "concept": "a kitten",
+      "effect": 2.06
+     }
+    ],
+    [
+     {
+      "concept": "a cat",
+      "effect": 2.29
+     },
+     {
+      "concept": "a kitten",
+      "effect": 2.06
+     }
+    ]
+   ]
+  },
+  {
+   "img": "000000344100.jpg",
+   "msg": [
+    7,
+    9
+   ],
+   "tops": [
+    [
+     {
+      "concept": "a bowl of food",
+      "effect": 2.23
+     },
+     {
+      "concept": "a wide shot",
+      "effect": -1.48
+     }
+    ],
+    [
+     {
+      "concept": "a pizza",
+      "effect": 2.34
+     },
+     {
+      "concept": "a bowl of food",
+      "effect": 2.02
+     }
+    ]
+   ]
+  }
+ ]
+}

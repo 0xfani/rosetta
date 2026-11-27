@@ -63,36 +63,45 @@ def symbol_tables(msgs, S, V):
     return effects, tops, usage
 
 
-def universals(effects_by_run, n_perm=100, seed=0):
-    """Match symbols across independent runs by concept profile.
+def universals(effects_by_run, n_perm=200, seed=0):
+    """Do independent populations give the same meaning to matched words?
 
-    Null: permute the symbols of run B before matching (keeps the matching advantage out of the baseline).
+    Effects are z-scored per concept first, so no single dominant concept drives similarity.
+    Null: permute concept labels of run B (breaks meaning alignment, keeps the rest).
     """
     rng = np.random.default_rng(seed)
     runs = list(effects_by_run)
-    matched, base = [], []
+    matched, base, top1, top1_null = [], [], [], []
     for i in range(len(runs)):
         for j in range(i + 1, len(runs)):
             A, B = effects_by_run[runs[i]], effects_by_run[runs[j]]
-            An = A / (np.linalg.norm(A, axis=1, keepdims=True) + 1e-6)
-            Bn = B / (np.linalg.norm(B, axis=1, keepdims=True) + 1e-6)
+            Az = (A - A.mean(0)) / (A.std(0) + 1e-6)
+            Bz = (B - B.mean(0)) / (B.std(0) + 1e-6)
+            An = Az / (np.linalg.norm(Az, axis=1, keepdims=True) + 1e-6)
+            Bn = Bz / (np.linalg.norm(Bz, axis=1, keepdims=True) + 1e-6)
             sim = An @ Bn.T
             r, c = linear_sum_assignment(-sim)
             matched.append(float(sim[r, c].mean()))
+
             nulls = []
             for _ in range(n_perm):
-                p = rng.permutation(Bn.shape[0])
-                s2 = An @ Bn[p].T
+                Bp = Bz[:, rng.permutation(Bz.shape[1])]
+                Bpn = Bp / (np.linalg.norm(Bp, axis=1, keepdims=True) + 1e-6)
+                s2 = An @ Bpn.T
                 r2, c2 = linear_sum_assignment(-s2)
                 nulls.append(float(s2[r2, c2].mean()))
             base.append(float(np.mean(nulls)))
-    return matched, base
+
+            tA, tB = np.abs(A).argmax(1), np.abs(B).argmax(1)
+            top1.append(float(np.mean(tA[r] == tB[c])))
+            top1_null.append(float(np.mean(tA[r] == tB[rng.permutation(len(tB))][c])))
+    return matched, base, top1, top1_null
 
 
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--runs", default="runs/*")
-    ap.add_argument("--out", default="web")
+    ap.add_argument("--out", default="docs")
     ap.add_argument("--limit", type=int, default=None)
     ap.add_argument("--device", default="cuda" if torch.cuda.is_available() else "cpu")
     a = ap.parse_args()
@@ -135,7 +144,7 @@ def main():
                                "msg_entropy": round(msg_ent, 3),
                                "unique_msgs": uniq,
                                "capacity": V ** int(m["args"]["length"])}
-        matched, base = universals(eff)
+        matched, base, t1, t1n = universals(eff)
         accs = [results[d.name]["meta"]["val_acc"] for d in dirs]
         group_summary[gname] = {
             "runs": len(dirs),
@@ -147,12 +156,14 @@ def main():
             "unique_msgs_mean": int(np.mean([results[d.name]["unique_msgs"] for d in dirs])),
             "universal_match": round(float(np.mean(matched)), 3),
             "universal_random": round(float(np.mean(base)), 3),
+            "top1_agree": round(float(np.mean(t1)), 3),
+            "top1_random": round(float(np.mean(t1n)), 3),
             "universal_pairs": len(matched),
         }
 
     # ---- charts
     plt.style.use("dark_background")
-    colors = {"v8l1": "#f4a261", "v16l2": "#8ecae6", "v32l2": "#ff5d8f"}
+    colors = {"v8l1": "#f4a261", "v32l1": "#a3d977", "v16l2": "#8ecae6", "v32l2": "#ff5d8f"}
     fig, ax = plt.subplots(figsize=(9, 4.4), dpi=170)
     for gname, dirs in sorted(groups.items()):
         curves = [json.loads((d / "history.json").read_text()) for d in dirs]
@@ -164,7 +175,8 @@ def main():
     ax.axhline(0.03125, ls="--", c="#777", lw=1)
     ax.text(steps[0], 0.037, "chance (32-way)", color="#999", fontsize=8)
     ax.set_xlabel("training step"); ax.set_ylabel("listener accuracy")
-    ax.set_title("More bandwidth = finer language (mean +- sd over 8 populations)")
+    n_seeds = group_summary[sorted(groups)[0]]["runs"]
+    ax.set_title(f"More bandwidth = finer language (mean ± sd over {n_seeds} independent populations)")
     ax.legend(frameon=False, fontsize=8)
     fig.tight_layout(); fig.savefig(out / "accuracy.png"); plt.close(fig)
 
@@ -184,10 +196,11 @@ def main():
     fig, ax = plt.subplots(figsize=(7.5, 3.6), dpi=170)
     names = sorted(groups)
     x = np.arange(len(names)); w = 0.36
-    ax.bar(x - w/2, [group_summary[n]["universal_match"] for n in names], w, label="matched symbols", color="#ff5d8f")
-    ax.bar(x + w/2, [group_summary[n]["universal_random"] for n in names], w, label="random pairing", color="#555")
+    ax.bar(x - w/2, [group_summary[n]["top1_agree"] for n in names], w, label="matched words", color="#ff5d8f")
+    ax.bar(x + w/2, [group_summary[n]["top1_random"] for n in names], w, label="random pairing", color="#555")
     ax.set_xticks(x); ax.set_xticklabels([f"{n}\n({group_summary[n]['capacity']} words)" for n in names])
-    ax.set_ylabel("concept-profile similarity")
+    ax.set_ylabel("share of matched words with the same top concept")
+    ax.set_ylim(0, 1)
     ax.set_title("Independent populations converge on the same meanings")
     ax.legend(frameon=False, fontsize=8)
     fig.tight_layout(); fig.savefig(out / "universals.png"); plt.close(fig)

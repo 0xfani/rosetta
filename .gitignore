@@ -5,6 +5,8 @@ __pycache__/
 *.pyc
 *.pt
 id_ed25519*
-web/img/*.jpg
-!web/img/.keep
 *.zip
+.vast_api_key
+rosetta_src.tgz
+sweep.log
+web/

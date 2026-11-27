@@ -1,0 +1,5054 @@
+{
+ "groups": {
+  "v16l2": {
+   "runs": 2,
+   "capacity": 256,
+   "val_acc_mean": 0.433,
+   "val_acc_std": 0.001,
+   "val_acc_best": 0.434,
+   "chance": 0.03125,
+   "unique_msgs_mean": 89,
+   "universal_match": 0.848,
+   "universal_random": 0.279,
+   "top1_agree": 0.375,
+   "top1_random": 0.062,
+   "universal_pairs": 1
+  },
+  "v32l1": {
+   "runs": 2,
+   "capacity": 32,
+   "val_acc_mean": 0.502,
+   "val_acc_std": 0.012,
+   "val_acc_best": 0.514,
+   "chance": 0.03125,
+   "unique_msgs_mean": 32,
+   "universal_match": 0.89,
+   "universal_random": 0.3,
+   "top1_agree": 0.625,
+   "top1_random": 0.0,
+   "universal_pairs": 1
+  },
+  "v32l2": {
+   "runs": 2,
+   "capacity": 1024,
+   "val_acc_mean": 0.578,
+   "val_acc_std": 0.024,
+   "val_acc_best": 0.602,
+   "chance": 0.03125,
+   "unique_msgs_mean": 169,
+   "universal_match": 0.874,
+   "universal_random": 0.295,
+   "top1_agree": 0.594,
+   "top1_random": 0.031,
+   "universal_pairs": 1
+  },
+  "v8l1": {
+   "runs": 2,
+   "capacity": 8,
+   "val_acc_mean": 0.219,
+   "val_acc_std": 0.017,
+   "val_acc_best": 0.236,
+   "chance": 0.03125,
+   "unique_msgs_mean": 8,
+   "universal_match": 0.849,
+   "universal_random": 0.301,
+   "top1_agree": 0.625,
+   "top1_random": 0.125,
+   "universal_pairs": 1
+  }
+ },
+ "runs": {
+  "v16l2_s0": {
+   "meta": {
+    "args": {
+     "limit": 5000,
+     "steps": 2000,
+     "batch": 256,
+     "vocab": 16,
+     "length": 2,
+     "lr": 0.001,
+     "seed": 0,
+     "entropy": 0.3,
+     "tau0": 2.0,
+     "tau1": 0.5,
+     "eval_every": 500,
+     "out": "runs/qa/v16l2_s0",
+     "device": "cuda"
+    },
+    "N": 5000,
+    "val_acc": 0.432,
+    "chance": 0.03125,
+    "entropy_final": 2.733
+   },
+   "tops": [
+    [
+     {
+      "concept": "an umbrella",
+      "effect": 1.61
+     },
+     {
+      "concept": "a bench",
+      "effect": 1.38
+     },
+     {
+      "concept": "a park",
+      "effect": 1.3
+     },
+     {
+      "concept": "a musician",
+      "effect": 1.03
+     },
+     {
+      "concept": "a fire hydrant",
+      "effect": 0.98
+     },
+     {
+      "concept": "a chair",
+      "effect": 0.9
+     }
+    ],
+    [
+     {
+      "concept": "a handbag",
+      "effect": -1.14
+     },
+     {
+      "concept": "a kitchen",
+      "effect": -0.93
+     },
+     {
+      "concept": "people playing sports",
+      "effect": 0.92
+     },
+     {
+      "concept": "an oven",
+      "effect": -0.88
+     },
+     {
+      "concept": "a mountain",
+      "effect": 0.87
+     },
+     {
+      "concept": "a bed",
+      "effect": -0.85
+     }
+    ],
+    [
+     {
+      "concept": "a cat",
+      "effect": 1.97
+     },
+     {
+      "concept": "a kitten",
+      "effect": 1.75
+     },
+     {
+      "concept": "a dog",
+      "effect": 1.74
+     },
+     {
+      "concept": "a puppy",
+      "effect": 1.62
+     },
+     {
+      "concept": "a baby",
+      "effect": 0.97
+     },
+     {
+      "concept": "a penguin",
+      "effect": 0.89
+     }
+    ],
+    [
+     {
+      "concept": "a bowl of food",
+      "effect": 1.54
+     },
+     {
+      "concept": "something colorful",
+      "effect": 1.09
+     },
+     {
+      "concept": "an apple",
+      "effect": 1.07
+     },
+     {
+      "concept": "a kitchen",
+      "effect": 1.03
+     },
+     {
+      "concept": "a chef",
+      "effect": 0.98
+     },
+     {
+      "concept": "an orange",
+      "effect": 0.92
+     }
+    ],
+    [
+     {
+      "concept": "a stadium",
+      "effect": -1.04
+     },
+     {
+      "concept": "a cake",
+      "effect": 0.98
+     },
+     {
+      "concept": "a chef",
+      "effect": 0.86
+     },
+     {
+      "concept": "a snowy field",
+      "effect": -0.84
+     },
+     {
+      "concept": "a park",
+      "effect": -0.84
+     },
+     {
+      "concept": "a city skyline",
+      "effect": -0.79
+     }
+    ],
+    [
+     {
+      "concept": "a bathroom",
+      "effect": 2.33
+     },
+     {
+      "concept": "a hotel room",
+      "effect": 2.14
+     },
+     {
+      "concept": "a bedroom",
+      "effect": 2.08
+     },
+     {
+      "concept": "a bathroom mirror",
+      "effect": 2.02
+     },
+     {
+      "concept": "a toilet",
+      "effect": 1.92
+     },
+     {
+      "concept": "a living room",
+      "effect": 1.8
+     }
+    ],
+    [
+     {
+      "concept": "a bowl of food",
+      "effect": 2.13
+     },
+     {
+      "concept": "a pizza",
+      "effect": 1.54
+     },
+     {
+      "concept": "a sandwich",
+      "effect": 1.47
+     },
+     {
+      "concept": "a wide shot",
+      "effect": -1.36
+     },
+     {
+      "concept": "a cake",
+      "effect": 1.23
+     },
+     {
+      "concept": "a restaurant",
+      "effect": 1.18
+     }
+    ],
+    [
+     {
+      "concept": "a sign",
+      "effect": 2.24
+     },
+     {
+      "concept": "a stop sign",
+      "effect": 2.11
+     },
+     {
+      "concept": "a traffic light",
+      "effect": 2.09
+     },
+     {
+      "concept": "a street",
+      "effect": 1.98
+     },
+     {
+      "concept": "a road",
+      "effect": 1.93
+     },
+     {
+      "concept": "a parking meter",
+      "effect": 1.74
+     }
+    ],
+    [
+     {
+      "concept": "a bus",
+      "effect": 2.07
+     },
+     {
+      "concept": "a train",
+      "effect": 2.06
+     },
+     {
+      "concept": "a train station",
+      "effect": 1.69
+     },
+     {
+      "concept": "a car",
+      "effect": 1.05
+     },
+     {
+      "concept": "a bowl of food",
+      "effect": -1.04
+     },
+     {
+      "concept": "a truck",
+      "effect": 0.96
+     }
+    ],
+    [
+     {
+      "concept": "a laptop",
+      "effect": 2.04
+     },
+     {
+      "concept": "an office",
+      "effect": 1.51
+     },
+     {
+      "concept": "a living room",
+      "effect": 1.42
+     },
+     {
+      "concept": "a television",
+      "effect": 1.35
+     },
+     {
+      "concept": "a classroom",
+      "effect": 1.16
+     },
+     {
+      "concept": "a hotel room",
+      "effect": 1.11
+     }
+    ],
+    [
+     {
+      "concept": "a zebra",
+      "effect": 1.75
+     },
+     {
+      "concept": "an elephant",
+      "effect": 1.71
+     },
+     {
+      "concept": "a giraffe",
+      "effect": 1.6
+     },
+     {
+      "concept": "a cow",
+      "effect": 1.55
+     },
+     {
+      "concept": "a horse",
+      "effect": 1.28
+     },
+     {
+      "concept": "a sheep",
+      "effect": 1.26
+     }
+    ],
+    [
+     {
+      "concept": "a church",
+      "effect": 1.69
+     },
+     {
+      "concept": "a clock",
+      "effect": 1.54
+     },
+     {
+      "concept": "a city skyline",
+      "effect": 1.49
+     },
+     {
+      "concept": "a library",
+      "effect": 1.36
+     },
+     {
+      "concept": "a street",
+      "effect": 1.35
+     },
+     {
+      "concept": "a museum",
+      "effect": 1.25
+     }
+    ],
+    [
+     {
+      "concept": "a child",
+      "effect": 1.18
+     },
+     {
+      "concept": "a baby",
+      "effect": 0.95
+     },
+     {
+      "concept": "a person",
+      "effect": 0.93
+     },
+     {
+      "concept": "a stadium",
+      "effect": -0.91
+     },
+     {
+      "concept": "a musician",
+      "effect": 0.87
+     },
+     {
+      "concept": "a kitten",
+      "effect": 0.73
+     }
+    ],
+    [
+     {
+      "concept": "a beach",
+      "effect": 1.76
+     },
+     {
+      "concept": "a boat",
+      "effect": 1.16
+     },
+     {
+      "concept": "water",
+      "effect": 0.98
+     },
+     {
+      "concept": "a kitchen",
+      "effect": -0.83
+     },
+     {
+      "concept": "people playing sports",
+      "effect": 0.79
+     },
+     {
+      "concept": "a horse",
+      "effect": 0.75
+     }
+    ],
+    [
+     {
+      "concept": "a motorcycle",
+      "effect": 1.89
+     },
+     {
+      "concept": "a bicycle",
+      "effect": 1.2
+     },
+     {
+      "concept": "a car",
+      "effect": 1.18
+     },
+     {
+      "concept": "a truck",
+      "effect": 0.84
+     },
+     {
+      "concept": "an airplane",
+      "effect": 0.83
+     },
+     {
+      "concept": "a cake",
+      "effect": -0.75
+     }
+    ],
+    [
+     {
+      "concept": "an athlete",
+      "effect": 1.83
+     },
+     {
+      "concept": "people playing sports",
+      "effect": 1.81
+     },
+     {
+      "concept": "a shop",
+      "effect": -1.61
+     },
+     {
+      "concept": "a restaurant",
+      "effect": -1.56
+     },
+     {
+      "concept": "a museum",
+      "effect": -1.49
+     },
+     {
+      "concept": "a phone",
+      "effect": -1.29
+     }
+    ]
+   ],
+   "usage": [
+    0.0676,
+    0.0728,
+    0.0718,
+    0.0656,
+    0.0744,
+    0.0782,
+    0.0818,
+    0.0696,
+    0.0774,
+    0.0612,
+    0.0888,
+    0.0666,
+    0.0634,
+    0.0814,
+    0.0552,
+    0.0684
+   ],
+   "msg_entropy": 2.76,
+   "unique_msgs": 90,
+   "capacity": 256
+  },
+  "v16l2_s1": {
+   "meta": {
+    "args": {
+     "limit": 5000,
+     "steps": 2000,
+     "batch": 256,
+     "vocab": 16,
+     "length": 2,
+     "lr": 0.001,
+     "seed": 1,
+     "entropy": 0.3,
+     "tau0": 2.0,
+     "tau1": 0.5,
+     "eval_every": 500,
+     "out": "runs/qa/v16l2_s1",
+     "device": "cuda"
+    },
+    "N": 5000,
+    "val_acc": 0.434,
+    "chance": 0.03125,
+    "entropy_final": 2.71
+   },
+   "tops": [
+    [
+     {
+      "concept": "a laptop",
+      "effect": 2.03
+     },
+     {
+      "concept": "an office",
+      "effect": 1.31
+     },
+     {
+      "concept": "a phone",
+      "effect": 1.12
+     },
+     {
+      "concept": "a living room",
+      "effect": 1.1
+     },
+     {
+      "concept": "a television",
+      "effect": 1.07
+     },
+     {
+      "concept": "a hotel room",
+      "effect": 0.99
+     }
+    ],
+    [
+     {
+      "concept": "a sign",
+      "effect": 2.06
+     },
+     {
+      "concept": "a street",
+      "effect": 1.79
+     },
+     {
+      "concept": "a stop sign",
+      "effect": 1.71
+     },
+     {
+      "concept": "a traffic light",
+      "effect": 1.7
+     },
+     {
+      "concept": "a church",
+      "effect": 1.63
+     },
+     {
+      "concept": "a city skyline",
+      "effect": 1.62
+     }
+    ],
+    [
+     {
+      "concept": "a cat",
+      "effect": 1.9
+     },
+     {
+      "concept": "a kitten",
+      "effect": 1.8
+     },
+     {
+      "concept": "a puppy",
+      "effect": 1.67
+     },
+     {
+      "concept": "a dog",
+      "effect": 1.64
+     },
+     {
+      "concept": "a baby",
+      "effect": 1.07
+     },
+     {
+      "concept": "a bear",
+      "effect": 0.97
+     }
+    ],
+    [
+     {
+      "concept": "a mountain",
+      "effect": 1.15
+     },
+     {
+      "concept": "a snowy field",
+      "effect": 1.12
+     },
+     {
+      "concept": "people playing sports",
+      "effect": 1.05
+     },
+     {
+      "concept": "a handbag",
+      "effect": -0.91
+     },
+     {
+      "concept": "a kitchen",
+      "effect": -0.88
+     },
+     {
+      "concept": "a park",
+      "effect": 0.87
+     }
+    ],
+    [
+     {
+      "concept": "a snowy field",
+      "effect": -0.93
+     },
+     {
+      "concept": "something small",
+      "effect": -0.84
+     },
+     {
+      "concept": "a stadium",
+      "effect": -0.84
+     },
+     {
+      "concept": "something large",
+      "effect": -0.79
+     },
+     {
+      "concept": "the sky",
+      "effect": -0.78
+     },
+     {
+      "concept": "something green",
+      "effect": -0.78
+     }
+    ],
+    [
+     {
+      "concept": "a giraffe",
+      "effect": 1.89
+     },
+     {
+      "concept": "an elephant",
+      "effect": 1.87
+     },
+     {
+      "concept": "a zebra",
+      "effect": 1.77
+     },
+     {
+      "concept": "a forest",
+      "effect": 1.25
+     },
+     {
+      "concept": "close-up",
+      "effect": 1.02
+     },
+     {
+      "concept": "a horse",
+      "effect": 0.95
+     }
+    ],
+    [
+     {
+      "concept": "a toilet",
+      "effect": 1.76
+     },
+     {
+      "concept": "a fire hydrant",
+      "effect": 1.74
+     },
+     {
+      "concept": "a sign",
+      "effect": 1.54
+     },
+     {
+      "concept": "a parking meter",
+      "effect": 1.53
+     },
+     {
+      "concept": "a sink",
+      "effect": 1.45
+     },
+     {
+      "concept": "a bathroom",
+      "effect": 1.41
+     }
+    ],
+    [
+     {
+      "concept": "a bowl of food",
+      "effect": 2.11
+     },
+     {
+      "concept": "a pizza",
+      "effect": 1.58
+     },
+     {
+      "concept": "a sandwich",
+      "effect": 1.46
+     },
+     {
+      "concept": "a wide shot",
+      "effect": -1.38
+     },
+     {
+      "concept": "a cake",
+      "effect": 1.24
+     },
+     {
+      "concept": "a restaurant",
+      "effect": 1.14
+     }
+    ],
+    [
+     {
+      "concept": "a motorcycle",
+      "effect": 1.88
+     },
+     {
+      "concept": "a bicycle",
+      "effect": 1.57
+     },
+     {
+      "concept": "a car",
+      "effect": 1.04
+     },
+     {
+      "concept": "a street",
+      "effect": 0.95
+     },
+     {
+      "concept": "a road",
+      "effect": 0.88
+     },
+     {
+      "concept": "a parking meter",
+      "effect": 0.86
+     }
+    ],
+    [
+     {
+      "concept": "a horse",
+      "effect": 1.98
+     },
+     {
+      "concept": "a cow",
+      "effect": 1.93
+     },
+     {
+      "concept": "a farm",
+      "effect": 1.9
+     },
+     {
+      "concept": "a sheep",
+      "effect": 1.64
+     },
+     {
+      "concept": "a flower field",
+      "effect": 0.92
+     },
+     {
+      "concept": "a zebra",
+      "effect": 0.9
+     }
+    ],
+    [
+     {
+      "concept": "people playing sports",
+      "effect": 1.83
+     },
+     {
+      "concept": "an athlete",
+      "effect": 1.81
+     },
+     {
+      "concept": "a shop",
+      "effect": -1.62
+     },
+     {
+      "concept": "a restaurant",
+      "effect": -1.55
+     },
+     {
+      "concept": "a museum",
+      "effect": -1.47
+     },
+     {
+      "concept": "a boat",
+      "effect": -1.26
+     }
+    ],
+    [
+     {
+      "concept": "a beach",
+      "effect": 2.3
+     },
+     {
+      "concept": "a boat",
+      "effect": 1.69
+     },
+     {
+      "concept": "water",
+      "effect": 1.36
+     },
+     {
+      "concept": "a fish",
+      "effect": 0.99
+     },
+     {
+      "concept": "a kitchen",
+      "effect": -0.85
+     },
+     {
+      "concept": "a cake",
+      "effect": -0.77
+     }
+    ],
+    [
+     {
+      "concept": "a bus",
+      "effect": 1.97
+     },
+     {
+      "concept": "a train",
+      "effect": 1.91
+     },
+     {
+      "concept": "a train station",
+      "effect": 1.48
+     },
+     {
+      "concept": "a car",
+      "effect": 1.12
+     },
+     {
+      "concept": "a bowl of food",
+      "effect": -1.05
+     },
+     {
+      "concept": "a truck",
+      "effect": 1.03
+     }
+    ],
+    [
+     {
+      "concept": "a bedroom",
+      "effect": 2.25
+     },
+     {
+      "concept": "a hotel room",
+      "effect": 2.18
+     },
+     {
+      "concept": "a living room",
+      "effect": 2.09
+     },
+     {
+      "concept": "a bathroom",
+      "effect": 2.01
+     },
+     {
+      "concept": "a kitchen",
+      "effect": 1.76
+     },
+     {
+      "concept": "a bathroom mirror",
+      "effect": 1.72
+     }
+    ],
+    [
+     {
+      "concept": "a person",
+      "effect": 1.0
+     },
+     {
+      "concept": "a musician",
+      "effect": 0.98
+     },
+     {
+      "concept": "a chef",
+      "effect": 0.77
+     },
+     {
+      "concept": "a stadium",
+      "effect": -0.76
+     },
+     {
+      "concept": "a wine glass",
+      "effect": 0.72
+     },
+     {
+      "concept": "a bride and groom",
+      "effect": 0.61
+     }
+    ],
+    [
+     {
+      "concept": "a bowl of food",
+      "effect": 1.65
+     },
+     {
+      "concept": "a kitchen",
+      "effect": 1.12
+     },
+     {
+      "concept": "a chef",
+      "effect": 1.08
+     },
+     {
+      "concept": "something colorful",
+      "effect": 1.02
+     },
+     {
+      "concept": "an apple",
+      "effect": 0.99
+     },
+     {
+      "concept": "broccoli",
+      "effect": 0.92
+     }
+    ]
+   ],
+   "usage": [
+    0.0672,
+    0.0826,
+    0.0712,
+    0.0654,
+    0.0696,
+    0.0704,
+    0.0684,
+    0.081,
+    0.0634,
+    0.0608,
+    0.0706,
+    0.0714,
+    0.081,
+    0.0666,
+    0.0796,
+    0.0674
+   ],
+   "msg_entropy": 2.766,
+   "unique_msgs": 89,
+   "capacity": 256
+  },
+  "v32l1_s0": {
+   "meta": {
+    "args": {
+     "limit": 5000,
+     "steps": 2000,
+     "batch": 256,
+     "vocab": 32,
+     "length": 1,
+     "lr": 0.001,
+     "seed": 0,
+     "entropy": 0.3,
+     "tau0": 2.0,
+     "tau1": 0.5,
+     "eval_every": 500,
+     "out": "runs/qa/v32l1_s0",
+     "device": "cuda"
+    },
+    "N": 5000,
+    "val_acc": 0.514,
+    "chance": 0.03125,
+    "entropy_final": 3.417
+   },
+   "tops": [
+    [
+     {
+      "concept": "a bench",
+      "effect": 1.53
+     },
+     {
+      "concept": "an umbrella",
+      "effect": 1.44
+     },
+     {
+      "concept": "a park",
+      "effect": 1.15
+     },
+     {
+      "concept": "a crowd",
+      "effect": 0.97
+     },
+     {
+      "concept": "a street",
+      "effect": 0.97
+     },
+     {
+      "concept": "a statue",
+      "effect": 0.96
+     }
+    ],
+    [
+     {
+      "concept": "a bus",
+      "effect": 3.22
+     },
+     {
+      "concept": "a train",
+      "effect": 1.48
+     },
+     {
+      "concept": "a truck",
+      "effect": 1.39
+     },
+     {
+      "concept": "a car",
+      "effect": 1.27
+     },
+     {
+      "concept": "a train station",
+      "effect": 1.24
+     },
+     {
+      "concept": "a bowl of food",
+      "effect": -1.14
+     }
+    ],
+    [
+     {
+      "concept": "a horse",
+      "effect": 2.55
+     },
+     {
+      "concept": "a farm",
+      "effect": 1.52
+     },
+     {
+      "concept": "a cow",
+      "effect": 1.46
+     },
+     {
+      "concept": "a zebra",
+      "effect": 0.96
+     },
+     {
+      "concept": "a flower field",
+      "effect": 0.87
+     },
+     {
+      "concept": "a microwave",
+      "effect": -0.85
+     }
+    ],
+    [
+     {
+      "concept": "a park",
+      "effect": 1.12
+     },
+     {
+      "concept": "a bride and groom",
+      "effect": -1.12
+     },
+     {
+      "concept": "people playing sports",
+      "effect": 1.11
+     },
+     {
+      "concept": "a handbag",
+      "effect": -1.09
+     },
+     {
+      "concept": "a road",
+      "effect": 0.94
+     },
+     {
+      "concept": "a street",
+      "effect": 0.93
+     }
+    ],
+    [
+     {
+      "concept": "a train",
+      "effect": 2.4
+     },
+     {
+      "concept": "a train station",
+      "effect": 1.77
+     },
+     {
+      "concept": "an airplane",
+      "effect": 1.6
+     },
+     {
+      "concept": "a bus",
+      "effect": 1.04
+     },
+     {
+      "concept": "a bowl of food",
+      "effect": -0.97
+     },
+     {
+      "concept": "a car",
+      "effect": 0.87
+     }
+    ],
+    [
+     {
+      "concept": "a fire hydrant",
+      "effect": 2.31
+     },
+     {
+      "concept": "a parking meter",
+      "effect": 2.24
+     },
+     {
+      "concept": "a stop sign",
+      "effect": 2.15
+     },
+     {
+      "concept": "a sign",
+      "effect": 2.04
+     },
+     {
+      "concept": "a traffic light",
+      "effect": 1.6
+     },
+     {
+      "concept": "a bottle",
+      "effect": 1.35
+     }
+    ],
+    [
+     {
+      "concept": "a motorcycle",
+      "effect": 2.39
+     },
+     {
+      "concept": "a bicycle",
+      "effect": 1.33
+     },
+     {
+      "concept": "a car",
+      "effect": 1.24
+     },
+     {
+      "concept": "broccoli",
+      "effect": -0.93
+     },
+     {
+      "concept": "a microwave",
+      "effect": -0.88
+     },
+     {
+      "concept": "a giraffe",
+      "effect": -0.83
+     }
+    ],
+    [
+     {
+      "concept": "people playing sports",
+      "effect": 1.12
+     },
+     {
+      "concept": "a musician",
+      "effect": 0.89
+     },
+     {
+      "concept": "a person",
+      "effect": 0.77
+     },
+     {
+      "concept": "a child",
+      "effect": 0.76
+     },
+     {
+      "concept": "close-up",
+      "effect": -0.67
+     },
+     {
+      "concept": "a hotel room",
+      "effect": -0.55
+     }
+    ],
+    [
+     {
+      "concept": "a pizza",
+      "effect": 2.07
+     },
+     {
+      "concept": "a bowl of food",
+      "effect": 1.91
+     },
+     {
+      "concept": "a sandwich",
+      "effect": 1.64
+     },
+     {
+      "concept": "a cake",
+      "effect": 1.42
+     },
+     {
+      "concept": "a restaurant",
+      "effect": 1.24
+     },
+     {
+      "concept": "an oven",
+      "effect": 1.21
+     }
+    ],
+    [
+     {
+      "concept": "a sign",
+      "effect": 2.65
+     },
+     {
+      "concept": "a stop sign",
+      "effect": 2.24
+     },
+     {
+      "concept": "a traffic light",
+      "effect": 2.06
+     },
+     {
+      "concept": "a road",
+      "effect": 1.97
+     },
+     {
+      "concept": "a street",
+      "effect": 1.91
+     },
+     {
+      "concept": "a parking meter",
+      "effect": 1.47
+     }
+    ],
+    [
+     {
+      "concept": "a cat",
+      "effect": 2.41
+     },
+     {
+      "concept": "a kitten",
+      "effect": 2.37
+     },
+     {
+      "concept": "a puppy",
+      "effect": 1.06
+     },
+     {
+      "concept": "people playing sports",
+      "effect": -1.04
+     },
+     {
+      "concept": "a baby",
+      "effect": 1.04
+     },
+     {
+      "concept": "a stadium",
+      "effect": -1.0
+     }
+    ],
+    [
+     {
+      "concept": "a giraffe",
+      "effect": 2.81
+     },
+     {
+      "concept": "a zebra",
+      "effect": 2.69
+     },
+     {
+      "concept": "an elephant",
+      "effect": 2.24
+     },
+     {
+      "concept": "a forest",
+      "effect": 1.29
+     },
+     {
+      "concept": "a horse",
+      "effect": 1.21
+     },
+     {
+      "concept": "a chef",
+      "effect": -0.99
+     }
+    ],
+    [
+     {
+      "concept": "a bear",
+      "effect": 2.13
+     },
+     {
+      "concept": "an elephant",
+      "effect": 1.62
+     },
+     {
+      "concept": "a forest",
+      "effect": 1.06
+     },
+     {
+      "concept": "close-up",
+      "effect": 0.92
+     },
+     {
+      "concept": "a sheep",
+      "effect": 0.85
+     },
+     {
+      "concept": "a baby",
+      "effect": 0.8
+     }
+    ],
+    [
+     {
+      "concept": "a snowy field",
+      "effect": 2.26
+     },
+     {
+      "concept": "a mountain",
+      "effect": 1.72
+     },
+     {
+      "concept": "a kitchen",
+      "effect": -1.07
+     },
+     {
+      "concept": "a handbag",
+      "effect": -1.07
+     },
+     {
+      "concept": "a laptop",
+      "effect": -1.04
+     },
+     {
+      "concept": "a clock",
+      "effect": -1.01
+     }
+    ],
+    [
+     {
+      "concept": "a cake",
+      "effect": 1.55
+     },
+     {
+      "concept": "a chef",
+      "effect": 1.37
+     },
+     {
+      "concept": "a bowl of food",
+      "effect": 1.24
+     },
+     {
+      "concept": "a kitchen",
+      "effect": 1.01
+     },
+     {
+      "concept": "a stadium",
+      "effect": -1.01
+     },
+     {
+      "concept": "a restaurant",
+      "effect": 0.91
+     }
+    ],
+    [
+     {
+      "concept": "a boat",
+      "effect": 2.44
+     },
+     {
+      "concept": "a beach",
+      "effect": 2.15
+     },
+     {
+      "concept": "water",
+      "effect": 1.51
+     },
+     {
+      "concept": "a fish",
+      "effect": 1.25
+     },
+     {
+      "concept": "a city skyline",
+      "effect": 1.0
+     },
+     {
+      "concept": "a wide shot",
+      "effect": 0.99
+     }
+    ],
+    [
+     {
+      "concept": "a toilet",
+      "effect": 3.17
+     },
+     {
+      "concept": "a bathroom",
+      "effect": 3.03
+     },
+     {
+      "concept": "a bathroom mirror",
+      "effect": 2.85
+     },
+     {
+      "concept": "a sink",
+      "effect": 2.64
+     },
+     {
+      "concept": "a hotel room",
+      "effect": 1.83
+     },
+     {
+      "concept": "a coffee cup",
+      "effect": 1.5
+     }
+    ],
+    [
+     {
+      "concept": "a banana",
+      "effect": 1.53
+     },
+     {
+      "concept": "a bowl of food",
+      "effect": 1.47
+     },
+     {
+      "concept": "an orange",
+      "effect": 1.45
+     },
+     {
+      "concept": "an apple",
+      "effect": 1.35
+     },
+     {
+      "concept": "something colorful",
+      "effect": 1.28
+     },
+     {
+      "concept": "a chef",
+      "effect": 1.04
+     }
+    ],
+    [
+     {
+      "concept": "a dog",
+      "effect": 2.36
+     },
+     {
+      "concept": "a puppy",
+      "effect": 2.26
+     },
+     {
+      "concept": "a cat",
+      "effect": 1.38
+     },
+     {
+      "concept": "a hot dog",
+      "effect": 1.34
+     },
+     {
+      "concept": "a bear",
+      "effect": 1.13
+     },
+     {
+      "concept": "a kitten",
+      "effect": 1.1
+     }
+    ],
+    [
+     {
+      "concept": "a bowl of food",
+      "effect": 2.34
+     },
+     {
+      "concept": "a wide shot",
+      "effect": -1.66
+     },
+     {
+      "concept": "broccoli",
+      "effect": 1.39
+     },
+     {
+      "concept": "a library",
+      "effect": -1.21
+     },
+     {
+      "concept": "a chef",
+      "effect": 1.2
+     },
+     {
+      "concept": "people playing sports",
+      "effect": -1.2
+     }
+    ],
+    [
+     {
+      "concept": "a sheep",
+      "effect": 2.29
+     },
+     {
+      "concept": "a farm",
+      "effect": 2.05
+     },
+     {
+      "concept": "a cow",
+      "effect": 1.88
+     },
+     {
+      "concept": "a crowd",
+      "effect": 1.17
+     },
+     {
+      "concept": "a snowy field",
+      "effect": 1.01
+     },
+     {
+      "concept": "a horse",
+      "effect": 0.97
+     }
+    ],
+    [
+     {
+      "concept": "an umbrella",
+      "effect": 1.55
+     },
+     {
+      "concept": "a street",
+      "effect": 0.97
+     },
+     {
+      "concept": "a musician",
+      "effect": 0.93
+     },
+     {
+      "concept": "a bench",
+      "effect": 0.88
+     },
+     {
+      "concept": "a bicycle",
+      "effect": 0.85
+     },
+     {
+      "concept": "a crowd",
+      "effect": 0.79
+     }
+    ],
+    [
+     {
+      "concept": "a living room",
+      "effect": 2.76
+     },
+     {
+      "concept": "a bedroom",
+      "effect": 2.6
+     },
+     {
+      "concept": "a hotel room",
+      "effect": 2.32
+     },
+     {
+      "concept": "a couch",
+      "effect": 1.91
+     },
+     {
+      "concept": "a bed",
+      "effect": 1.89
+     },
+     {
+      "concept": "an office",
+      "effect": 1.74
+     }
+    ],
+    [
+     {
+      "concept": "an athlete",
+      "effect": 1.83
+     },
+     {
+      "concept": "a shop",
+      "effect": -1.55
+     },
+     {
+      "concept": "a museum",
+      "effect": -1.49
+     },
+     {
+      "concept": "a restaurant",
+      "effect": -1.46
+     },
+     {
+      "concept": "people playing sports",
+      "effect": 1.45
+     },
+     {
+      "concept": "a phone",
+      "effect": -1.37
+     }
+    ],
+    [
+     {
+      "concept": "a beach",
+      "effect": 2.28
+     },
+     {
+      "concept": "a bed",
+      "effect": -1.17
+     },
+     {
+      "concept": "a farm",
+      "effect": -1.13
+     },
+     {
+      "concept": "water",
+      "effect": 1.11
+     },
+     {
+      "concept": "people playing sports",
+      "effect": 1.05
+     },
+     {
+      "concept": "a kitchen",
+      "effect": -1.01
+     }
+    ],
+    [
+     {
+      "concept": "a laptop",
+      "effect": 2.4
+     },
+     {
+      "concept": "an office",
+      "effect": 1.81
+     },
+     {
+      "concept": "a classroom",
+      "effect": 1.3
+     },
+     {
+      "concept": "a phone",
+      "effect": 1.26
+     },
+     {
+      "concept": "a living room",
+      "effect": 1.13
+     },
+     {
+      "concept": "a table",
+      "effect": 1.1
+     }
+    ],
+    [
+     {
+      "concept": "a person",
+      "effect": 1.37
+     },
+     {
+      "concept": "a child",
+      "effect": 1.34
+     },
+     {
+      "concept": "a musician",
+      "effect": 1.21
+     },
+     {
+      "concept": "a baby",
+      "effect": 1.1
+     },
+     {
+      "concept": "a stadium",
+      "effect": -1.0
+     },
+     {
+      "concept": "a bathroom mirror",
+      "effect": 0.95
+     }
+    ],
+    [
+     {
+      "concept": "a bus",
+      "effect": 1.54
+     },
+     {
+      "concept": "a street",
+      "effect": 1.36
+     },
+     {
+      "concept": "a car",
+      "effect": 1.29
+     },
+     {
+      "concept": "a traffic light",
+      "effect": 1.29
+     },
+     {
+      "concept": "a truck",
+      "effect": 1.2
+     },
+     {
+      "concept": "a road",
+      "effect": 1.2
+     }
+    ],
+    [
+     {
+      "concept": "a kitchen",
+      "effect": 2.24
+     },
+     {
+      "concept": "a refrigerator",
+      "effect": 1.85
+     },
+     {
+      "concept": "an oven",
+      "effect": 1.59
+     },
+     {
+      "concept": "a bathroom",
+      "effect": 1.58
+     },
+     {
+      "concept": "a microwave",
+      "effect": 1.57
+     },
+     {
+      "concept": "a bedroom",
+      "effect": 1.54
+     }
+    ],
+    [
+     {
+      "concept": "a stadium",
+      "effect": -1.05
+     },
+     {
+      "concept": "a bride and groom",
+      "effect": 1.05
+     },
+     {
+      "concept": "a city skyline",
+      "effect": -0.79
+     },
+     {
+      "concept": "a park",
+      "effect": -0.77
+     },
+     {
+      "concept": "a group of people",
+      "effect": 0.76
+     },
+     {
+      "concept": "a truck",
+      "effect": -0.75
+     }
+    ],
+    [
+     {
+      "concept": "a church",
+      "effect": 2.13
+     },
+     {
+      "concept": "a clock",
+      "effect": 1.81
+     },
+     {
+      "concept": "a city skyline",
+      "effect": 1.8
+     },
+     {
+      "concept": "a library",
+      "effect": 1.66
+     },
+     {
+      "concept": "a museum",
+      "effect": 1.47
+     },
+     {
+      "concept": "a street",
+      "effect": 1.45
+     }
+    ],
+    [
+     {
+      "concept": "people playing sports",
+      "effect": 2.14
+     },
+     {
+      "concept": "an athlete",
+      "effect": 1.68
+     },
+     {
+      "concept": "a shop",
+      "effect": -1.64
+     },
+     {
+      "concept": "a restaurant",
+      "effect": -1.63
+     },
+     {
+      "concept": "a museum",
+      "effect": -1.45
+     },
+     {
+      "concept": "a hotel room",
+      "effect": -1.37
+     }
+    ]
+   ],
+   "usage": [
+    0.0248,
+    0.0284,
+    0.0282,
+    0.025,
+    0.0394,
+    0.0268,
+    0.0268,
+    0.0278,
+    0.0444,
+    0.0302,
+    0.036,
+    0.0444,
+    0.0206,
+    0.0306,
+    0.0336,
+    0.0326,
+    0.0352,
+    0.0288,
+    0.0332,
+    0.0316,
+    0.0296,
+    0.026,
+    0.031,
+    0.038,
+    0.032,
+    0.0346,
+    0.0336,
+    0.023,
+    0.0312,
+    0.0334,
+    0.0322,
+    0.027
+   ],
+   "msg_entropy": 3.451,
+   "unique_msgs": 32,
+   "capacity": 32
+  },
+  "v32l1_s1": {
+   "meta": {
+    "args": {
+     "limit": 5000,
+     "steps": 2000,
+     "batch": 256,
+     "vocab": 32,
+     "length": 1,
+     "lr": 0.001,
+     "seed": 1,
+     "entropy": 0.3,
+     "tau0": 2.0,
+     "tau1": 0.5,
+     "eval_every": 500,
+     "out": "runs/qa/v32l1_s1",
+     "device": "cuda"
+    },
+    "N": 5000,
+    "val_acc": 0.49,
+    "chance": 0.03125,
+    "entropy_final": 3.383
+   },
+   "tops": [
+    [
+     {
+      "concept": "a pizza",
+      "effect": 2.31
+     },
+     {
+      "concept": "a bowl of food",
+      "effect": 2.03
+     },
+     {
+      "concept": "a sandwich",
+      "effect": 1.74
+     },
+     {
+      "concept": "a restaurant",
+      "effect": 1.35
+     },
+     {
+      "concept": "a wide shot",
+      "effect": -1.31
+     },
+     {
+      "concept": "an oven",
+      "effect": 1.29
+     }
+    ],
+    [
+     {
+      "concept": "a motorcycle",
+      "effect": 2.61
+     },
+     {
+      "concept": "a bicycle",
+      "effect": 1.68
+     },
+     {
+      "concept": "a car",
+      "effect": 1.06
+     },
+     {
+      "concept": "broccoli",
+      "effect": -1.04
+     },
+     {
+      "concept": "a microwave",
+      "effect": -0.9
+     },
+     {
+      "concept": "a refrigerator",
+      "effect": -0.88
+     }
+    ],
+    [
+     {
+      "concept": "a wine glass",
+      "effect": 1.46
+     },
+     {
+      "concept": "a coffee cup",
+      "effect": 1.32
+     },
+     {
+      "concept": "a table",
+      "effect": 1.26
+     },
+     {
+      "concept": "a bottle",
+      "effect": 1.25
+     },
+     {
+      "concept": "a handbag",
+      "effect": 1.23
+     },
+     {
+      "concept": "a kitchen",
+      "effect": 1.17
+     }
+    ],
+    [
+     {
+      "concept": "a sign",
+      "effect": 2.87
+     },
+     {
+      "concept": "a stop sign",
+      "effect": 2.73
+     },
+     {
+      "concept": "a traffic light",
+      "effect": 2.16
+     },
+     {
+      "concept": "a road",
+      "effect": 2.02
+     },
+     {
+      "concept": "a street",
+      "effect": 1.99
+     },
+     {
+      "concept": "a fire hydrant",
+      "effect": 1.96
+     }
+    ],
+    [
+     {
+      "concept": "a living room",
+      "effect": 2.61
+     },
+     {
+      "concept": "a bedroom",
+      "effect": 2.34
+     },
+     {
+      "concept": "a hotel room",
+      "effect": 2.09
+     },
+     {
+      "concept": "an office",
+      "effect": 1.65
+     },
+     {
+      "concept": "a couch",
+      "effect": 1.57
+     },
+     {
+      "concept": "a kitchen",
+      "effect": 1.5
+     }
+    ],
+    [
+     {
+      "concept": "a train",
+      "effect": 2.87
+     },
+     {
+      "concept": "a train station",
+      "effect": 2.22
+     },
+     {
+      "concept": "a bus",
+      "effect": 1.2
+     },
+     {
+      "concept": "a bowl of food",
+      "effect": -1.05
+     },
+     {
+      "concept": "an airplane",
+      "effect": 0.99
+     },
+     {
+      "concept": "a car",
+      "effect": 0.85
+     }
+    ],
+    [
+     {
+      "concept": "a musician",
+      "effect": 0.99
+     },
+     {
+      "concept": "a person",
+      "effect": 0.97
+     },
+     {
+      "concept": "a stadium",
+      "effect": -0.67
+     },
+     {
+      "concept": "a laptop",
+      "effect": 0.63
+     },
+     {
+      "concept": "a street",
+      "effect": -0.54
+     },
+     {
+      "concept": "a road",
+      "effect": -0.52
+     }
+    ],
+    [
+     {
+      "concept": "a banana",
+      "effect": 1.75
+     },
+     {
+      "concept": "a bowl of food",
+      "effect": 1.74
+     },
+     {
+      "concept": "an orange",
+      "effect": 1.65
+     },
+     {
+      "concept": "an apple",
+      "effect": 1.51
+     },
+     {
+      "concept": "something colorful",
+      "effect": 1.26
+     },
+     {
+      "concept": "a chef",
+      "effect": 1.12
+     }
+    ],
+    [
+     {
+      "concept": "a handbag",
+      "effect": 1.05
+     },
+     {
+      "concept": "a crowd",
+      "effect": 1.01
+     },
+     {
+      "concept": "an umbrella",
+      "effect": 1.01
+     },
+     {
+      "concept": "a musician",
+      "effect": 0.98
+     },
+     {
+      "concept": "a group of people",
+      "effect": 0.92
+     },
+     {
+      "concept": "a backpack",
+      "effect": 0.92
+     }
+    ],
+    [
+     {
+      "concept": "a cake",
+      "effect": 1.33
+     },
+     {
+      "concept": "a chef",
+      "effect": 1.19
+     },
+     {
+      "concept": "a bowl of food",
+      "effect": 1.11
+     },
+     {
+      "concept": "a stadium",
+      "effect": -0.97
+     },
+     {
+      "concept": "a park",
+      "effect": -0.93
+     },
+     {
+      "concept": "a parking meter",
+      "effect": -0.93
+     }
+    ],
+    [
+     {
+      "concept": "an umbrella",
+      "effect": 1.77
+     },
+     {
+      "concept": "a park",
+      "effect": 1.44
+     },
+     {
+      "concept": "a bench",
+      "effect": 1.42
+     },
+     {
+      "concept": "people playing sports",
+      "effect": 1.04
+     },
+     {
+      "concept": "a musician",
+      "effect": 0.99
+     },
+     {
+      "concept": "a crowd",
+      "effect": 0.94
+     }
+    ],
+    [
+     {
+      "concept": "people playing sports",
+      "effect": 2.12
+     },
+     {
+      "concept": "a shop",
+      "effect": -1.69
+     },
+     {
+      "concept": "an athlete",
+      "effect": 1.69
+     },
+     {
+      "concept": "a restaurant",
+      "effect": -1.66
+     },
+     {
+      "concept": "a museum",
+      "effect": -1.47
+     },
+     {
+      "concept": "a hotel room",
+      "effect": -1.41
+     }
+    ],
+    [
+     {
+      "concept": "a toilet",
+      "effect": 3.1
+     },
+     {
+      "concept": "a bathroom",
+      "effect": 2.8
+     },
+     {
+      "concept": "a bathroom mirror",
+      "effect": 2.55
+     },
+     {
+      "concept": "a sink",
+      "effect": 2.55
+     },
+     {
+      "concept": "a refrigerator",
+      "effect": 1.72
+     },
+     {
+      "concept": "a chair",
+      "effect": 1.65
+     }
+    ],
+    [
+     {
+      "concept": "a clock",
+      "effect": 2.52
+     },
+     {
+      "concept": "a church",
+      "effect": 2.16
+     },
+     {
+      "concept": "a library",
+      "effect": 1.7
+     },
+     {
+      "concept": "a city skyline",
+      "effect": 1.58
+     },
+     {
+      "concept": "a museum",
+      "effect": 1.53
+     },
+     {
+      "concept": "a train station",
+      "effect": 1.42
+     }
+    ],
+    [
+     {
+      "concept": "a bathroom",
+      "effect": 2.88
+     },
+     {
+      "concept": "a bathroom mirror",
+      "effect": 2.64
+     },
+     {
+      "concept": "a toilet",
+      "effect": 2.35
+     },
+     {
+      "concept": "a sink",
+      "effect": 2.18
+     },
+     {
+      "concept": "a hotel room",
+      "effect": 2.12
+     },
+     {
+      "concept": "a bedroom",
+      "effect": 1.95
+     }
+    ],
+    [
+     {
+      "concept": "a cat",
+      "effect": 3.05
+     },
+     {
+      "concept": "a kitten",
+      "effect": 2.87
+     },
+     {
+      "concept": "a dog",
+      "effect": 1.29
+     },
+     {
+      "concept": "a donut",
+      "effect": 1.23
+     },
+     {
+      "concept": "a puppy",
+      "effect": 1.18
+     },
+     {
+      "concept": "a baby",
+      "effect": 1.13
+     }
+    ],
+    [
+     {
+      "concept": "a snowy field",
+      "effect": 2.23
+     },
+     {
+      "concept": "a mountain",
+      "effect": 1.75
+     },
+     {
+      "concept": "a kitchen",
+      "effect": -1.06
+     },
+     {
+      "concept": "a handbag",
+      "effect": -1.03
+     },
+     {
+      "concept": "a laptop",
+      "effect": -1.02
+     },
+     {
+      "concept": "a clock",
+      "effect": -0.99
+     }
+    ],
+    [
+     {
+      "concept": "a laptop",
+      "effect": 2.52
+     },
+     {
+      "concept": "an office",
+      "effect": 1.88
+     },
+     {
+      "concept": "a classroom",
+      "effect": 1.37
+     },
+     {
+      "concept": "a table",
+      "effect": 1.17
+     },
+     {
+      "concept": "a phone",
+      "effect": 1.14
+     },
+     {
+      "concept": "a living room",
+      "effect": 1.13
+     }
+    ],
+    [
+     {
+      "concept": "a cow",
+      "effect": 2.13
+     },
+     {
+      "concept": "a farm",
+      "effect": 2.13
+     },
+     {
+      "concept": "a horse",
+      "effect": 2.03
+     },
+     {
+      "concept": "a sheep",
+      "effect": 1.85
+     },
+     {
+      "concept": "a flower field",
+      "effect": 1.0
+     },
+     {
+      "concept": "a zebra",
+      "effect": 0.89
+     }
+    ],
+    [
+     {
+      "concept": "a beach",
+      "effect": 2.54
+     },
+     {
+      "concept": "water",
+      "effect": 1.12
+     },
+     {
+      "concept": "people playing sports",
+      "effect": 1.05
+     },
+     {
+      "concept": "a bed",
+      "effect": -1.02
+     },
+     {
+      "concept": "a farm",
+      "effect": -1.01
+     },
+     {
+      "concept": "a kitchen",
+      "effect": -0.98
+     }
+    ],
+    [
+     {
+      "concept": "a street",
+      "effect": 1.77
+     },
+     {
+      "concept": "a traffic light",
+      "effect": 1.56
+     },
+     {
+      "concept": "a road",
+      "effect": 1.46
+     },
+     {
+      "concept": "a bus",
+      "effect": 1.44
+     },
+     {
+      "concept": "a car",
+      "effect": 1.34
+     },
+     {
+      "concept": "a city skyline",
+      "effect": 1.31
+     }
+    ],
+    [
+     {
+      "concept": "a child",
+      "effect": 1.89
+     },
+     {
+      "concept": "a baby",
+      "effect": 1.43
+     },
+     {
+      "concept": "a stadium",
+      "effect": -1.06
+     },
+     {
+      "concept": "a person",
+      "effect": 0.93
+     },
+     {
+      "concept": "a city skyline",
+      "effect": -0.81
+     },
+     {
+      "concept": "a musician",
+      "effect": 0.78
+     }
+    ],
+    [
+     {
+      "concept": "a bride and groom",
+      "effect": 1.03
+     },
+     {
+      "concept": "a stadium",
+      "effect": -0.89
+     },
+     {
+      "concept": "a wine glass",
+      "effect": 0.88
+     },
+     {
+      "concept": "a person",
+      "effect": 0.85
+     },
+     {
+      "concept": "a musician",
+      "effect": 0.84
+     },
+     {
+      "concept": "a cake",
+      "effect": 0.68
+     }
+    ],
+    [
+     {
+      "concept": "a puppy",
+      "effect": 2.2
+     },
+     {
+      "concept": "a dog",
+      "effect": 2.14
+     },
+     {
+      "concept": "a bear",
+      "effect": 1.27
+     },
+     {
+      "concept": "a hot dog",
+      "effect": 0.92
+     },
+     {
+      "concept": "a sheep",
+      "effect": 0.77
+     },
+     {
+      "concept": "a stadium",
+      "effect": -0.75
+     }
+    ],
+    [
+     {
+      "concept": "a bowl of food",
+      "effect": 2.14
+     },
+     {
+      "concept": "a wide shot",
+      "effect": -1.5
+     },
+     {
+      "concept": "a cake",
+      "effect": 1.33
+     },
+     {
+      "concept": "people playing sports",
+      "effect": -1.19
+     },
+     {
+      "concept": "a sandwich",
+      "effect": 1.15
+     },
+     {
+      "concept": "a library",
+      "effect": -1.14
+     }
+    ],
+    [
+     {
+      "concept": "a boat",
+      "effect": 1.91
+     },
+     {
+      "concept": "an airplane",
+      "effect": 1.87
+     },
+     {
+      "concept": "a beach",
+      "effect": 1.45
+     },
+     {
+      "concept": "the sky",
+      "effect": 1.4
+     },
+     {
+      "concept": "a bird",
+      "effect": 1.23
+     },
+     {
+      "concept": "a fish",
+      "effect": 1.07
+     }
+    ],
+    [
+     {
+      "concept": "an athlete",
+      "effect": 1.8
+     },
+     {
+      "concept": "a shop",
+      "effect": -1.5
+     },
+     {
+      "concept": "a museum",
+      "effect": -1.47
+     },
+     {
+      "concept": "people playing sports",
+      "effect": 1.42
+     },
+     {
+      "concept": "a restaurant",
+      "effect": -1.41
+     },
+     {
+      "concept": "a phone",
+      "effect": -1.4
+     }
+    ],
+    [
+     {
+      "concept": "a bus",
+      "effect": 3.21
+     },
+     {
+      "concept": "a truck",
+      "effect": 1.67
+     },
+     {
+      "concept": "a car",
+      "effect": 1.34
+     },
+     {
+      "concept": "a train",
+      "effect": 1.29
+     },
+     {
+      "concept": "a bowl of food",
+      "effect": -1.13
+     },
+     {
+      "concept": "a table",
+      "effect": -1.04
+     }
+    ],
+    [
+     {
+      "concept": "a giraffe",
+      "effect": 2.54
+     },
+     {
+      "concept": "a zebra",
+      "effect": 2.46
+     },
+     {
+      "concept": "an elephant",
+      "effect": 2.33
+     },
+     {
+      "concept": "a forest",
+      "effect": 1.24
+     },
+     {
+      "concept": "a horse",
+      "effect": 1.2
+     },
+     {
+      "concept": "a chef",
+      "effect": -1.02
+     }
+    ],
+    [
+     {
+      "concept": "a bear",
+      "effect": 1.66
+     },
+     {
+      "concept": "a bird",
+      "effect": 1.56
+     },
+     {
+      "concept": "a forest",
+      "effect": 1.21
+     },
+     {
+      "concept": "close-up",
+      "effect": 1.15
+     },
+     {
+      "concept": "a baby",
+      "effect": 1.03
+     },
+     {
+      "concept": "an elephant",
+      "effect": 0.73
+     }
+    ],
+    [
+     {
+      "concept": "a parking meter",
+      "effect": 1.83
+     },
+     {
+      "concept": "a street",
+      "effect": 1.81
+     },
+     {
+      "concept": "a fire hydrant",
+      "effect": 1.78
+     },
+     {
+      "concept": "a traffic light",
+      "effect": 1.69
+     },
+     {
+      "concept": "a sign",
+      "effect": 1.6
+     },
+     {
+      "concept": "a road",
+      "effect": 1.6
+     }
+    ],
+    [
+     {
+      "concept": "a bride and groom",
+      "effect": -1.21
+     },
+     {
+      "concept": "a handbag",
+      "effect": -1.14
+     },
+     {
+      "concept": "people playing sports",
+      "effect": 1.04
+     },
+     {
+      "concept": "a park",
+      "effect": 1.04
+     },
+     {
+      "concept": "a road",
+      "effect": 0.87
+     },
+     {
+      "concept": "a street",
+      "effect": 0.87
+     }
+    ]
+   ],
+   "usage": [
+    0.0374,
+    0.0272,
+    0.0232,
+    0.0326,
+    0.0384,
+    0.035,
+    0.027,
+    0.0292,
+    0.0246,
+    0.0374,
+    0.027,
+    0.0312,
+    0.023,
+    0.0314,
+    0.0278,
+    0.0346,
+    0.0294,
+    0.0324,
+    0.0462,
+    0.0334,
+    0.0294,
+    0.029,
+    0.0298,
+    0.0306,
+    0.0324,
+    0.0356,
+    0.036,
+    0.028,
+    0.0474,
+    0.021,
+    0.0256,
+    0.0268
+   ],
+   "msg_entropy": 3.449,
+   "unique_msgs": 32,
+   "capacity": 32
+  },
+  "v32l2_s0": {
+   "meta": {
+    "args": {
+     "limit": 5000,
+     "steps": 2000,
+     "batch": 256,
+     "vocab": 32,
+     "length": 2,
+     "lr": 0.001,
+     "seed": 0,
+     "entropy": 0.3,
+     "tau0": 2.0,
+     "tau1": 0.5,
+     "eval_every": 500,
+     "out": "runs/qa/v32l2_s0",
+     "device": "cuda"
+    },
+    "N": 5000,
+    "val_acc": 0.602,
+    "chance": 0.03125,
+    "entropy_final": 3.387
+   },
+   "tops": [
+    [
+     {
+      "concept": "a living room",
+      "effect": 2.74
+     },
+     {
+      "concept": "a bedroom",
+      "effect": 2.35
+     },
+     {
+      "concept": "an office",
+      "effect": 2.09
+     },
+     {
+      "concept": "a hotel room",
+      "effect": 2.02
+     },
+     {
+      "concept": "a television",
+      "effect": 1.8
+     },
+     {
+      "concept": "a classroom",
+      "effect": 1.77
+     }
+    ],
+    [
+     {
+      "concept": "a beach",
+      "effect": 2.48
+     },
+     {
+      "concept": "a boat",
+      "effect": 1.84
+     },
+     {
+      "concept": "water",
+      "effect": 1.42
+     },
+     {
+      "concept": "a fish",
+      "effect": 1.05
+     },
+     {
+      "concept": "a wide shot",
+      "effect": 0.88
+     },
+     {
+      "concept": "a kitchen",
+      "effect": -0.85
+     }
+    ],
+    [
+     {
+      "concept": "people playing sports",
+      "effect": 2.01
+     },
+     {
+      "concept": "an athlete",
+      "effect": 1.7
+     },
+     {
+      "concept": "a shop",
+      "effect": -1.69
+     },
+     {
+      "concept": "a restaurant",
+      "effect": -1.67
+     },
+     {
+      "concept": "a museum",
+      "effect": -1.44
+     },
+     {
+      "concept": "a hotel room",
+      "effect": -1.38
+     }
+    ],
+    [
+     {
+      "concept": "a clock",
+      "effect": 2.08
+     },
+     {
+      "concept": "a church",
+      "effect": 2.05
+     },
+     {
+      "concept": "a city skyline",
+      "effect": 1.77
+     },
+     {
+      "concept": "a library",
+      "effect": 1.64
+     },
+     {
+      "concept": "a sign",
+      "effect": 1.46
+     },
+     {
+      "concept": "a train station",
+      "effect": 1.45
+     }
+    ],
+    [
+     {
+      "concept": "a train",
+      "effect": 2.28
+     },
+     {
+      "concept": "an airplane",
+      "effect": 1.67
+     },
+     {
+      "concept": "a train station",
+      "effect": 1.66
+     },
+     {
+      "concept": "a bus",
+      "effect": 1.0
+     },
+     {
+      "concept": "a bowl of food",
+      "effect": -0.98
+     },
+     {
+      "concept": "a chef",
+      "effect": -0.87
+     }
+    ],
+    [
+     {
+      "concept": "a cake",
+      "effect": 1.62
+     },
+     {
+      "concept": "a chef",
+      "effect": 1.36
+     },
+     {
+      "concept": "a bowl of food",
+      "effect": 1.33
+     },
+     {
+      "concept": "a pizza",
+      "effect": 1.16
+     },
+     {
+      "concept": "a sandwich",
+      "effect": 0.96
+     },
+     {
+      "concept": "a restaurant",
+      "effect": 0.94
+     }
+    ],
+    [
+     {
+      "concept": "a suitcase",
+      "effect": 1.83
+     },
+     {
+      "concept": "an airplane",
+      "effect": 1.37
+     },
+     {
+      "concept": "a train station",
+      "effect": 1.12
+     },
+     {
+      "concept": "a bus",
+      "effect": 0.97
+     },
+     {
+      "concept": "a backpack",
+      "effect": 0.94
+     },
+     {
+      "concept": "a train",
+      "effect": 0.91
+     }
+    ],
+    [
+     {
+      "concept": "a bowl of food",
+      "effect": 2.23
+     },
+     {
+      "concept": "a wide shot",
+      "effect": -1.48
+     },
+     {
+      "concept": "a sandwich",
+      "effect": 1.29
+     },
+     {
+      "concept": "a cake",
+      "effect": 1.23
+     },
+     {
+      "concept": "people playing sports",
+      "effect": -1.18
+     },
+     {
+      "concept": "a chef",
+      "effect": 1.17
+     }
+    ],
+    [
+     {
+      "concept": "a fire hydrant",
+      "effect": 2.29
+     },
+     {
+      "concept": "a parking meter",
+      "effect": 2.06
+     },
+     {
+      "concept": "a bench",
+      "effect": 1.55
+     },
+     {
+      "concept": "a sign",
+      "effect": 1.55
+     },
+     {
+      "concept": "a stop sign",
+      "effect": 1.46
+     },
+     {
+      "concept": "a bottle",
+      "effect": 1.43
+     }
+    ],
+    [
+     {
+      "concept": "a pizza",
+      "effect": 2.34
+     },
+     {
+      "concept": "a bowl of food",
+      "effect": 2.02
+     },
+     {
+      "concept": "a sandwich",
+      "effect": 1.73
+     },
+     {
+      "concept": "a restaurant",
+      "effect": 1.32
+     },
+     {
+      "concept": "an oven",
+      "effect": 1.31
+     },
+     {
+      "concept": "a wide shot",
+      "effect": -1.29
+     }
+    ],
+    [
+     {
+      "concept": "people playing sports",
+      "effect": 1.57
+     },
+     {
+      "concept": "a park",
+      "effect": 1.12
+     },
+     {
+      "concept": "the sky",
+      "effect": 0.99
+     },
+     {
+      "concept": "a beach",
+      "effect": 0.92
+     },
+     {
+      "concept": "a child",
+      "effect": 0.88
+     },
+     {
+      "concept": "a hotel room",
+      "effect": -0.88
+     }
+    ],
+    [
+     {
+      "concept": "a handbag",
+      "effect": 1.16
+     },
+     {
+      "concept": "a table",
+      "effect": 1.1
+     },
+     {
+      "concept": "a shop",
+      "effect": 1.09
+     },
+     {
+      "concept": "a bottle",
+      "effect": 1.06
+     },
+     {
+      "concept": "a wine glass",
+      "effect": 1.05
+     },
+     {
+      "concept": "a book",
+      "effect": 1.04
+     }
+    ],
+    [
+     {
+      "concept": "a bear",
+      "effect": 2.74
+     },
+     {
+      "concept": "a puppy",
+      "effect": 1.38
+     },
+     {
+      "concept": "a dog",
+      "effect": 1.3
+     },
+     {
+      "concept": "a sheep",
+      "effect": 1.15
+     },
+     {
+      "concept": "a baby",
+      "effect": 0.88
+     },
+     {
+      "concept": "a cat",
+      "effect": 0.76
+     }
+    ],
+    [
+     {
+      "concept": "a giraffe",
+      "effect": 2.61
+     },
+     {
+      "concept": "a zebra",
+      "effect": 2.49
+     },
+     {
+      "concept": "an elephant",
+      "effect": 2.36
+     },
+     {
+      "concept": "a forest",
+      "effect": 1.23
+     },
+     {
+      "concept": "a horse",
+      "effect": 1.16
+     },
+     {
+      "concept": "a chef",
+      "effect": -1.03
+     }
+    ],
+    [
+     {
+      "concept": "an athlete",
+      "effect": 1.81
+     },
+     {
+      "concept": "a shop",
+      "effect": -1.5
+     },
+     {
+      "concept": "a museum",
+      "effect": -1.5
+     },
+     {
+      "concept": "people playing sports",
+      "effect": 1.47
+     },
+     {
+      "concept": "a phone",
+      "effect": -1.44
+     },
+     {
+      "concept": "a restaurant",
+      "effect": -1.4
+     }
+    ],
+    [
+     {
+      "concept": "a handbag",
+      "effect": -1.13
+     },
+     {
+      "concept": "a bride and groom",
+      "effect": -1.02
+     },
+     {
+      "concept": "people playing sports",
+      "effect": 1.01
+     },
+     {
+      "concept": "a beach",
+      "effect": 0.76
+     },
+     {
+      "concept": "an athlete",
+      "effect": 0.75
+     },
+     {
+      "concept": "a kitchen",
+      "effect": -0.72
+     }
+    ],
+    [
+     {
+      "concept": "a bowl of food",
+      "effect": 1.72
+     },
+     {
+      "concept": "a banana",
+      "effect": 1.64
+     },
+     {
+      "concept": "an apple",
+      "effect": 1.48
+     },
+     {
+      "concept": "an orange",
+      "effect": 1.48
+     },
+     {
+      "concept": "something colorful",
+      "effect": 1.28
+     },
+     {
+      "concept": "a chef",
+      "effect": 1.07
+     }
+    ],
+    [
+     {
+      "concept": "a cat",
+      "effect": 2.29
+     },
+     {
+      "concept": "a kitten",
+      "effect": 2.06
+     },
+     {
+      "concept": "a dog",
+      "effect": 1.89
+     },
+     {
+      "concept": "a puppy",
+      "effect": 1.78
+     },
+     {
+      "concept": "a donut",
+      "effect": 1.1
+     },
+     {
+      "concept": "a hot dog",
+      "effect": 1.03
+     }
+    ],
+    [
+     {
+      "concept": "a boat",
+      "effect": 0.9
+     },
+     {
+      "concept": "a street",
+      "effect": 0.83
+     },
+     {
+      "concept": "a road",
+      "effect": 0.77
+     },
+     {
+      "concept": "people playing sports",
+      "effect": 0.77
+     },
+     {
+      "concept": "a motorcycle",
+      "effect": 0.74
+     },
+     {
+      "concept": "a bicycle",
+      "effect": 0.73
+     }
+    ],
+    [
+     {
+      "concept": "a motorcycle",
+      "effect": 2.3
+     },
+     {
+      "concept": "a bicycle",
+      "effect": 1.44
+     },
+     {
+      "concept": "a car",
+      "effect": 1.15
+     },
+     {
+      "concept": "broccoli",
+      "effect": -0.93
+     },
+     {
+      "concept": "a microwave",
+      "effect": -0.89
+     },
+     {
+      "concept": "a truck",
+      "effect": 0.89
+     }
+    ],
+    [
+     {
+      "concept": "a musician",
+      "effect": 1.24
+     },
+     {
+      "concept": "a person",
+      "effect": 1.18
+     },
+     {
+      "concept": "a stadium",
+      "effect": -0.86
+     },
+     {
+      "concept": "a phone",
+      "effect": 0.7
+     },
+     {
+      "concept": "a bride and groom",
+      "effect": 0.68
+     },
+     {
+      "concept": "a wine glass",
+      "effect": 0.65
+     }
+    ],
+    [
+     {
+      "concept": "a bedroom",
+      "effect": 2.13
+     },
+     {
+      "concept": "a kitchen",
+      "effect": 2.06
+     },
+     {
+      "concept": "a hotel room",
+      "effect": 2.01
+     },
+     {
+      "concept": "a living room",
+      "effect": 1.98
+     },
+     {
+      "concept": "an oven",
+      "effect": 1.64
+     },
+     {
+      "concept": "a refrigerator",
+      "effect": 1.61
+     }
+    ],
+    [
+     {
+      "concept": "an umbrella",
+      "effect": 1.65
+     },
+     {
+      "concept": "a bench",
+      "effect": 1.21
+     },
+     {
+      "concept": "a musician",
+      "effect": 1.13
+     },
+     {
+      "concept": "a person",
+      "effect": 1.02
+     },
+     {
+      "concept": "a handbag",
+      "effect": 0.99
+     },
+     {
+      "concept": "a street",
+      "effect": 0.98
+     }
+    ],
+    [
+     {
+      "concept": "a bus",
+      "effect": 3.13
+     },
+     {
+      "concept": "a truck",
+      "effect": 1.5
+     },
+     {
+      "concept": "a car",
+      "effect": 1.44
+     },
+     {
+      "concept": "a train",
+      "effect": 1.33
+     },
+     {
+      "concept": "a train station",
+      "effect": 1.17
+     },
+     {
+      "concept": "a bowl of food",
+      "effect": -1.07
+     }
+    ],
+    [
+     {
+      "concept": "a horse",
+      "effect": 2.07
+     },
+     {
+      "concept": "a farm",
+      "effect": 2.04
+     },
+     {
+      "concept": "a cow",
+      "effect": 2.04
+     },
+     {
+      "concept": "a sheep",
+      "effect": 1.75
+     },
+     {
+      "concept": "a flower field",
+      "effect": 1.03
+     },
+     {
+      "concept": "a zebra",
+      "effect": 0.89
+     }
+    ],
+    [
+     {
+      "concept": "a child",
+      "effect": 1.41
+     },
+     {
+      "concept": "a baby",
+      "effect": 1.16
+     },
+     {
+      "concept": "a person",
+      "effect": 1.03
+     },
+     {
+      "concept": "a bathroom mirror",
+      "effect": 0.92
+     },
+     {
+      "concept": "a living room",
+      "effect": 0.88
+     },
+     {
+      "concept": "a stadium",
+      "effect": -0.87
+     }
+    ],
+    [
+     {
+      "concept": "a bird",
+      "effect": 2.52
+     },
+     {
+      "concept": "a forest",
+      "effect": 1.12
+     },
+     {
+      "concept": "close-up",
+      "effect": 1.11
+     },
+     {
+      "concept": "a penguin",
+      "effect": 0.87
+     },
+     {
+      "concept": "a baby",
+      "effect": 0.87
+     },
+     {
+      "concept": "a crowd",
+      "effect": 0.86
+     }
+    ],
+    [
+     {
+      "concept": "a stadium",
+      "effect": -1.06
+     },
+     {
+      "concept": "a bride and groom",
+      "effect": 0.94
+     },
+     {
+      "concept": "a park",
+      "effect": -0.87
+     },
+     {
+      "concept": "a truck",
+      "effect": -0.86
+     },
+     {
+      "concept": "a city skyline",
+      "effect": -0.81
+     },
+     {
+      "concept": "a snowy field",
+      "effect": -0.79
+     }
+    ],
+    [
+     {
+      "concept": "a sign",
+      "effect": 2.74
+     },
+     {
+      "concept": "a stop sign",
+      "effect": 2.6
+     },
+     {
+      "concept": "a road",
+      "effect": 2.39
+     },
+     {
+      "concept": "a traffic light",
+      "effect": 2.38
+     },
+     {
+      "concept": "a street",
+      "effect": 2.19
+     },
+     {
+      "concept": "a parking meter",
+      "effect": 1.62
+     }
+    ],
+    [
+     {
+      "concept": "a laptop",
+      "effect": 2.55
+     },
+     {
+      "concept": "an office",
+      "effect": 1.77
+     },
+     {
+      "concept": "a phone",
+      "effect": 1.19
+     },
+     {
+      "concept": "a classroom",
+      "effect": 1.15
+     },
+     {
+      "concept": "a living room",
+      "effect": 1.06
+     },
+     {
+      "concept": "an apple",
+      "effect": 1.05
+     }
+    ],
+    [
+     {
+      "concept": "a bathroom",
+      "effect": 3.46
+     },
+     {
+      "concept": "a toilet",
+      "effect": 3.41
+     },
+     {
+      "concept": "a bathroom mirror",
+      "effect": 3.22
+     },
+     {
+      "concept": "a sink",
+      "effect": 2.82
+     },
+     {
+      "concept": "a hotel room",
+      "effect": 2.02
+     },
+     {
+      "concept": "a bedroom",
+      "effect": 1.56
+     }
+    ],
+    [
+     {
+      "concept": "a snowy field",
+      "effect": 2.23
+     },
+     {
+      "concept": "a mountain",
+      "effect": 1.68
+     },
+     {
+      "concept": "a kitchen",
+      "effect": -1.09
+     },
+     {
+      "concept": "a handbag",
+      "effect": -1.07
+     },
+     {
+      "concept": "a laptop",
+      "effect": -1.02
+     },
+     {
+      "concept": "an oven",
+      "effect": -1.01
+     }
+    ]
+   ],
+   "usage": [
+    0.032,
+    0.0484,
+    0.0326,
+    0.0414,
+    0.0434,
+    0.0336,
+    0.0274,
+    0.0428,
+    0.0306,
+    0.0388,
+    0.0312,
+    0.0288,
+    0.0254,
+    0.0498,
+    0.0366,
+    0.0432,
+    0.0328,
+    0.0538,
+    0.0316,
+    0.0332,
+    0.0316,
+    0.0338,
+    0.0342,
+    0.034,
+    0.0484,
+    0.032,
+    0.017,
+    0.0356,
+    0.0402,
+    0.0388,
+    0.0348,
+    0.0316
+   ],
+   "msg_entropy": 3.439,
+   "unique_msgs": 165,
+   "capacity": 1024
+  },
+  "v32l2_s1": {
+   "meta": {
+    "args": {
+     "limit": 5000,
+     "steps": 2000,
+     "batch": 256,
+     "vocab": 32,
+     "length": 2,
+     "lr": 0.001,
+     "seed": 1,
+     "entropy": 0.3,
+     "tau0": 2.0,
+     "tau1": 0.5,
+     "eval_every": 500,
+     "out": "runs/qa/v32l2_s1",
+     "device": "cuda"
+    },
+    "N": 5000,
+    "val_acc": 0.554,
+    "chance": 0.03125,
+    "entropy_final": 3.332
+   },
+   "tops": [
+    [
+     {
+      "concept": "a person",
+      "effect": 1.26
+     },
+     {
+      "concept": "a musician",
+      "effect": 1.24
+     },
+     {
+      "concept": "a bride and groom",
+      "effect": 0.89
+     },
+     {
+      "concept": "a wine glass",
+      "effect": 0.87
+     },
+     {
+      "concept": "a bathroom mirror",
+      "effect": 0.85
+     },
+     {
+      "concept": "a stadium",
+      "effect": -0.72
+     }
+    ],
+    [
+     {
+      "concept": "a fire hydrant",
+      "effect": 2.43
+     },
+     {
+      "concept": "a parking meter",
+      "effect": 2.31
+     },
+     {
+      "concept": "a bottle",
+      "effect": 1.58
+     },
+     {
+      "concept": "a bicycle",
+      "effect": 1.5
+     },
+     {
+      "concept": "a traffic light",
+      "effect": 1.48
+     },
+     {
+      "concept": "a sign",
+      "effect": 1.46
+     }
+    ],
+    [
+     {
+      "concept": "a street",
+      "effect": 0.97
+     },
+     {
+      "concept": "a motorcycle",
+      "effect": 0.84
+     },
+     {
+      "concept": "an umbrella",
+      "effect": 0.81
+     },
+     {
+      "concept": "a snowy field",
+      "effect": -0.81
+     },
+     {
+      "concept": "a bicycle",
+      "effect": 0.78
+     },
+     {
+      "concept": "a shop",
+      "effect": 0.75
+     }
+    ],
+    [
+     {
+      "concept": "a cat",
+      "effect": 2.3
+     },
+     {
+      "concept": "a kitten",
+      "effect": 2.05
+     },
+     {
+      "concept": "a dog",
+      "effect": 1.87
+     },
+     {
+      "concept": "a puppy",
+      "effect": 1.74
+     },
+     {
+      "concept": "a donut",
+      "effect": 1.11
+     },
+     {
+      "concept": "a hot dog",
+      "effect": 1.03
+     }
+    ],
+    [
+     {
+      "concept": "a bear",
+      "effect": 2.07
+     },
+     {
+      "concept": "a bird",
+      "effect": 1.05
+     },
+     {
+      "concept": "a baby",
+      "effect": 1.03
+     },
+     {
+      "concept": "close-up",
+      "effect": 0.93
+     },
+     {
+      "concept": "a puppy",
+      "effect": 0.87
+     },
+     {
+      "concept": "a forest",
+      "effect": 0.84
+     }
+    ],
+    [
+     {
+      "concept": "a bus",
+      "effect": 2.6
+     },
+     {
+      "concept": "a train",
+      "effect": 2.25
+     },
+     {
+      "concept": "a train station",
+      "effect": 1.88
+     },
+     {
+      "concept": "a bowl of food",
+      "effect": -1.14
+     },
+     {
+      "concept": "a car",
+      "effect": 1.14
+     },
+     {
+      "concept": "a penguin",
+      "effect": -1.01
+     }
+    ],
+    [
+     {
+      "concept": "a clock",
+      "effect": 2.34
+     },
+     {
+      "concept": "a church",
+      "effect": 2.31
+     },
+     {
+      "concept": "a city skyline",
+      "effect": 1.78
+     },
+     {
+      "concept": "a library",
+      "effect": 1.7
+     },
+     {
+      "concept": "a museum",
+      "effect": 1.54
+     },
+     {
+      "concept": "a train station",
+      "effect": 1.4
+     }
+    ],
+    [
+     {
+      "concept": "a living room",
+      "effect": 2.17
+     },
+     {
+      "concept": "a bedroom",
+      "effect": 2.0
+     },
+     {
+      "concept": "a hotel room",
+      "effect": 1.72
+     },
+     {
+      "concept": "an office",
+      "effect": 1.5
+     },
+     {
+      "concept": "a couch",
+      "effect": 1.39
+     },
+     {
+      "concept": "a classroom",
+      "effect": 1.34
+     }
+    ],
+    [
+     {
+      "concept": "a laptop",
+      "effect": 2.21
+     },
+     {
+      "concept": "an office",
+      "effect": 1.58
+     },
+     {
+      "concept": "a phone",
+      "effect": 1.25
+     },
+     {
+      "concept": "a classroom",
+      "effect": 1.17
+     },
+     {
+      "concept": "a table",
+      "effect": 1.14
+     },
+     {
+      "concept": "a hotel room",
+      "effect": 1.04
+     }
+    ],
+    [
+     {
+      "concept": "a bowl of food",
+      "effect": 2.25
+     },
+     {
+      "concept": "a pizza",
+      "effect": 1.79
+     },
+     {
+      "concept": "a wide shot",
+      "effect": -1.61
+     },
+     {
+      "concept": "a sandwich",
+      "effect": 1.39
+     },
+     {
+      "concept": "a crowd",
+      "effect": -1.34
+     },
+     {
+      "concept": "people playing sports",
+      "effect": -1.22
+     }
+    ],
+    [
+     {
+      "concept": "an athlete",
+      "effect": 1.77
+     },
+     {
+      "concept": "people playing sports",
+      "effect": 1.74
+     },
+     {
+      "concept": "a motorcycle",
+      "effect": -1.7
+     },
+     {
+      "concept": "a museum",
+      "effect": -1.55
+     },
+     {
+      "concept": "a phone",
+      "effect": -1.52
+     },
+     {
+      "concept": "a laptop",
+      "effect": -1.5
+     }
+    ],
+    [
+     {
+      "concept": "a child",
+      "effect": 2.05
+     },
+     {
+      "concept": "a baby",
+      "effect": 1.35
+     },
+     {
+      "concept": "a stadium",
+      "effect": -0.94
+     },
+     {
+      "concept": "a city skyline",
+      "effect": -0.85
+     },
+     {
+      "concept": "an office",
+      "effect": -0.84
+     },
+     {
+      "concept": "a road",
+      "effect": -0.69
+     }
+    ],
+    [
+     {
+      "concept": "a cow",
+      "effect": 2.42
+     },
+     {
+      "concept": "a farm",
+      "effect": 2.37
+     },
+     {
+      "concept": "a sheep",
+      "effect": 2.29
+     },
+     {
+      "concept": "a horse",
+      "effect": 1.82
+     },
+     {
+      "concept": "a flower field",
+      "effect": 1.06
+     },
+     {
+      "concept": "a snowy field",
+      "effect": 0.98
+     }
+    ],
+    [
+     {
+      "concept": "a train",
+      "effect": 2.33
+     },
+     {
+      "concept": "a train station",
+      "effect": 1.7
+     },
+     {
+      "concept": "a bus",
+      "effect": 1.41
+     },
+     {
+      "concept": "an airplane",
+      "effect": 1.09
+     },
+     {
+      "concept": "a truck",
+      "effect": 1.0
+     },
+     {
+      "concept": "a car",
+      "effect": 0.99
+     }
+    ],
+    [
+     {
+      "concept": "a bedroom",
+      "effect": 2.24
+     },
+     {
+      "concept": "a living room",
+      "effect": 2.21
+     },
+     {
+      "concept": "a hotel room",
+      "effect": 2.12
+     },
+     {
+      "concept": "a kitchen",
+      "effect": 1.84
+     },
+     {
+      "concept": "a bathroom",
+      "effect": 1.7
+     },
+     {
+      "concept": "an office",
+      "effect": 1.5
+     }
+    ],
+    [
+     {
+      "concept": "a dog",
+      "effect": 2.04
+     },
+     {
+      "concept": "a puppy",
+      "effect": 2.04
+     },
+     {
+      "concept": "a cat",
+      "effect": 1.71
+     },
+     {
+      "concept": "a kitten",
+      "effect": 1.57
+     },
+     {
+      "concept": "a hot dog",
+      "effect": 1.02
+     },
+     {
+      "concept": "a bear",
+      "effect": 0.85
+     }
+    ],
+    [
+     {
+      "concept": "a street",
+      "effect": 1.81
+     },
+     {
+      "concept": "a city skyline",
+      "effect": 1.56
+     },
+     {
+      "concept": "a traffic light",
+      "effect": 1.51
+     },
+     {
+      "concept": "a sign",
+      "effect": 1.45
+     },
+     {
+      "concept": "a road",
+      "effect": 1.43
+     },
+     {
+      "concept": "a train station",
+      "effect": 1.42
+     }
+    ],
+    [
+     {
+      "concept": "a cake",
+      "effect": 1.4
+     },
+     {
+      "concept": "a chef",
+      "effect": 1.33
+     },
+     {
+      "concept": "a bowl of food",
+      "effect": 1.2
+     },
+     {
+      "concept": "a kitchen",
+      "effect": 0.96
+     },
+     {
+      "concept": "a restaurant",
+      "effect": 0.94
+     },
+     {
+      "concept": "the sky",
+      "effect": -0.84
+     }
+    ],
+    [
+     {
+      "concept": "a beach",
+      "effect": 2.5
+     },
+     {
+      "concept": "water",
+      "effect": 1.22
+     },
+     {
+      "concept": "a boat",
+      "effect": 1.11
+     },
+     {
+      "concept": "people playing sports",
+      "effect": 1.03
+     },
+     {
+      "concept": "a fish",
+      "effect": 0.94
+     },
+     {
+      "concept": "a kitchen",
+      "effect": -0.92
+     }
+    ],
+    [
+     {
+      "concept": "a motorcycle",
+      "effect": 2.02
+     },
+     {
+      "concept": "an airplane",
+      "effect": 1.09
+     },
+     {
+      "concept": "a bicycle",
+      "effect": 1.06
+     },
+     {
+      "concept": "a car",
+      "effect": 0.93
+     },
+     {
+      "concept": "broccoli",
+      "effect": -0.87
+     },
+     {
+      "concept": "a refrigerator",
+      "effect": -0.85
+     }
+    ],
+    [
+     {
+      "concept": "a giraffe",
+      "effect": 2.61
+     },
+     {
+      "concept": "a zebra",
+      "effect": 2.52
+     },
+     {
+      "concept": "an elephant",
+      "effect": 2.35
+     },
+     {
+      "concept": "a forest",
+      "effect": 1.24
+     },
+     {
+      "concept": "a horse",
+      "effect": 1.17
+     },
+     {
+      "concept": "a chef",
+      "effect": -1.03
+     }
+    ],
+    [
+     {
+      "concept": "a bowl of food",
+      "effect": 1.82
+     },
+     {
+      "concept": "a banana",
+      "effect": 1.47
+     },
+     {
+      "concept": "an orange",
+      "effect": 1.4
+     },
+     {
+      "concept": "an apple",
+      "effect": 1.38
+     },
+     {
+      "concept": "something colorful",
+      "effect": 1.19
+     },
+     {
+      "concept": "a chef",
+      "effect": 1.07
+     }
+    ],
+    [
+     {
+      "concept": "an athlete",
+      "effect": 1.8
+     },
+     {
+      "concept": "a shop",
+      "effect": -1.7
+     },
+     {
+      "concept": "people playing sports",
+      "effect": 1.68
+     },
+     {
+      "concept": "a restaurant",
+      "effect": -1.62
+     },
+     {
+      "concept": "something yellow",
+      "effect": -1.39
+     },
+     {
+      "concept": "a museum",
+      "effect": -1.39
+     }
+    ],
+    [
+     {
+      "concept": "a bathroom",
+      "effect": 3.2
+     },
+     {
+      "concept": "a toilet",
+      "effect": 3.15
+     },
+     {
+      "concept": "a bathroom mirror",
+      "effect": 2.97
+     },
+     {
+      "concept": "a sink",
+      "effect": 2.66
+     },
+     {
+      "concept": "a hotel room",
+      "effect": 1.95
+     },
+     {
+      "concept": "a refrigerator",
+      "effect": 1.6
+     }
+    ],
+    [
+     {
+      "concept": "a sign",
+      "effect": 2.94
+     },
+     {
+      "concept": "a stop sign",
+      "effect": 2.81
+     },
+     {
+      "concept": "a traffic light",
+      "effect": 2.41
+     },
+     {
+      "concept": "a road",
+      "effect": 2.34
+     },
+     {
+      "concept": "a street",
+      "effect": 2.16
+     },
+     {
+      "concept": "a parking meter",
+      "effect": 1.69
+     }
+    ],
+    [
+     {
+      "concept": "a snowy field",
+      "effect": 2.25
+     },
+     {
+      "concept": "a mountain",
+      "effect": 1.71
+     },
+     {
+      "concept": "a kitchen",
+      "effect": -1.03
+     },
+     {
+      "concept": "a handbag",
+      "effect": -1.02
+     },
+     {
+      "concept": "a laptop",
+      "effect": -0.99
+     },
+     {
+      "concept": "an oven",
+      "effect": -0.96
+     }
+    ],
+    [
+     {
+      "concept": "a bench",
+      "effect": 1.66
+     },
+     {
+      "concept": "a suitcase",
+      "effect": 1.5
+     },
+     {
+      "concept": "an umbrella",
+      "effect": 1.35
+     },
+     {
+      "concept": "a backpack",
+      "effect": 1.26
+     },
+     {
+      "concept": "a handbag",
+      "effect": 1.22
+     },
+     {
+      "concept": "a musician",
+      "effect": 1.16
+     }
+    ],
+    [
+     {
+      "concept": "a bowl of food",
+      "effect": 1.92
+     },
+     {
+      "concept": "a sandwich",
+      "effect": 1.71
+     },
+     {
+      "concept": "a cake",
+      "effect": 1.64
+     },
+     {
+      "concept": "a pizza",
+      "effect": 1.49
+     },
+     {
+      "concept": "a donut",
+      "effect": 1.19
+     },
+     {
+      "concept": "a restaurant",
+      "effect": 1.13
+     }
+    ],
+    [
+     {
+      "concept": "a stadium",
+      "effect": -0.97
+     },
+     {
+      "concept": "a truck",
+      "effect": -0.89
+     },
+     {
+      "concept": "a snowy field",
+      "effect": -0.85
+     },
+     {
+      "concept": "a car",
+      "effect": -0.82
+     },
+     {
+      "concept": "a park",
+      "effect": -0.82
+     },
+     {
+      "concept": "something small",
+      "effect": -0.81
+     }
+    ],
+    [
+     {
+      "concept": "a boat",
+      "effect": 1.52
+     },
+     {
+      "concept": "a beach",
+      "effect": 1.18
+     },
+     {
+      "concept": "a horse",
+      "effect": 1.14
+     },
+     {
+      "concept": "water",
+      "effect": 0.95
+     },
+     {
+      "concept": "a refrigerator",
+      "effect": -0.7
+     },
+     {
+      "concept": "a microwave",
+      "effect": -0.69
+     }
+    ],
+    [
+     {
+      "concept": "people playing sports",
+      "effect": 1.61
+     },
+     {
+      "concept": "a park",
+      "effect": 1.17
+     },
+     {
+      "concept": "a handbag",
+      "effect": -0.86
+     },
+     {
+      "concept": "the sky",
+      "effect": 0.85
+     },
+     {
+      "concept": "an athlete",
+      "effect": 0.84
+     },
+     {
+      "concept": "a restaurant",
+      "effect": -0.81
+     }
+    ],
+    [
+     {
+      "concept": "a park",
+      "effect": 1.24
+     },
+     {
+      "concept": "a bench",
+      "effect": 1.16
+     },
+     {
+      "concept": "a musician",
+      "effect": 1.02
+     },
+     {
+      "concept": "a person",
+      "effect": 0.94
+     },
+     {
+      "concept": "a street",
+      "effect": 0.88
+     },
+     {
+      "concept": "people playing sports",
+      "effect": 0.86
+     }
+    ]
+   ],
+   "usage": [
+    0.0424,
+    0.0264,
+    0.0342,
+    0.0528,
+    0.0298,
+    0.0446,
+    0.0304,
+    0.0348,
+    0.0402,
+    0.0434,
+    0.032,
+    0.0384,
+    0.0384,
+    0.038,
+    0.0454,
+    0.0356,
+    0.032,
+    0.0356,
+    0.0446,
+    0.0338,
+    0.0502,
+    0.0348,
+    0.0324,
+    0.0414,
+    0.0334,
+    0.0324,
+    0.034,
+    0.034,
+    0.0428,
+    0.0376,
+    0.033,
+    0.0358
+   ],
+   "msg_entropy": 3.449,
+   "unique_msgs": 174,
+   "capacity": 1024
+  },
+  "v8l1_s0": {
+   "meta": {
+    "args": {
+     "limit": 5000,
+     "steps": 2000,
+     "batch": 256,
+     "vocab": 8,
+     "length": 1,
+     "lr": 0.001,
+     "seed": 0,
+     "entropy": 0.3,
+     "tau0": 2.0,
+     "tau1": 0.5,
+     "eval_every": 500,
+     "out": "runs/qa/v8l1_s0",
+     "device": "cuda"
+    },
+    "N": 5000,
+    "val_acc": 0.236,
+    "chance": 0.03125,
+    "entropy_final": 2.052
+   },
+   "tops": [
+    [
+     {
+      "concept": "a beach",
+      "effect": 1.27
+     },
+     {
+      "concept": "people playing sports",
+      "effect": 1.05
+     },
+     {
+      "concept": "a kitchen",
+      "effect": -0.89
+     },
+     {
+      "concept": "a handbag",
+      "effect": -0.83
+     },
+     {
+      "concept": "a cake",
+      "effect": -0.78
+     },
+     {
+      "concept": "an oven",
+      "effect": -0.77
+     }
+    ],
+    [
+     {
+      "concept": "people playing sports",
+      "effect": 1.38
+     },
+     {
+      "concept": "a shop",
+      "effect": -1.15
+     },
+     {
+      "concept": "a restaurant",
+      "effect": -1.0
+     },
+     {
+      "concept": "an athlete",
+      "effect": 0.98
+     },
+     {
+      "concept": "a boat",
+      "effect": -0.97
+     },
+     {
+      "concept": "something colorful",
+      "effect": -0.97
+     }
+    ],
+    [
+     {
+      "concept": "a street",
+      "effect": 1.81
+     },
+     {
+      "concept": "a sign",
+      "effect": 1.81
+     },
+     {
+      "concept": "a parking meter",
+      "effect": 1.67
+     },
+     {
+      "concept": "a traffic light",
+      "effect": 1.65
+     },
+     {
+      "concept": "a stop sign",
+      "effect": 1.56
+     },
+     {
+      "concept": "a church",
+      "effect": 1.47
+     }
+    ],
+    [
+     {
+      "concept": "a bowl of food",
+      "effect": 2.02
+     },
+     {
+      "concept": "a chef",
+      "effect": 1.29
+     },
+     {
+      "concept": "a cake",
+      "effect": 1.26
+     },
+     {
+      "concept": "a sandwich",
+      "effect": 1.26
+     },
+     {
+      "concept": "a pizza",
+      "effect": 1.22
+     },
+     {
+      "concept": "a wide shot",
+      "effect": -1.18
+     }
+    ],
+    [
+     {
+      "concept": "a hotel room",
+      "effect": 1.83
+     },
+     {
+      "concept": "a bedroom",
+      "effect": 1.81
+     },
+     {
+      "concept": "a living room",
+      "effect": 1.7
+     },
+     {
+      "concept": "a bathroom",
+      "effect": 1.66
+     },
+     {
+      "concept": "an office",
+      "effect": 1.66
+     },
+     {
+      "concept": "a kitchen",
+      "effect": 1.53
+     }
+    ],
+    [
+     {
+      "concept": "a kitten",
+      "effect": 1.44
+     },
+     {
+      "concept": "a puppy",
+      "effect": 1.26
+     },
+     {
+      "concept": "a cat",
+      "effect": 1.21
+     },
+     {
+      "concept": "a baby",
+      "effect": 1.05
+     },
+     {
+      "concept": "a dog",
+      "effect": 0.98
+     },
+     {
+      "concept": "a stadium",
+      "effect": -0.97
+     }
+    ],
+    [
+     {
+      "concept": "a bus",
+      "effect": 1.48
+     },
+     {
+      "concept": "a train",
+      "effect": 1.43
+     },
+     {
+      "concept": "a train station",
+      "effect": 1.13
+     },
+     {
+      "concept": "a car",
+      "effect": 1.09
+     },
+     {
+      "concept": "a bowl of food",
+      "effect": -0.93
+     },
+     {
+      "concept": "a truck",
+      "effect": 0.91
+     }
+    ],
+    [
+     {
+      "concept": "a horse",
+      "effect": 1.5
+     },
+     {
+      "concept": "a zebra",
+      "effect": 1.45
+     },
+     {
+      "concept": "an elephant",
+      "effect": 1.39
+     },
+     {
+      "concept": "a cow",
+      "effect": 1.37
+     },
+     {
+      "concept": "a giraffe",
+      "effect": 1.24
+     },
+     {
+      "concept": "a farm",
+      "effect": 1.23
+     }
+    ]
+   ],
+   "usage": [
+    0.1116,
+    0.1216,
+    0.1194,
+    0.1338,
+    0.1324,
+    0.129,
+    0.1274,
+    0.1248
+   ],
+   "msg_entropy": 2.078,
+   "unique_msgs": 8,
+   "capacity": 8
+  },
+  "v8l1_s1": {
+   "meta": {
+    "args": {
+     "limit": 5000,
+     "steps": 2000,
+     "batch": 256,
+     "vocab": 8,
+     "length": 1,
+     "lr": 0.001,
+     "seed": 1,
+     "entropy": 0.3,
+     "tau0": 2.0,
+     "tau1": 0.5,
+     "eval_every": 500,
+     "out": "runs/qa/v8l1_s1",
+     "device": "cuda"
+    },
+    "N": 5000,
+    "val_acc": 0.202,
+    "chance": 0.03125,
+    "entropy_final": 2.054
+   },
+   "tops": [
+    [
+     {
+      "concept": "a bowl of food",
+      "effect": 1.89
+     },
+     {
+      "concept": "a cake",
+      "effect": 1.37
+     },
+     {
+      "concept": "a pizza",
+      "effect": 1.33
+     },
+     {
+      "concept": "a sandwich",
+      "effect": 1.26
+     },
+     {
+      "concept": "a chef",
+      "effect": 1.25
+     },
+     {
+      "concept": "a wide shot",
+      "effect": -1.19
+     }
+    ],
+    [
+     {
+      "concept": "a bus",
+      "effect": 1.58
+     },
+     {
+      "concept": "a train station",
+      "effect": 1.53
+     },
+     {
+      "concept": "a train",
+      "effect": 1.39
+     },
+     {
+      "concept": "a city skyline",
+      "effect": 1.21
+     },
+     {
+      "concept": "a sign",
+      "effect": 1.14
+     },
+     {
+      "concept": "a car",
+      "effect": 1.13
+     }
+    ],
+    [
+     {
+      "concept": "a cat",
+      "effect": 1.41
+     },
+     {
+      "concept": "a kitten",
+      "effect": 1.25
+     },
+     {
+      "concept": "a dog",
+      "effect": 1.2
+     },
+     {
+      "concept": "a puppy",
+      "effect": 1.11
+     },
+     {
+      "concept": "an orange",
+      "effect": 0.79
+     },
+     {
+      "concept": "an apple",
+      "effect": 0.74
+     }
+    ],
+    [
+     {
+      "concept": "a hotel room",
+      "effect": 1.83
+     },
+     {
+      "concept": "a bedroom",
+      "effect": 1.8
+     },
+     {
+      "concept": "a living room",
+      "effect": 1.68
+     },
+     {
+      "concept": "a bathroom",
+      "effect": 1.66
+     },
+     {
+      "concept": "an office",
+      "effect": 1.64
+     },
+     {
+      "concept": "a bathroom mirror",
+      "effect": 1.49
+     }
+    ],
+    [
+     {
+      "concept": "people playing sports",
+      "effect": 0.79
+     },
+     {
+      "concept": "a motorcycle",
+      "effect": 0.78
+     },
+     {
+      "concept": "a bed",
+      "effect": -0.72
+     },
+     {
+      "concept": "an oven",
+      "effect": -0.7
+     },
+     {
+      "concept": "a handbag",
+      "effect": -0.68
+     },
+     {
+      "concept": "a kitchen",
+      "effect": -0.67
+     }
+    ],
+    [
+     {
+      "concept": "people playing sports",
+      "effect": 1.44
+     },
+     {
+      "concept": "an athlete",
+      "effect": 1.34
+     },
+     {
+      "concept": "a restaurant",
+      "effect": -1.18
+     },
+     {
+      "concept": "a museum",
+      "effect": -1.13
+     },
+     {
+      "concept": "a kitchen",
+      "effect": -1.13
+     },
+     {
+      "concept": "a laptop",
+      "effect": -1.12
+     }
+    ],
+    [
+     {
+      "concept": "a horse",
+      "effect": 1.61
+     },
+     {
+      "concept": "a zebra",
+      "effect": 1.58
+     },
+     {
+      "concept": "an elephant",
+      "effect": 1.52
+     },
+     {
+      "concept": "a cow",
+      "effect": 1.47
+     },
+     {
+      "concept": "a giraffe",
+      "effect": 1.34
+     },
+     {
+      "concept": "a farm",
+      "effect": 1.27
+     }
+    ],
+    [
+     {
+      "concept": "a musician",
+      "effect": 1.07
+     },
+     {
+      "concept": "a person",
+      "effect": 0.95
+     },
+     {
+      "concept": "a child",
+      "effect": 0.9
+     },
+     {
+      "concept": "an umbrella",
+      "effect": 0.79
+     },
+     {
+      "concept": "a bench",
+      "effect": 0.76
+     },
+     {
+      "concept": "a book",
+      "effect": 0.75
+     }
+    ]
+   ],
+   "usage": [
+    0.1282,
+    0.1642,
+    0.1082,
+    0.1384,
+    0.1102,
+    0.1172,
+    0.1152,
+    0.1184
+   ],
+   "msg_entropy": 2.07,
+   "unique_msgs": 8,
+   "capacity": 8
+  }
+ }
+}

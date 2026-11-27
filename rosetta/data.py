@@ -97,5 +97,9 @@ def extract_features(limit=None, batch=128, device="cuda", model_name="openai/cl
 
 
 if __name__ == "__main__":
-    f, p = extract_features(limit=512)
+    import argparse
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--limit", type=int, default=512)
+    a = ap.parse_args()
+    f, p = extract_features(limit=a.limit)
     print("features", f.shape, "paths", len(p))
