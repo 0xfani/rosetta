@@ -105,8 +105,9 @@ def slide_end(summary, n_runs):
                       ("held-out listener accuracy", f"{summary['val_acc_mean']*100:.1f}%  (chance 3.1%)"),
                       ("independent populations", f"{n_runs}")]:
         text(d, (76, y), line, 22, DIM, mono=True); text(d, (760, y), val, 22, FG, mono=True); y += 44
-    text(d, (76, 560), "demo  github.com/0xfani/rosetta", 22, COOL, mono=True)
-    text(d, (76, 596), "#BuiltOnVast  @vast_ai", 22, DIM, mono=True)
+    text(d, (76, 552), "demo   0xfani.github.io/rosetta", 22, COOL, mono=True)
+    text(d, (76, 584), "code   github.com/0xfani/rosetta", 22, FG, mono=True)
+    text(d, (76, 622), "#BuiltOnVast  @vast_ai", 20, DIM, mono=True)
     return im
 
 

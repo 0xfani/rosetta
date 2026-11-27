@@ -15,3 +15,5 @@ docs_test/
 .qa/
 *.tgz
 wave2.sh
+runs_long_local/
+runs_*/
