@@ -63,7 +63,7 @@ def symbol_tables(msgs, S, V):
     return effects, tops, usage
 
 
-def universals(effects_by_run, n_perm=200, seed=0):
+def universals(effects_by_run, n_perm=100, seed=0):
     """Do independent populations give the same meaning to matched words?
 
     Effects are z-scored per concept first, so no single dominant concept drives similarity.
@@ -167,6 +167,10 @@ def main():
     fig, ax = plt.subplots(figsize=(9, 4.4), dpi=170)
     for gname, dirs in sorted(groups.items()):
         curves = [json.loads((d / "history.json").read_text()) for d in dirs]
+        for c, d in zip(curves, dirs):
+            m = results[d.name]["meta"]
+            if not c or c[-1]["step"] < m["args"]["steps"]:
+                c.append({"step": m["args"]["steps"], "val_acc": m["val_acc"]})
         steps = [r["step"] for r in min(curves, key=len)]
         acc = np.array([[r["val_acc"] for r in c[:len(steps)]] for c in curves])
         ax.plot(steps, acc.mean(0), lw=2, color=colors.get(gname), label=f"{gname}  ({group_summary[gname]['capacity']} words)")

@@ -91,6 +91,8 @@ def main():
             print(json.dumps(rec), flush=True)
 
     acc, _ = evaluate(sender, receiver, feats, val_idx, pool_idx=train_idx)
+    if not hist or hist[-1]["step"] != a.steps:
+        hist.append({"step": a.steps, "val_acc": round(acc, 4), "ce": None, "entropy": None})
     _, msgs_all = evaluate(sender, receiver, feats, torch.arange(N, device=dev), bs=512)
     torch.save({"sender": sender.state_dict(), "receiver": receiver.state_dict()}, out / "model.pt")
     meta = {"args": vars(a), "N": N, "val_acc": acc, "chance": 0.03125,

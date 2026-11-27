@@ -10,3 +10,8 @@ id_ed25519*
 rosetta_src.tgz
 sweep.log
 web/
+runs_vast/
+docs_test/
+.qa/
+*.tgz
+wave2.sh

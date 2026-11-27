@@ -15,29 +15,29 @@ Two modules, one discrete wire:
 
 There are no captions, no labels and no supervision beyond "pick the right photo". The visual encoder (CLIP ViT-B/32) is **frozen**, so everything the agents learn lives in the code they invent.
 
-We vary the channel capacity (8 / 256 / 1,024 possible messages) and train **48 independent populations per condition** — different seeds, no weight sharing — to ask whether independent populations converge on the same meanings.
+We vary the channel capacity (8 / 256 / 1,024 possible messages) and train **96 independent populations per condition** — different seeds, no weight sharing — to ask whether independent populations converge on the same meanings.
 
 ## Results
 
 <!--RESULTS:START-->
-Numbers below are from 12 independent populations (different random seeds, never sharing weights), trained on 5,000 COCO images. Listener accuracy is a 32-way forced choice on held-out images; chance is 3.1%.
+Numbers below are from 288 independent populations (different random seeds, never sharing weights), trained on 5,000 COCO images. Listener accuracy is a 32-way forced choice on held-out images; chance is 3.1%.
 
 | channel | words | unique messages | listener acc. (held-out) | same top-concept | random |
 |---|---|---|---|---|---|
-| 8 × 1 | 8 | 8 | 19.4% ± 2.5 | 38% | 6% |
-| 16 × 2 | 256 | 96 | 43.2% ± 2.0 | 48% | 9% |
-| 32 × 2 | 1,024 | 180 | 53.5% ± 1.1 | 64% | 5% |
+| 8 × 1 | 8 | 8 | 20.4% ± 1.8 | 45% | 6% |
+| 16 × 2 | 256 | 98 | 45.6% ± 2.5 | 50% | 4% |
+| 32 × 2 | 1,024 | 173 | 55.8% ± 2.6 | 55% | 3% |
 
 Example dictionary entries from the best 1,024-word run:
 
-- **#0** — a laptop (+2.4σ), an office (+1.8σ), a classroom (+1.3σ)
-- **#1** — a traffic light (+2.0σ), a street (+2.0σ), a sign (+2.0σ)
-- **#2** — a beach (+2.5σ), people playing sports (+1.3σ), the sky (+1.3σ)
-- **#3** — a horse (+2.4σ), a cow (+1.9σ), a farm (+1.8σ)
-- **#4** — a cake (+1.9σ), a bowl of food (+1.5σ), a donut (+1.3σ)
-- **#5** — a stop sign (+2.6σ), a sign (+2.6σ), a traffic light (+2.2σ)
-- **#6** — a stadium (-0.9σ), a bride and groom (+0.8σ), a musician (+0.7σ)
-- **#7** — a bowl of food (+2.2σ), a pizza (+1.7σ), a sandwich (+1.6σ)
+- **#0** — a person (+1.0σ), a living room (+1.0σ), a bathroom mirror (+0.9σ)
+- **#1** — an umbrella (+1.8σ), a bench (+1.4σ), a park (+1.3σ)
+- **#2** — a bus (+2.8σ), a truck (+1.9σ), a car (+1.6σ)
+- **#3** — a horse (+2.1σ), a farm (+2.0σ), a cow (+2.0σ)
+- **#4** — an athlete (+1.7σ), a motorcycle (-1.7σ), people playing sports (+1.7σ)
+- **#5** — a bowl of food (+1.6σ), a banana (+1.6σ), an orange (+1.4σ)
+- **#6** — a living room (+2.8σ), a bedroom (+2.6σ), a hotel room (+2.3σ)
+- **#7** — a fire hydrant (+2.2σ), a parking meter (+2.1σ), a street (+1.7σ)
 <!--RESULTS:END-->
 
 ## Cracking the dictionary
@@ -56,12 +56,12 @@ python -m rosetta.webbuild      # thumbnails for the static demo
 ```
 
 Data: COCO `val2017` (5,000 images, downloaded automatically). Model: `openai/clip-vit-base-patch32`.
-Everything runs on **one GPU**. The full sweep is ~1 GPU-hour (144 populations).
+Everything runs on **one GPU**. The full sweep is ~1 GPU-hour (288 populations).
 
 ## What we reused, what we built
 
 - Reused: CLIP ViT-B/32 weights (OpenAI, MIT), COCO val2017 images, PyTorch + HuggingFace Transformers.
-- Built: the referential game, the Gumbel-softmax channel, the 32-way evaluation protocol, the 3×48 population study, the concept-probe decoding, all charts and the static demo.
+- Built: the referential game, the Gumbel-softmax channel, the 32-way evaluation protocol, the 3×96 population study, the concept-probe decoding, all charts and the static demo.
 
 ## Limits
 

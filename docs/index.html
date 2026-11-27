@@ -41,8 +41,9 @@
   .mean div{padding:7px 0;border-bottom:1px dashed #222}
   .mean div:last-child{border:0}
   .mean b{color:var(--fg);font-weight:600}
-  .same{display:grid;grid-template-columns:repeat(auto-fill,minmax(84px,1fr));gap:6px}
-  .same img{width:100%;aspect-ratio:1;object-fit:cover;border-radius:6px;border:1px solid #1b1b1e}
+  .same{display:grid;grid-template-columns:repeat(6,1fr);gap:6px}
+  .same figure{position:relative;aspect-ratio:1;margin:0;border-radius:6px;overflow:hidden;border:1px solid #1b1b1e;background:#141416}
+  .same img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
   .cols{display:grid;grid-template-columns:1fr 1fr;gap:28px}
   .note{font-size:14px;color:#a9a6a0}
   code{font:13px/1.5 ui-monospace,monospace;background:#141416;padding:2px 6px;border-radius:4px;border:1px solid var(--line)}
@@ -100,16 +101,18 @@
     exact photo among 31 decoys. Below: the words, what we decoded them to mean, and other photos that got the same message.</p>
     <div class="panel">
       <div class="card">
-        <h3>Message</h3>
+        <h3>Message · 2-symbol channel</h3>
         <div class="msg" id="msg"><span class="sym">–</span></div>
-        <h3 style="margin-top:18px">Decoded meaning</h3>
+        <h3 style="margin-top:18px">Decoded meaning <span style="text-transform:none;letter-spacing:0">(repetition is part of the message)</span></h3>
         <div class="mean" id="mean"></div>
       </div>
       <div class="card">
         <h3>Same message, other photos</h3>
         <div class="same" id="same"></div>
+        <div class="cap" style="margin-top:10px">same message does not mean identical objects — it is a coarse cluster</div>
       </div>
     </div>
+    <div class="cap" style="margin-top:22px">every photo's message · click any photo</div>
     <div class="grid" id="grid"></div>
   </section>
 
@@ -176,7 +179,7 @@ function select(i){
     return `<div><b>#${s}</b> → ${tops.map(t=>`${t.concept} <span style="color:#8d8a84">(${t.effect>0?'+':''}${t.effect}σ)</span>`).join(' · ') || '—'}</div>`;
   }).join('');
   const same = byMsg.get(it.msg.join('-')) || [];
-  document.getElementById('same').innerHTML = same.slice(0,12).map(o=>`<img src="img/${o.img}" alt="">`).join('')
+  document.getElementById('same').innerHTML = same.filter(o=>o.img!==it.img).slice(0,12).map(o=>`<figure><img src="img/${o.img}" alt=""></figure>`).join('')
     || '<div class="note">No other photo uses this exact message.</div>';
 }
 boot();
