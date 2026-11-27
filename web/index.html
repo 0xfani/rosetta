@@ -1,0 +1,183 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ROSETTA — two AIs invented a language</title>
+<style>
+  :root{--bg:#0a0a0b;--fg:#eceae6;--dim:#8d8a84;--line:#232326;--hot:#ff5d8f;--cool:#8ecae6}
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.6 ui-sans-serif,-apple-system,"Segoe UI",Inter,sans-serif;
+       -webkit-font-smoothing:antialiased}
+  .wrap{max-width:1120px;margin:0 auto;padding:0 28px}
+  header{display:flex;justify-content:space-between;align-items:center;padding:22px 0;border-bottom:1px solid var(--line);
+         font:12px/1 ui-monospace,monospace;letter-spacing:.14em;text-transform:uppercase;color:var(--dim)}
+  header b{color:var(--fg);letter-spacing:.3em}
+  .badge{border:1px solid var(--line);padding:6px 10px;border-radius:999px}
+  h1{font-size:clamp(38px,6vw,74px);line-height:.98;letter-spacing:-.03em;margin:64px 0 20px;font-weight:650}
+  h1 em{font-style:normal;color:var(--hot)}
+  .lede{font-size:clamp(17px,2vw,21px);color:#c9c6c0;max-width:760px}
+  .meta{display:flex;gap:34px;flex-wrap:wrap;margin:38px 0 8px;font:12px/1.4 ui-monospace,monospace;color:var(--dim);text-transform:uppercase;letter-spacing:.1em}
+  .meta b{display:block;color:var(--fg);font-size:26px;letter-spacing:-.02em;margin-bottom:4px}
+  section{padding:64px 0;border-top:1px solid var(--line)}
+  h2{font-size:clamp(22px,3vw,30px);letter-spacing:-.02em;margin:0 0 6px;font-weight:600}
+  .sub{color:var(--dim);margin:0 0 26px;max-width:720px}
+  img.chart{width:100%;border:1px solid var(--line);border-radius:10px;display:block;background:#000}
+  .cap{font:12px/1.5 ui-monospace,monospace;color:var(--dim);margin-top:10px}
+  .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(96px,1fr));gap:6px;margin-top:18px}
+  .cell{position:relative;aspect-ratio:1;overflow:hidden;border-radius:6px;cursor:pointer;border:1px solid #1b1b1e;background:#141416}
+  .cell img{width:100%;height:100%;object-fit:cover;display:block;filter:saturate(.92);transition:transform .25s,filter .25s}
+  .cell:hover img{transform:scale(1.06);filter:saturate(1.1)}
+  .cell.sel{outline:2px solid var(--hot);outline-offset:1px}
+  .cell span{position:absolute;left:4px;bottom:3px;font:10px/1 ui-monospace,monospace;color:#fff;
+             background:rgba(0,0,0,.62);padding:3px 5px;border-radius:4px;letter-spacing:.02em}
+  .panel{display:grid;grid-template-columns:300px 1fr;gap:28px;margin-top:26px;align-items:start}
+  .card{border:1px solid var(--line);border-radius:12px;padding:18px;background:#0e0e10}
+  .card h3{margin:0 0 12px;font:11px/1 ui-monospace,monospace;letter-spacing:.16em;text-transform:uppercase;color:var(--dim)}
+  .msg{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:14px}
+  .sym{font:15px/1 ui-monospace,monospace;padding:10px 13px;border-radius:8px;border:1px solid #2b2b30;
+       background:#161619;color:var(--cool)}
+  .mean{font-size:14px;color:#c9c6c0}
+  .mean div{padding:7px 0;border-bottom:1px dashed #222}
+  .mean div:last-child{border:0}
+  .mean b{color:var(--fg);font-weight:600}
+  .same{display:grid;grid-template-columns:repeat(auto-fill,minmax(84px,1fr));gap:6px}
+  .same img{width:100%;aspect-ratio:1;object-fit:cover;border-radius:6px;border:1px solid #1b1b1e}
+  .cols{display:grid;grid-template-columns:1fr 1fr;gap:28px}
+  .note{font-size:14px;color:#a9a6a0}
+  code{font:13px/1.5 ui-monospace,monospace;background:#141416;padding:2px 6px;border-radius:4px;border:1px solid var(--line)}
+  footer{padding:50px 0 80px;border-top:1px solid var(--line);color:var(--dim);font-size:13px}
+  a{color:var(--fg)}
+  @media(max-width:820px){.panel{grid-template-columns:1fr}.cols{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <b>ROSETTA</b>
+    <div class="badge">built on Vast.ai · #BuiltOnVast</div>
+  </header>
+
+  <h1>Two AIs invented<br>a language.<br><em>We cracked it.</em></h1>
+  <p class="lede">Two neural nets looked at 5,000 photographs and had to describe one of them to each other
+  through a channel of one or two symbols. Nobody gave them words. This is what they came up with —
+  and what every symbol turns out to mean.</p>
+
+  <div class="meta">
+    <div><b id="m-pop">24</b>independent populations</div>
+    <div><b id="m-acc">–</b>listener accuracy (held-out)</div>
+    <div><b id="m-chance">3.1%</b>chance</div>
+    <div><b id="m-words">–</b>words at max bandwidth</div>
+  </div>
+
+  <section>
+    <h2>More bandwidth, finer language</h2>
+    <p class="sub">Same game, three channel capacities. With 8 possible words they can only carve the visual world
+    into a few broad buckets; with 1,024 they get specific. Each line is the mean of 8 independent runs.</p>
+    <img class="chart" src="accuracy.png" alt="accuracy curves">
+    <div class="cap">32-way forced-choice accuracy on held-out images · chance = 3.1%</div>
+  </section>
+
+  <section>
+    <h2>They agree without ever talking to each other</h2>
+    <p class="sub">Populations were trained from different random seeds and never shared weights. If their words
+    are arbitrary, matching symbol profiles across runs should look like noise. It doesn't.</p>
+    <img class="chart" src="universals.png" alt="universals">
+    <div class="cap">Cosine similarity of symbol→concept profiles after Hungarian matching, vs random pairing.</div>
+  </section>
+
+  <section>
+    <h2>The Rosetta stone</h2>
+    <p class="sub">For every symbol we measure which of 118 visual concepts become more likely when that word is used.
+    Red = the word means it. Blue = the word means its absence.</p>
+    <img class="chart" src="dictionary.png" alt="dictionary heatmap">
+  </section>
+
+  <section>
+    <h2>Speak their language</h2>
+    <p class="sub">Pick a photo the agents have never seen. Their sender emits a message; their listener finds that
+    exact photo among 31 decoys. Below: the words, what we decoded them to mean, and other photos that got the same message.</p>
+    <div class="panel">
+      <div class="card">
+        <h3>Message</h3>
+        <div class="msg" id="msg"><span class="sym">–</span></div>
+        <h3 style="margin-top:18px">Decoded meaning</h3>
+        <div class="mean" id="mean"></div>
+      </div>
+      <div class="card">
+        <h3>Same message, other photos</h3>
+        <div class="same" id="same"></div>
+      </div>
+    </div>
+    <div class="grid" id="grid"></div>
+  </section>
+
+  <section>
+    <div class="cols">
+      <div>
+        <h2>What we built</h2>
+        <p class="note">A sender MLP that turns a CLIP image embedding into 1–2 Gumbel-softmax symbols, and a listener
+        that must identify the right image among 31 decoys from the message alone. No labels, no captions, no
+        supervision beyond "pick the right photo". CLIP is frozen — the language is learned from scratch on top of it.</p>
+        <p class="note">The decoding is post-hoc: we score every image against 118 CLIP text prompts, z-score each concept,
+        and measure the mean shift when a symbol fires. No human labels are used anywhere in training.</p>
+      </div>
+      <div>
+        <h2>Honest limits</h2>
+        <p class="note">The channel is short (max 2 symbols), so this is a codebook of a few hundred visual clusters,
+        not syntax. Symbol meanings are statistical associations, not definitions — some are sharp ("food"),
+        some are gradients ("indoor-ish"). Accuracy is measured on a 32-way task, not on open-ended captioning.</p>
+        <p class="note">Trained on 5,000 COCO images on a single Vast.ai GPU. Code and raw run logs are in the repo.</p>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div>ROSETTA · a Vast.ai Fall 2026 Showcase entry · <a href="https://github.com/0xfani/rosetta">code + write-up</a></div>
+  </footer>
+</div>
+
+<script>
+const fmt = n => (n*100).toFixed(1) + '%';
+let demo = null, results = null, byMsg = new Map();
+
+async function boot(){
+  const [d, r] = await Promise.all([fetch('demo.json').then(x=>x.json()), fetch('results.json').then(x=>x.json())]);
+  demo = d; results = r;
+  const g = r.groups[d.group];
+  document.getElementById('m-acc').textContent = fmt(g.val_acc_mean);
+  document.getElementById('m-words').textContent = g.capacity.toLocaleString();
+  document.getElementById('m-chance').textContent = fmt(g.chance);
+  document.getElementById('m-pop').textContent = Object.values(r.groups).reduce((a,b)=>a+b.runs,0);
+
+  const grid = document.getElementById('grid');
+  demo.items.forEach((it, i) => {
+    const key = it.msg.join('-');
+    if(!byMsg.has(key)) byMsg.set(key, []);
+    byMsg.get(key).push(it);
+    const c = document.createElement('div');
+    c.className = 'cell'; c.dataset.i = i;
+    c.innerHTML = `<img loading="lazy" src="img/${it.img}" alt=""><span>#${it.msg.join(' ')}</span>`;
+    c.onclick = () => select(i);
+    grid.appendChild(c);
+  });
+  select(0);
+}
+
+function select(i){
+  const it = demo.items[i];
+  document.querySelectorAll('.cell').forEach(c=>c.classList.toggle('sel', +c.dataset.i === i));
+  document.getElementById('msg').innerHTML = it.msg.map(s=>`<span class="sym">#${s}</span>`).join('');
+  document.getElementById('mean').innerHTML = it.msg.map((s,j)=>{
+    const tops = it.tops[j] || [];
+    return `<div><b>#${s}</b> → ${tops.map(t=>`${t.concept} <span style="color:#8d8a84">(${t.effect>0?'+':''}${t.effect}σ)</span>`).join(' · ') || '—'}</div>`;
+  }).join('');
+  const same = byMsg.get(it.msg.join('-')) || [];
+  document.getElementById('same').innerHTML = same.slice(0,12).map(o=>`<img src="img/${o.img}" alt="">`).join('')
+    || '<div class="note">No other photo uses this exact message.</div>';
+  document.getElementById('grid').children[i]?.scrollIntoView({block:'nearest'});
+}
+boot();
+</script>
+</body>
+</html>

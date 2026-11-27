@@ -1,0 +1,10 @@
+.venv/
+data/
+runs/
+__pycache__/
+*.pyc
+*.pt
+id_ed25519*
+web/img/*.jpg
+!web/img/.keep
+*.zip
