@@ -1,0 +1,21 @@
+{
+  "args": {
+    "limit": 5000,
+    "steps": 30000,
+    "batch": 256,
+    "vocab": 8,
+    "length": 1,
+    "lr": 0.001,
+    "seed": 0,
+    "entropy": 0.3,
+    "tau0": 2.0,
+    "tau1": 0.5,
+    "eval_every": 5000,
+    "out": "runs_long/v8l1_s0",
+    "device": "cuda"
+  },
+  "N": 5000,
+  "val_acc": 0.222,
+  "chance": 0.03125,
+  "entropy_final": 2.06
+}

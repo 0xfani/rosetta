@@ -40,6 +40,11 @@ Example dictionary entries from the best 1,024-word run:
 - **#7** — a fire hydrant (+2.2σ), a parking meter (+2.1σ), a street (+1.7σ)
 <!--RESULTS:END-->
 
+**Training budget is not the bottleneck.** 6 populations per condition trained 7.5× longer (30,000 steps instead of 4,000) land at 19.3% / 44.9% / 53.5% — within noise of the numbers above. The game converges in a few hundred steps and then the code is stable.
+
+Total GPU cost for the whole study: **~$0.10** (77 minutes on one rented RTX 3060).
+
+
 ## Cracking the dictionary
 
 Training gives us a message per image. To decode it, we score every image against 118 CLIP text prompts (objects, scenes, attributes), z-score each concept across the corpus, and measure the mean shift when a symbol fires. The result is the symbol→concept table behind the heatmap in the demo. No human labels are used anywhere in training or decoding.
